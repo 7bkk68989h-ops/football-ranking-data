@@ -249,11 +249,15 @@ COUNT_FIX = {("by-liga", "Shakhtyor Soligorsk"): 4}
 # Donmoon, Taça da Tailândia de 1981 (a lista dá 1981 ao Bangkok Bank, que já tem os seus 3 anos).
 SEASON_EXTRA = {("th-taca", "Donmoon"): ["1981"]}
 SEASON_FIX = {("si-taca", "1994–95", "Mura"): "NK Mura", ("si-taca", "2019–20", "Mura"): "NŠ Mura",
- # Taça do Gana (pedido do Pedro, 25 nov. 2026): a lista da Wikipédia dá 1986 ao "Okwahu United" e 1994 ao Okwawu United, mas a tabela
- # por clube (1 título, o último em 1986), o artigo do Hearts (12 taças, com "1993–94") e o zerozero dão 1986 ao Okwawu e 1994 ao Hearts.
- ("gh-taca", "1986", "Okwahu United"): "Okwawu United", ("gh-taca", "1994", "Okwawu United"): "Hearts of Oak"}
-# Épocas em que o resultado e o finalista da lista não são de confiança (o vencedor estava trocado): fica só a época.
-SEASON_NO_FINAL = {("gh-taca", "1994")}
+ # Taça do Gana (pedido do Pedro, 25 nov. e 1 dez. 2026): a lista da Wikipédia inglesa escreve "Okwahu United" em 1986, dá 1994 ao
+ # Okwawu e 1976 ao Dumas Boys. A RSSSF, as Wikipédias francesa e holandesa e os artigos do Hearts (12 taças) e do Kotoko (10, com 1976)
+ # dão 1994 ao Hearts (2–1 ao Dwarfs; também a alemã, a espanhola e a italiana) e 1976 ao Kotoko (também a catalã).
+ ("gh-taca", "1986", "Okwahu United"): "Okwawu United", ("gh-taca", "1994", "Okwawu United"): "Hearts of Oak",
+ ("gh-taca", "1976", "Dumas Boys of GTP"): "Asante Kotoko"}
+# Épocas em que o resultado e o finalista da lista não são de confiança: fica só a época (1976: as fontes não concordam no adversário).
+SEASON_NO_FINAL = {("gh-taca", "1976")}
+# Títulos da tabela por clube da Wikipédia inglesa que são de outro clube (o único do Dumas Boys era o de 1976).
+NOT_WINNERS = {("gh-taca", "Dumas Boys of GTP")}
 # Vencedores que só a tabela época a época dá, porque a tabela por clube da Wikipédia ainda não foi atualizada: o clube
 # cria-se aqui (pedido do Pedro, 25 nov. 2026). Taça do Gana: Dreams FC 2022–23 e Nations FC 2025–26 (confirmados nos
 # artigos das edições; o Wikidata não tem o vencedor). Os títulos destas épocas passam a contar.
@@ -302,6 +306,8 @@ def season_tables(clubs, comps, honours, report):
                 if c is None: lost.append(f"{r['season']} {w}"); continue
                 won.setdefault(c["id"], []).append((r, len(r["winners"]) == 1))
         rep["sem_clube"] += [f"{comp_id} {x}" for x in lost]
+        for c in [c for c in mine if (comp_id, clubs[c]["shortName"]) in NOT_WINNERS and c not in won]:
+            del honours[(c, comp_id)], mine[c]; rep.setdefault("retirados", []).append(f"{clubs[c]['shortName']} {comp_id}")
         filled = 0
         for club_id, items in won.items():
             h = mine[club_id]

@@ -275,6 +275,11 @@
    "article": "2025 Belarusian Premier League",
    "date": "2025-11-30",
    "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Belarusian Premier League",
+   "date": "2026-11-29",
+   "source": "Wikipedia"
   }
  },
  "by-taca": {
@@ -418,6 +423,14 @@
     "junior": "Torneo Finalización",
     "santa-fe": "Torneo Apertura"
    }
+  },
+  "2026": {
+   "article": "2026 Liga DIMAYOR",
+   "clubs": {},
+   "source": "Wikipedia",
+   "tournaments": {
+    "junior": "Torneo Apertura"
+   }
   }
  },
  "co-taca": {
@@ -429,6 +442,13 @@
   "2025": {
    "article": "2025 Copa Colombia",
    "date": "2025-12-17",
+   "source": "Wikipedia"
+  }
+ },
+ "conmebol-lib": {
+  "2026": {
+   "article": "2026 Copa Libertadores",
+   "date": "2026-11-28",
    "source": "Wikipedia"
   }
  },
@@ -1276,6 +1296,11 @@
   "2025": {
    "article": "2025 Allsvenskan",
    "date": "2025-11-09",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Allsvenskan",
+   "date": "2026-11-29",
    "source": "Wikipedia"
   }
  },

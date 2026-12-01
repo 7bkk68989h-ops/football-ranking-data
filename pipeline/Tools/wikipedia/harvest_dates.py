@@ -330,3 +330,7 @@ if __name__ == "__main__":
     # Os vencedores mais recentes que as tabelas por clube ainda não têm (a tarefa automática só chama este script).
     import harvest_latest
     harvest_latest.main()
+    # O treinador dos campeões que a lista de treinadores ainda não tem. Se falhar, ficam os da recolha anterior.
+    import harvest_latest_coaches
+    try: harvest_latest_coaches.main()
+    except (Exception, SystemExit) as e: print(f"últimos treinadores: sem resposta, ficam os anteriores ({e})")

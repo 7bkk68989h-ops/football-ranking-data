@@ -77,7 +77,12 @@ def page_rows(comp, lang, title):
         for r in g[1:]:
             if len(r) <= max(si, mi, ci): continue
             tournament = r[ti]["text"].strip() if ti is not None and ti < len(r) else None
-            season = season_of(r[si]["text"], tournament)
+            # Torneios curtos do México ("Clausura 2026", "Bicentenario 2010"): o torneio vem antes do ano (1 dez. 2026).
+            short = re.match(r"(Apertura|Clausura|Verano|Invierno|Bicentenario|Guardianes|Prode|México)\s+(?:A|C)?\s*(\d{4}|\d{2})\b", r[si]["text"].strip(), re.I) if comp == "mx-liga" else None
+            if short:
+                tournament = short.group(1).capitalize() + (f" {short.group(2)}" if len(short.group(2)) == 2 else "")
+                season = short.group(2) if len(short.group(2)) == 4 else f"19{short.group(2)}"
+            else: season = season_of(r[si]["text"], tournament)
             manager, club = clean(r[mi]["text"]), clean(r[ci]["text"])
             if not season or not manager or not club or manager == club or re.search(r"\d{4}|not held|suspended|cancel|sin datos|desconocido", manager, re.I): continue
             row = {"season": season, "club": club, "manager": manager}
@@ -91,7 +96,7 @@ def page_rows(comp, lang, title):
     out_rows, seen = [], set()
     for rows in tables_rows:
         for row in rows:
-            key = (row["season"], row["club"], row["manager"])
+            key = (row["season"], row["club"], row["manager"], row.get("tournament"))
             if key not in seen: seen.add(key); out_rows.append(row)
     return out_rows
 

@@ -17,7 +17,7 @@ concurrency: atualizar-dados
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     env:
       GH_TOKEN: ${{ github.token }}
       WP_DELAY: "4"

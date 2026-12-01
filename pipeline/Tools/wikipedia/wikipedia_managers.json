@@ -3849,13 +3849,14 @@
  "br-liga": {
   "lang": "en",
   "page": "List of Campeonato Brasileiro Série A winning managers",
-  "revid": 1325609204,
+  "revid": 1388849161,
   "rows": [
    {
     "season": "1937",
     "club": "Atlético Mineiro",
     "manager": "Floriano Peixoto",
     "link": "Atlético Mineiro",
+    "manager_link": "Floriano (footballer)",
     "en": "Atlético Mineiro"
    },
    {
@@ -4409,13 +4410,21 @@
     "link": "CR Flamengo",
     "manager_link": "Filipe Luís",
     "en": "CR Flamengo"
+   },
+   {
+    "season": "2026",
+    "club": "Flamengo",
+    "manager": "Leonardo Jardim",
+    "link": "CR Flamengo",
+    "manager_link": "Leonardo Jardim",
+    "en": "CR Flamengo"
    }
   ]
  },
  "uy-liga": {
   "lang": "en",
   "page": "Liga AUF Uruguaya",
-  "revid": 1387162966,
+  "revid": 1389056464,
   "rows": [
    {
     "season": "1932",
@@ -5225,6 +5234,16 @@
     "manager_es": "Emérico Hirschl"
    },
    {
+    "season": "1936",
+    "club": "River Plate",
+    "manager": "Imre Hirschl",
+    "link": "Club Atlético River Plate",
+    "manager_link": "Emérico Hirschl",
+    "tournament": "Copa de Oro",
+    "en": "Club Atlético River Plate",
+    "manager_es": "Emérico Hirschl"
+   },
+   {
     "season": "1937",
     "club": "River Plate",
     "manager": "Imre Hirschl",
@@ -5597,6 +5616,16 @@
     "manager_es": "Juan Carlos Lorenzo"
    },
    {
+    "season": "1972",
+    "club": "San Lorenzo",
+    "manager": "Juan Carlos Lorenzo",
+    "link": "Club Atlético San Lorenzo de Almagro",
+    "manager_link": "Juan Carlos Lorenzo",
+    "tournament": "Nacional",
+    "en": "San Lorenzo de Almagro",
+    "manager_es": "Juan Carlos Lorenzo"
+   },
+   {
     "season": "1973",
     "club": "Huracán",
     "manager": "César Luis Menotti",
@@ -5645,12 +5674,32 @@
     "manager_es": "Ángel Labruna"
    },
    {
+    "season": "1975",
+    "club": "River Plate",
+    "manager": "Ángel Labruna",
+    "link": "Club Atlético River Plate",
+    "manager_link": "Ángel Labruna",
+    "tournament": "Nacional",
+    "en": "Club Atlético River Plate",
+    "manager_es": "Ángel Labruna"
+   },
+   {
     "season": "1976",
     "club": "Boca Juniors",
     "manager": "Juan Carlos Lorenzo",
     "link": "Club Atlético Boca Juniors",
     "manager_link": "Juan Carlos Lorenzo",
     "tournament": "Metropolitano",
+    "en": "Boca Juniors",
+    "manager_es": "Juan Carlos Lorenzo"
+   },
+   {
+    "season": "1976",
+    "club": "Boca Juniors",
+    "manager": "Juan Carlos Lorenzo",
+    "link": "Club Atlético Boca Juniors",
+    "manager_link": "Juan Carlos Lorenzo",
+    "tournament": "Nacional",
     "en": "Boca Juniors",
     "manager_es": "Juan Carlos Lorenzo"
    },
@@ -5700,6 +5749,16 @@
     "link": "Club Atlético River Plate",
     "manager_link": "Ángel Labruna",
     "tournament": "Metropolitano",
+    "en": "Club Atlético River Plate",
+    "manager_es": "Ángel Labruna"
+   },
+   {
+    "season": "1979",
+    "club": "River Plate",
+    "manager": "Ángel Labruna",
+    "link": "Club Atlético River Plate",
+    "manager_link": "Ángel Labruna",
+    "tournament": "Nacional",
     "en": "Club Atlético River Plate",
     "manager_es": "Ángel Labruna"
    },
@@ -5979,6 +6038,16 @@
     "link": "Club Atlético River Plate",
     "manager_link": "Ramón Ángel Díaz",
     "tournament": "Clausura",
+    "en": "Club Atlético River Plate",
+    "manager_es": "Ramón Ángel Díaz"
+   },
+   {
+    "season": "1997",
+    "club": "River Plate",
+    "manager": "Ramón Díaz",
+    "link": "Club Atlético River Plate",
+    "manager_link": "Ramón Ángel Díaz",
+    "tournament": "Apertura",
     "en": "Club Atlético River Plate",
     "manager_es": "Ramón Ángel Díaz"
    },
@@ -9336,6 +9405,16 @@
     "manager_es": "Javier De la Torre"
    },
    {
+    "season": "1970",
+    "club": "Cruz Azul",
+    "manager": "Raúl Cárdenas",
+    "link": "Club de Fútbol Cruz Azul",
+    "manager_link": "Raúl Cárdenas",
+    "tournament": "México",
+    "en": "Cruz Azul",
+    "manager_es": "Raúl Cárdenas"
+   },
+   {
     "season": "1970–71",
     "club": "América",
     "manager": "José Antonio Roca",
@@ -9470,6 +9549,26 @@
     "manager_es": "Miguel Ángel López"
    },
    {
+    "season": "1985",
+    "club": "América",
+    "manager": "Miguel Ángel López",
+    "link": "Club América",
+    "manager_link": "Miguel Ángel López (futbolista)",
+    "tournament": "Prode",
+    "en": "Club América",
+    "manager_es": "Miguel Ángel López"
+   },
+   {
+    "season": "1986",
+    "club": "Monterrey",
+    "manager": "Francisco Avilán",
+    "link": "Club de Fútbol Monterrey",
+    "manager_link": "Francisco Avilán",
+    "tournament": "México",
+    "en": "C.F. Monterrey",
+    "manager_es": "Francisco Avilán"
+   },
+   {
     "season": "1986–87",
     "club": "Guadalajara",
     "manager": "Alberto Guerra",
@@ -9558,6 +9657,596 @@
     "manager_link": "Manuel Lapuente",
     "en": "Club Necaxa",
     "manager_es": "Manuel Lapuente"
+   },
+   {
+    "season": "1996",
+    "club": "Santos Laguna",
+    "manager": "Alfredo Tena",
+    "link": "Club Santos Laguna",
+    "manager_link": "Alfredo Tena",
+    "tournament": "Invierno",
+    "en": "Santos Laguna",
+    "manager_es": "Alfredo Tena"
+   },
+   {
+    "season": "1997",
+    "club": "Guadalajara",
+    "manager": "Ricardo Ferretti",
+    "link": "Club Deportivo Guadalajara (México)",
+    "manager_link": "Ricardo Ferretti",
+    "tournament": "Verano",
+    "en": "C.D. Guadalajara",
+    "manager_es": "Ricardo Ferretti"
+   },
+   {
+    "season": "1997",
+    "club": "Cruz Azul",
+    "manager": "Luis Fernando Tena",
+    "link": "Club de Fútbol Cruz Azul",
+    "manager_link": "Luis Fernando Tena",
+    "tournament": "Invierno",
+    "en": "Cruz Azul",
+    "manager_es": "Luis Fernando Tena"
+   },
+   {
+    "season": "1998",
+    "club": "Toluca",
+    "manager": "Enrique Meza",
+    "link": "Deportivo Toluca",
+    "manager_link": "Enrique Meza",
+    "tournament": "Verano",
+    "en": "Toluca FC",
+    "manager_es": "Enrique Meza"
+   },
+   {
+    "season": "1998",
+    "club": "Necaxa",
+    "manager": "Raúl Arias",
+    "link": "Club Necaxa",
+    "manager_link": "Raúl Arias",
+    "tournament": "Invierno",
+    "en": "Club Necaxa",
+    "manager_es": "Raúl Arias"
+   },
+   {
+    "season": "1999",
+    "club": "Toluca",
+    "manager": "Enrique Meza",
+    "link": "Deportivo Toluca",
+    "manager_link": "Enrique Meza",
+    "tournament": "Verano",
+    "en": "Toluca FC",
+    "manager_es": "Enrique Meza"
+   },
+   {
+    "season": "1999",
+    "club": "Pachuca",
+    "manager": "Javier Aguirre",
+    "link": "Club de Fútbol Pachuca",
+    "manager_link": "Javier Aguirre",
+    "tournament": "Invierno",
+    "en": "C.F. Pachuca",
+    "manager_es": "Javier Aguirre"
+   },
+   {
+    "season": "2000",
+    "club": "Toluca",
+    "manager": "Enrique Meza",
+    "link": "Deportivo Toluca",
+    "manager_link": "Enrique Meza",
+    "tournament": "Verano",
+    "en": "Toluca FC",
+    "manager_es": "Enrique Meza"
+   },
+   {
+    "season": "2000",
+    "club": "Morelia",
+    "manager": "Luis Fernando Tena",
+    "link": "Club Atlético Monarcas Morelia",
+    "manager_link": "Luis Fernando Tena",
+    "tournament": "Invierno",
+    "en": "Atlético Morelia",
+    "manager_es": "Luis Fernando Tena"
+   },
+   {
+    "season": "2001",
+    "club": "Santos Laguna",
+    "manager": "Fernando Quirarte",
+    "link": "Club Santos Laguna",
+    "manager_link": "Fernando Quirarte",
+    "tournament": "Verano",
+    "en": "Santos Laguna",
+    "manager_es": "Fernando Quirarte"
+   },
+   {
+    "season": "2001",
+    "club": "Pachuca",
+    "manager": "Alfredo Tena",
+    "link": "Club de Fútbol Pachuca",
+    "manager_link": "Alfredo Tena",
+    "tournament": "Invierno",
+    "en": "C.F. Pachuca",
+    "manager_es": "Alfredo Tena"
+   },
+   {
+    "season": "2002",
+    "club": "América",
+    "manager": "Manuel Lapuente",
+    "link": "Club América",
+    "manager_link": "Manuel Lapuente",
+    "tournament": "Verano",
+    "en": "Club América",
+    "manager_es": "Manuel Lapuente"
+   },
+   {
+    "season": "2002",
+    "club": "Toluca",
+    "manager": "Alberto Jorge",
+    "link": "Deportivo Toluca",
+    "manager_link": "Alberto Jorge",
+    "tournament": "Apertura",
+    "en": "Toluca FC",
+    "manager_es": "Alberto Jorge"
+   },
+   {
+    "season": "2003",
+    "club": "Monterrey",
+    "manager": "Daniel Passarella",
+    "link": "Club de Fútbol Monterrey",
+    "manager_link": "Daniel Passarella",
+    "tournament": "Clausura",
+    "en": "C.F. Monterrey",
+    "manager_es": "Daniel Passarella"
+   },
+   {
+    "season": "2003",
+    "club": "Pachuca",
+    "manager": "Víctor Manuel Vucetich",
+    "link": "Club de Fútbol Pachuca",
+    "manager_link": "Víctor Manuel Vucetich",
+    "tournament": "Apertura",
+    "en": "C.F. Pachuca",
+    "manager_es": "Víctor Manuel Vucetich"
+   },
+   {
+    "season": "2004",
+    "club": "UNAM",
+    "manager": "Hugo Sánchez",
+    "link": "Club Universidad Nacional",
+    "manager_link": "Hugo Sánchez",
+    "tournament": "Clausura",
+    "en": "Pumas UNAM",
+    "manager_es": "Hugo Sánchez"
+   },
+   {
+    "season": "2004",
+    "club": "UNAM",
+    "manager": "Hugo Sánchez",
+    "link": "Club Universidad Nacional",
+    "manager_link": "Hugo Sánchez",
+    "tournament": "Apertura",
+    "en": "Pumas UNAM",
+    "manager_es": "Hugo Sánchez"
+   },
+   {
+    "season": "2005",
+    "club": "América",
+    "manager": "Mario Carrillo",
+    "link": "Club América",
+    "manager_link": "Mario Carrillo Zamudio",
+    "tournament": "Clausura",
+    "en": "Club América",
+    "manager_es": "Mario Carrillo"
+   },
+   {
+    "season": "2005",
+    "club": "Toluca",
+    "manager": "Américo Gallego",
+    "link": "Deportivo Toluca",
+    "manager_link": "Américo Gallego",
+    "tournament": "Apertura",
+    "en": "Toluca FC",
+    "manager_es": "Américo Gallego"
+   },
+   {
+    "season": "2006",
+    "club": "Pachuca",
+    "manager": "José Luis Trejo",
+    "link": "Club de Fútbol Pachuca",
+    "manager_link": "José Luis Trejo",
+    "tournament": "Clausura",
+    "en": "C.F. Pachuca",
+    "manager_es": "José Luis Trejo"
+   },
+   {
+    "season": "2006",
+    "club": "Guadalajara",
+    "manager": "José Manuel de la Torre",
+    "link": "Club Deportivo Guadalajara (México)",
+    "manager_link": "José Manuel de la Torre",
+    "tournament": "Apertura",
+    "en": "C.D. Guadalajara",
+    "manager_es": "José Manuel de la Torre"
+   },
+   {
+    "season": "2007",
+    "club": "Pachuca",
+    "manager": "Enrique Meza",
+    "link": "Club de Fútbol Pachuca",
+    "manager_link": "Enrique Meza",
+    "tournament": "Clausura",
+    "en": "C.F. Pachuca",
+    "manager_es": "Enrique Meza"
+   },
+   {
+    "season": "2007",
+    "club": "Atlante",
+    "manager": "José Guadalupe Cruz",
+    "link": "Club de Fútbol Atlante",
+    "manager_link": "José Guadalupe Cruz",
+    "tournament": "Apertura",
+    "en": "Atlante F.C.",
+    "manager_es": "José Guadalupe Cruz"
+   },
+   {
+    "season": "2008",
+    "club": "Santos Laguna",
+    "manager": "Daniel Guzmán",
+    "link": "Club Santos Laguna",
+    "manager_link": "Daniel Guzmán Castañeda",
+    "tournament": "Clausura",
+    "en": "Santos Laguna",
+    "manager_es": "Daniel Guzmán"
+   },
+   {
+    "season": "2008",
+    "club": "Toluca",
+    "manager": "José Manuel de la Torre",
+    "link": "Deportivo Toluca",
+    "manager_link": "José Manuel de la Torre",
+    "tournament": "Apertura",
+    "en": "Toluca FC",
+    "manager_es": "José Manuel de la Torre"
+   },
+   {
+    "season": "2009",
+    "club": "UNAM",
+    "manager": "Ricardo Ferretti",
+    "link": "Club Universidad Nacional",
+    "manager_link": "Ricardo Ferretti",
+    "tournament": "Clausura",
+    "en": "Pumas UNAM",
+    "manager_es": "Ricardo Ferretti"
+   },
+   {
+    "season": "2009",
+    "club": "Monterrey",
+    "manager": "Víctor Manuel Vucetich",
+    "link": "Club de Fútbol Monterrey",
+    "manager_link": "Víctor Manuel Vucetich",
+    "tournament": "Apertura",
+    "en": "C.F. Monterrey",
+    "manager_es": "Víctor Manuel Vucetich"
+   },
+   {
+    "season": "2010",
+    "club": "Toluca",
+    "manager": "José Manuel de la Torre",
+    "link": "Deportivo Toluca",
+    "manager_link": "José Manuel de la Torre",
+    "tournament": "Bicentenario",
+    "en": "Toluca FC",
+    "manager_es": "José Manuel de la Torre"
+   },
+   {
+    "season": "2010",
+    "club": "Monterrey",
+    "manager": "Víctor Manuel Vucetich",
+    "link": "Club de Fútbol Monterrey",
+    "manager_link": "Víctor Manuel Vucetich",
+    "tournament": "Apertura",
+    "en": "C.F. Monterrey",
+    "manager_es": "Víctor Manuel Vucetich"
+   },
+   {
+    "season": "2011",
+    "club": "UNAM",
+    "manager": "Guillermo Vázquez",
+    "link": "Club Universidad Nacional",
+    "manager_link": "Guillermo Vázquez",
+    "tournament": "Clausura",
+    "en": "Pumas UNAM",
+    "manager_es": "Guillermo Vázquez"
+   },
+   {
+    "season": "2011",
+    "club": "Tigres UANL",
+    "manager": "Ricardo Ferretti",
+    "link": "Tigres de la UANL",
+    "manager_link": "Ricardo Ferretti",
+    "tournament": "Apertura",
+    "en": "Tigres UANL",
+    "manager_es": "Ricardo Ferretti"
+   },
+   {
+    "season": "2012",
+    "club": "Santos Laguna",
+    "manager": "Benjamín Galindo",
+    "link": "Club Santos Laguna",
+    "manager_link": "Benjamín Galindo",
+    "tournament": "Clausura",
+    "en": "Santos Laguna",
+    "manager_es": "Benjamín Galindo"
+   },
+   {
+    "season": "2012",
+    "club": "Tijuana",
+    "manager": "Antonio Mohamed",
+    "link": "Club Tijuana",
+    "manager_link": "Antonio Mohamed",
+    "tournament": "Apertura",
+    "en": "Club Tijuana",
+    "manager_es": "Antonio Mohamed"
+   },
+   {
+    "season": "2013",
+    "club": "América",
+    "manager": "Miguel Herrera",
+    "link": "Club América",
+    "manager_link": "Miguel Herrera",
+    "tournament": "Clausura",
+    "en": "Club América",
+    "manager_es": "Miguel Herrera"
+   },
+   {
+    "season": "2013",
+    "club": "León",
+    "manager": "Gustavo Matosas",
+    "link": "Club León",
+    "manager_link": "Gustavo Matosas",
+    "tournament": "Apertura",
+    "en": "Club León",
+    "manager_es": "Gustavo Matosas"
+   },
+   {
+    "season": "2014",
+    "club": "León",
+    "manager": "Gustavo Matosas",
+    "link": "Club León",
+    "manager_link": "Gustavo Matosas",
+    "tournament": "Clausura",
+    "en": "Club León",
+    "manager_es": "Gustavo Matosas"
+   },
+   {
+    "season": "2014",
+    "club": "América",
+    "manager": "Antonio Mohamed",
+    "link": "Club América",
+    "manager_link": "Antonio Mohamed",
+    "tournament": "Apertura",
+    "en": "Club América",
+    "manager_es": "Antonio Mohamed"
+   },
+   {
+    "season": "2015",
+    "club": "Santos Laguna",
+    "manager": "Pedro Caixinha",
+    "link": "Club Santos Laguna",
+    "manager_link": "Pedro Caixinha",
+    "tournament": "Clausura",
+    "en": "Santos Laguna",
+    "manager_es": "Pedro Caixinha"
+   },
+   {
+    "season": "2015",
+    "club": "Tigres UANL",
+    "manager": "Ricardo Ferretti",
+    "link": "Tigres de la UANL",
+    "manager_link": "Ricardo Ferretti",
+    "tournament": "Apertura",
+    "en": "Tigres UANL",
+    "manager_es": "Ricardo Ferretti"
+   },
+   {
+    "season": "2016",
+    "club": "Pachuca",
+    "manager": "Diego Alonso",
+    "link": "Club de Fútbol Pachuca",
+    "manager_link": "Diego Alonso",
+    "tournament": "Clausura",
+    "en": "C.F. Pachuca",
+    "manager_es": "Diego Alonso"
+   },
+   {
+    "season": "2016",
+    "club": "Tigres UANL",
+    "manager": "Ricardo Ferretti",
+    "link": "Tigres de la UANL",
+    "manager_link": "Ricardo Ferretti",
+    "tournament": "Apertura",
+    "en": "Tigres UANL",
+    "manager_es": "Ricardo Ferretti"
+   },
+   {
+    "season": "2017",
+    "club": "Guadalajara",
+    "manager": "Matías Almeyda",
+    "link": "Club Deportivo Guadalajara (México)",
+    "manager_link": "Matías Almeyda",
+    "tournament": "Clausura",
+    "en": "C.D. Guadalajara",
+    "manager_es": "Matías Almeyda"
+   },
+   {
+    "season": "2017",
+    "club": "Tigres UANL",
+    "manager": "Ricardo Ferretti",
+    "link": "Tigres de la UANL",
+    "manager_link": "Ricardo Ferretti",
+    "tournament": "Apertura",
+    "en": "Tigres UANL",
+    "manager_es": "Ricardo Ferretti"
+   },
+   {
+    "season": "2018",
+    "club": "Santos Laguna",
+    "manager": "Robert Siboldi",
+    "link": "Club Santos Laguna",
+    "manager_link": "Robert Dante Siboldi",
+    "tournament": "Clausura",
+    "en": "Santos Laguna",
+    "manager_es": "Robert Dante Siboldi"
+   },
+   {
+    "season": "2018",
+    "club": "América",
+    "manager": "Miguel Herrera",
+    "link": "Club América",
+    "manager_link": "Miguel Herrera",
+    "tournament": "Apertura",
+    "en": "Club América",
+    "manager_es": "Miguel Herrera"
+   },
+   {
+    "season": "2019",
+    "club": "Tigres UANL",
+    "manager": "Ricardo Ferretti",
+    "link": "Tigres de la UANL",
+    "manager_link": "Ricardo Ferretti",
+    "tournament": "Clausura",
+    "en": "Tigres UANL",
+    "manager_es": "Ricardo Ferretti"
+   },
+   {
+    "season": "2019",
+    "club": "Monterrey",
+    "manager": "Antonio Mohamed",
+    "link": "Club de Fútbol Monterrey",
+    "manager_link": "Antonio Mohamed",
+    "tournament": "Apertura",
+    "en": "C.F. Monterrey",
+    "manager_es": "Antonio Mohamed"
+   },
+   {
+    "season": "2020",
+    "club": "León",
+    "manager": "Ignacio Ambríz",
+    "link": "Club León",
+    "manager_link": "Ignacio Ambriz",
+    "tournament": "Apertura",
+    "en": "Club León",
+    "manager_es": "Ignacio Ambriz"
+   },
+   {
+    "season": "2021",
+    "club": "Cruz Azul",
+    "manager": "Juan Reynoso",
+    "link": "Club de Fútbol Cruz Azul",
+    "manager_link": "Juan Reynoso Guzmán",
+    "tournament": "Clausura",
+    "en": "Cruz Azul",
+    "manager_es": "Juan Reynoso"
+   },
+   {
+    "season": "2021",
+    "club": "Atlas",
+    "manager": "Diego Cocca",
+    "link": "Atlas de Guadalajara",
+    "manager_link": "Diego Cocca",
+    "tournament": "Apertura",
+    "en": "Atlas F.C.",
+    "manager_es": "Diego Cocca"
+   },
+   {
+    "season": "2022",
+    "club": "Atlas",
+    "manager": "Diego Cocca",
+    "link": "Atlas de Guadalajara",
+    "manager_link": "Diego Cocca",
+    "tournament": "Clausura",
+    "en": "Atlas F.C.",
+    "manager_es": "Diego Cocca"
+   },
+   {
+    "season": "2022",
+    "club": "Pachuca",
+    "manager": "Guillermo Almada",
+    "link": "Club de Fútbol Pachuca",
+    "manager_link": "Guillermo Almada",
+    "tournament": "Apertura",
+    "en": "C.F. Pachuca",
+    "manager_es": "Guillermo Almada"
+   },
+   {
+    "season": "2023",
+    "club": "Tigres UANL",
+    "manager": "Robert Siboldi",
+    "link": "Tigres de la UANL",
+    "manager_link": "Robert Dante Siboldi",
+    "tournament": "Clausura",
+    "en": "Tigres UANL",
+    "manager_es": "Robert Dante Siboldi"
+   },
+   {
+    "season": "2023",
+    "club": "América",
+    "manager": "André Jardine",
+    "link": "Club América",
+    "manager_link": "André Jardine",
+    "tournament": "Apertura",
+    "en": "Club América",
+    "manager_es": "André Jardine"
+   },
+   {
+    "season": "2024",
+    "club": "América",
+    "manager": "André Jardine",
+    "link": "Club América",
+    "manager_link": "André Jardine",
+    "tournament": "Clausura",
+    "en": "Club América",
+    "manager_es": "André Jardine"
+   },
+   {
+    "season": "2024",
+    "club": "América",
+    "manager": "André Jardine",
+    "link": "Club América",
+    "manager_link": "André Jardine",
+    "tournament": "Apertura",
+    "en": "Club América",
+    "manager_es": "André Jardine"
+   },
+   {
+    "season": "2025",
+    "club": "Toluca",
+    "manager": "Antonio Mohamed",
+    "link": "Deportivo Toluca",
+    "manager_link": "Antonio Mohamed",
+    "tournament": "Clausura",
+    "en": "Toluca FC",
+    "manager_es": "Antonio Mohamed"
+   },
+   {
+    "season": "2025",
+    "club": "Toluca",
+    "manager": "Antonio Mohamed",
+    "link": "Deportivo Toluca",
+    "manager_link": "Antonio Mohamed",
+    "tournament": "Apertura",
+    "en": "Toluca FC",
+    "manager_es": "Antonio Mohamed"
+   },
+   {
+    "season": "2026",
+    "club": "Cruz Azul",
+    "manager": "Joel Huiqui",
+    "link": "Club de Fútbol Cruz Azul",
+    "manager_link": "Joel Huiqui",
+    "tournament": "Clausura",
+    "en": "Cruz Azul",
+    "manager_es": "Joel Huiqui"
    }
   ]
  },

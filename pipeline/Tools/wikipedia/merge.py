@@ -271,3 +271,13 @@ def apply_managers(clubs, comps, honours, report):
             if label is None: report["treinadores_sem_epoca"].append(f"{comp_id} {row['season']} {row['club']}"); continue
             h.setdefault("coaches", {})[label] = row["manager"]; n += 1
         report["treinadores"][comp_id] = f"{n} de {len(page['rows'])}"
+    # Épocas que a lista de treinadores ainda não tem (o título acaba de ser ganho): o treinador do artigo da época, lido por
+    # harvest_latest_coaches.py. A lista, quando já o tem, ganha sempre.
+    path = os.path.join(here, "latest_coaches.json")
+    report["treinadores_do_artigo"] = []
+    for comp_id, seasons in (json.load(open(path)) if os.path.exists(path) else {}).items():
+        for label, row in seasons.items():
+            h = honours.get((row["club"], comp_id))
+            if h is None or label not in h.get("seasons", []) or label in h.get("coaches", {}): continue
+            h.setdefault("coaches", {})[label] = row["coach"]
+            report["treinadores_do_artigo"].append(f"{comp_id} {label} {row['club']}: {row['coach']}")
