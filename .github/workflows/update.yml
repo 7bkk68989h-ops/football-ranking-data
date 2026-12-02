@@ -5,7 +5,7 @@
 name: Atualizar dados
 on:
   schedule:
-    - cron: "0 5 * * 1"        # segundas-feiras, 05:00 UTC
+    - cron: "0 5 * * *"        # todos os dias, 05:00 UTC
   workflow_dispatch:
   push:
     branches: [main]
@@ -34,6 +34,7 @@ jobs:
           python3 Tools/wikipedia/harvest_managers.py
           python3 Tools/wikipedia/harvest_pt_taca.py
           python3 Tools/wikipedia/harvest_seasons.py
+          python3 Tools/wikipedia/harvest_finals.py --recent || echo "Finais recentes: sem resposta, ficam as anteriores."
           python3 Tools/wikidata/convert.py
           python3 Tools/wikipedia/harvest_dates.py || echo "Datas dos títulos: sem resposta, ficam as anteriores."
           python3 Tools/wikidata/convert.py
