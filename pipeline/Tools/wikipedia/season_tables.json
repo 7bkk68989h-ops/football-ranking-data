@@ -6456,6 +6456,21 @@
    ],
    "runnerUp": "Colombe Sportive",
    "runnerUpLink": "Colombe Sportive du Dja et Lobo"
+  },
+  {
+   "season": "2026",
+   "winners": [
+    "Panthère Sportive du Ndé FC"
+   ],
+   "winnerLinks": [
+    "Panthère du Ndé"
+   ],
+   "score": [
+    1,
+    0
+   ],
+   "runnerUp": "Dauphine Academy Sport Center",
+   "runnerUpLink": null
   }
  ],
  "qa-taca": [
@@ -10370,6 +10385,22 @@
    "runnerUp": "Henan",
    "runnerUpLink": "Henan F.C.",
    "venue": "Suzhou Olympic Sports Centre, Suzhou"
+  },
+  {
+   "season": "2026",
+   "winners": [
+    "Shanghai Port"
+   ],
+   "winnerLinks": [
+    "Shanghai Port F.C."
+   ],
+   "score": [
+    5,
+    1
+   ],
+   "runnerUp": "Yunnan Yukun",
+   "runnerUpLink": "Yunnan Yukun F.C.",
+   "venue": "Suzhou Olympic Sports Centre, Suzhou"
   }
  ],
  "si-taca": [
@@ -13561,8 +13592,8 @@
     "FC Seoul"
    ],
    "competition": "K League 1",
-   "runnerUp": null,
-   "runnerUpLink": null
+   "runnerUp": "Daejeon Hana Citizen",
+   "runnerUpLink": "Daejeon Hana Citizen"
   }
  ],
  "be-taca": [

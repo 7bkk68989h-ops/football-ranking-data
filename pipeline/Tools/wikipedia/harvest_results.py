@@ -7,10 +7,12 @@ here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here)
 from wp import tables, grid, fetch
 from harvest_canada_old import _rows
 
-PAGES = {"uy-copaliga": "Copa de la Liga AUF"}
+# FIFA Intercontinental Cup (pedido do Pedro, 19 dez. 2026: faltava o título do PSG): a prova anual da FIFA desde 2024, que não é a
+# antiga Taça Intercontinental de 1960–2004 (fifa-ic). A tabela "Finals" tem duas linhas de cabeçalho: Winners = Country + Club.
+PAGES = {"uy-copaliga": "Copa de la Liga AUF", "fifa-intercontinental": "FIFA Intercontinental Cup"}
 
 def champions(title):
-    out = []
+    out = []; country = {}
     for t in tables(title):
         g = grid(t)
         if not g: continue
@@ -18,13 +20,20 @@ def champions(title):
         yi = next((i for i, h in enumerate(head) if re.fullmatch(r"Year|Season|Edition", h, re.I)), None)
         wi = next((i for i, h in enumerate(head) if re.fullmatch(r"Champions?|Winners?", h, re.I)), None)
         if yi is None or wi is None: continue
+        ci = None
+        if len(g) > 1 and head.count(head[wi]) == 2:   # "Winners" por cima de "Country" e "Club"
+            under = {g[1][i]["text"].strip(): i for i, h in enumerate(head) if h == head[wi]}
+            if {"Country", "Club"} <= set(under): ci, wi = under["Country"], under["Club"]
         for r in g[1:]:
             if len(r) <= max(yi, wi): continue
             y = re.search(r"\d{4}(?:–\d{2})?", r[yi]["text"])
             name = re.sub(r"\s*\(\d+\)\s*$", "", r[wi]["text"]).strip()   # "Progreso (1)" -> "Progreso"
-            if y and name: out.append((y.group(), name, r[wi].get("link")))
+            if y and name and not re.search(r"TBD|TBA|to be ", name, re.I): out.append((y.group(), name, r[wi].get("link")))
+            if y and name and ci is not None: country[name] = r[ci]["text"].strip()
         if out: break
-    return _rows(out)
+    rows = _rows(out)
+    for r in rows: r["country"] = country.get(r["club"]) or r["country"]   # provas internacionais: o merge precisa do país do clube
+    return rows
 
 def harvest():
     """comp -> {"page", "revid", "rows"}; falha se uma página já não tem a lista de edições."""

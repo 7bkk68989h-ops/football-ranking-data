@@ -292,6 +292,12 @@
    "defunct": true
   },
   {
+   "id": "fifa-intercontinental",
+   "name": "FIFA Intercontinental Cup",
+   "level": "world",
+   "kind": "intercontinental"
+  },
+  {
    "id": "fifa-cwc",
    "name": "FIFA Club World Cup",
    "level": "world",

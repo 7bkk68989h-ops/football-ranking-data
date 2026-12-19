@@ -17,7 +17,7 @@ COMPS = {
  "conmebol-lib": ["Copa Libertadores finals", "Copa Libertadores final"], "conmebol-sud": ["Copa Sudamericana finals", "Copa Sudamericana final"],
  "caf-cl": ["African Cup of Champions Clubs final", "CAF Champions League final"],
  "afc-cl": ["Asian Club Championship final", "AFC Champions League final", "AFC Champions League Elite final"],
- "fifa-ic": ["Intercontinental Cup"], "fifa-cwc": ["FIFA Club World Cup final", "FIFA Club World Championship final"],
+ "fifa-ic": ["Intercontinental Cup"], "fifa-intercontinental": ["FIFA Intercontinental Cup final"], "fifa-cwc": ["FIFA Club World Cup final", "FIFA Club World Championship final"],
  "pt-taca": ["Taça de Portugal final"], "pt-supertaca": ["Supertaça Cândido de Oliveira", "Supertaça de Portugal"], "pt-tacaliga": ["Taça da Liga final"],
  "es-copa": ["Copa del Rey final", "Copa del Generalísimo final", "Copa del Presidente de la República final"],
  "es-super": ["Supercopa de España final", "Supercopa de España"],

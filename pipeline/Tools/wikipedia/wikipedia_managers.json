@@ -4424,7 +4424,7 @@
  "uy-liga": {
   "lang": "en",
   "page": "Liga AUF Uruguaya",
-  "revid": 1389056464,
+  "revid": 1390000681,
   "rows": [
    {
     "season": "1932",
@@ -5163,13 +5163,21 @@
     "link": "Club Nacional de Football",
     "manager_link": "Jadson Viera",
     "en": "Club Nacional de Football"
+   },
+   {
+    "season": "2026",
+    "club": "Peñarol",
+    "manager": "Diego Aguirre",
+    "link": "Peñarol",
+    "manager_link": "Diego Aguirre",
+    "en": "Peñarol"
    }
   ]
  },
  "ar-liga": {
   "lang": "es",
   "page": "Anexo:Entrenadores campeones de la Primera División de Argentina",
-  "revid": 176204530,
+  "revid": 176796223,
   "rows": [
    {
     "season": "1931",
@@ -6456,7 +6464,7 @@
    {
     "season": "2025",
     "club": "Platense",
-    "manager": "Sergio Gómez y Flavio Orsi",
+    "manager": "Sergio Gómez y Favio Orsi",
     "link": "Club Atlético Platense",
     "manager_link": "Sergio Omar Gómez",
     "tournament": "Apertura",
@@ -6490,6 +6498,16 @@
     "tournament": "Apertura",
     "en": "Club Atlético Belgrano",
     "manager_es": "Ricardo Zielinski"
+   },
+   {
+    "season": "2026",
+    "club": "River Plate",
+    "manager": "Leonardo Ponzio",
+    "link": "Club Atlético River Plate",
+    "manager_link": "Leonardo Ponzio",
+    "tournament": "Clausura",
+    "en": "Club Atlético River Plate",
+    "manager_es": "Leonardo Ponzio"
    },
    {
     "season": "2026",
@@ -9006,7 +9024,7 @@
  "mx-liga": {
   "lang": "es",
   "page": "Anexo:Entrenadores campeones de la Primera División de México",
-  "revid": 173628176,
+  "revid": 176739892,
   "rows": [
    {
     "season": "1922–23",
@@ -10247,13 +10265,23 @@
     "tournament": "Clausura",
     "en": "Cruz Azul",
     "manager_es": "Joel Huiqui"
+   },
+   {
+    "season": "2026",
+    "club": "Cruz Azul",
+    "manager": "Joel Huiqui",
+    "link": "Club de Fútbol Cruz Azul",
+    "manager_link": "Joel Huiqui",
+    "tournament": "Apertura",
+    "en": "Cruz Azul",
+    "manager_es": "Joel Huiqui"
    }
   ]
  },
  "ve-liga": {
   "lang": "es",
   "page": "Anexo:Entrenadores campeones de la Primera División de Venezuela",
-  "revid": 173244451,
+  "revid": 176769713,
   "rows": [
    {
     "season": "1957",
@@ -10832,7 +10860,7 @@
  "pe-liga": {
   "lang": "es",
   "page": "Anexo:Entrenadores campeones de la Primera División del Perú",
-  "revid": 170932942,
+  "revid": 176770208,
   "rows": [
    {
     "season": "1927",
@@ -11683,6 +11711,15 @@
     "manager_link": "Jorge Fossati",
     "en": "Club Universitario de Deportes",
     "manager_es": "Jorge Fossati"
+   },
+   {
+    "season": "2026",
+    "club": "Alianza Lima",
+    "manager": "Pablo Guede",
+    "link": "Club Alianza Lima",
+    "manager_link": "Pablo Guede",
+    "en": "Alianza Lima",
+    "manager_es": "Pablo Guede"
    }
   ]
  },

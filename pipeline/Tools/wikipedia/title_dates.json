@@ -65,7 +65,8 @@
    "source": "Wikipedia",
    "tournaments": {
     "belgrano": "Torneo Apertura",
-    "boca": "Campeón de Liga"
+    "boca": "Campeón de Liga",
+    "river": "Torneo Apertura"
    }
   }
  },
@@ -90,6 +91,11 @@
   "2025": {
    "article": "2025 Copa Argentina",
    "date": "2025-11-05",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Copa Argentina",
+   "date": "2026-12-02",
    "source": "Wikipedia"
   }
  },
@@ -246,6 +252,11 @@
    "article": "2024 Copa do Brasil",
    "date": "2024-11-10",
    "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Copa do Brasil",
+   "date": "2026-12-06",
+   "source": "Wikipedia"
   }
  },
  "br-liga": {
@@ -278,7 +289,7 @@
   },
   "2026": {
    "article": "2026 Belarusian Premier League",
-   "date": "2026-11-29",
+   "date": "2026-11-28",
    "source": "Wikipedia"
   }
  },
@@ -296,13 +307,6 @@
   "2026": {
    "article": "2025–26 Belarusian Cup",
    "date": "2026-05-16",
-   "source": "Wikipedia"
-  }
- },
- "ca-taca": {
-  "2026": {
-   "article": "2026 Canadian Championship",
-   "date": "2026-10-21",
    "source": "Wikipedia"
   }
  },
@@ -374,6 +378,11 @@
    "article": "2025 Copa Chile",
    "date": "2025-12-10",
    "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Copa Chile",
+   "date": "2026-12-13",
+   "source": "Wikipedia"
   }
  },
  "cn-liga": {
@@ -403,18 +412,14 @@
    "article": "2025 Chinese FA Cup",
    "date": "2025-12-06",
    "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Chinese FA Cup",
+   "date": "2026-12-06",
+   "source": "Wikipedia"
   }
  },
  "co-liga": {
-  "2024": {
-   "article": "2024 Liga DIMAYOR",
-   "clubs": {},
-   "source": "Wikipedia",
-   "tournaments": {
-    "atletico-bucaramanga": "Torneo Apertura",
-    "atletico-nacional": "Torneo Finalización"
-   }
-  },
   "2025": {
    "article": "2025 Liga DIMAYOR",
    "clubs": {},
@@ -429,7 +434,8 @@
    "clubs": {},
    "source": "Wikipedia",
    "tournaments": {
-    "junior": "Torneo Apertura"
+    "junior": "Torneo Finalización",
+    "santa-fe": "Torneo Finalización"
    }
   }
  },
@@ -442,20 +448,6 @@
   "2025": {
    "article": "2025 Copa Colombia",
    "date": "2025-12-17",
-   "source": "Wikipedia"
-  }
- },
- "conmebol-lib": {
-  "2026": {
-   "article": "2026 Copa Libertadores",
-   "date": "2026-11-28",
-   "source": "Wikipedia"
-  }
- },
- "conmebol-sud": {
-  "2026": {
-   "article": "2026 Copa Sudamericana",
-   "date": "2026-11-21",
    "source": "Wikipedia"
   }
  },
@@ -656,6 +648,11 @@
    "article": "2025 Veikkausliiga",
    "date": "2025-10-26",
    "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Veikkausliiga",
+   "date": "2026-11-01",
+   "source": "Wikipedia"
   }
  },
  "fi-taca": {
@@ -719,6 +716,11 @@
    "article": "2025 Erovnuli Liga",
    "date": "2025-12-06",
    "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Erovnuli Liga",
+   "date": "2026-12-05",
+   "source": "Wikipedia"
   }
  },
  "ge-supertaca": {
@@ -747,6 +749,11 @@
   "2025": {
    "article": "2025 Georgian Cup",
    "date": "2025-12-10",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Georgian Cup",
+   "date": "2026-12-12",
    "source": "Wikipedia"
   }
  },
@@ -985,6 +992,11 @@
    "article": "2025 K League 1",
    "date": "2025-11-30",
    "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 K League 1",
+   "date": "2026-12-06",
+   "source": "Wikipedia"
   }
  },
  "ma-liga": {
@@ -1030,6 +1042,11 @@
   "2025 Clausura": {
    "article": "Clausura 2025 Liga MX final phase",
    "date": "2025-05-25",
+   "source": "Wikipedia"
+  },
+  "2026 Apertura": {
+   "article": "Apertura 2026 Liga MX final phase",
+   "date": "2026-12-13",
    "source": "Wikipedia"
   },
   "2026 Clausura": {
@@ -1081,6 +1098,11 @@
   "2025": {
    "article": "2025 Eliteserien",
    "date": "2025-11-30",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Eliteserien",
+   "date": "2026-12-13",
    "source": "Wikipedia"
   }
  },
@@ -1534,6 +1556,11 @@
    "article": "2025 Liga AUF Uruguaya",
    "date": "2025-11-30",
    "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Liga AUF Uruguaya",
+   "date": "2026-12-06",
+   "source": "Wikipedia"
   }
  },
  "uy-supertaca": {
@@ -1569,6 +1596,11 @@
   "2025": {
    "article": "2025 Copa Venezuela",
    "date": "2025-10-08",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Copa Venezuela",
+   "date": "2026-12-01",
    "source": "Wikipedia"
   }
  },
