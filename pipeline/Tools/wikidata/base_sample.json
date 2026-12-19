@@ -288,8 +288,7 @@
    "id": "fifa-ic",
    "name": "Intercontinental Cup",
    "level": "world",
-   "kind": "intercontinental",
-   "defunct": true
+   "kind": "intercontinental"
   },
   {
    "id": "fifa-intercontinental",

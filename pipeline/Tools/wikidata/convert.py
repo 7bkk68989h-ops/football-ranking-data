@@ -219,6 +219,22 @@ for comp, targets in SPLIT_TOURNAMENTS.items():
             h["tournaments"].pop(season)
             report["torneos_separados"].append(f"{key[0]} {season} -> {cid}")
         if not h.get("seasons") and not h.get("count") and not h.get("finals"): del honours[key]
+# A FIFA Intercontinental Cup (desde 2024) e a Taça Intercontinental (1960–2004) são uma só prova na app, "Intercontinental Cup"
+# (decisão do Pedro, 19 dez. 2026). Recolhem-se à parte, porque têm páginas diferentes, e juntam-se aqui, no fim.
+JOIN_COMPETITIONS = {"fifa-intercontinental": "fifa-ic"}
+report["provas_juntas"] = []
+for source, target in JOIN_COMPETITIONS.items():
+    for key in [k for k in honours if k[1] == source]:
+        new = honours.pop(key); old = honours.get((key[0], target))
+        if old is None: honours[(key[0], target)] = {**new, "competition": target}
+        else:
+            total = sum(max(len(h.get("finals") or []), len(h.get("seasons") or []), h.get("count") or 0) for h in (old, new))
+            for f in ("seasons", "finals"):
+                if old.get(f) or new.get(f): old[f] = sorted((old.get(f) or []) + (new.get(f) or []), key=lambda x: x if f == "seasons" else x["season"])
+            if new.get("dates"): old.setdefault("dates", {}).update(new["dates"])
+            old["count"] = total
+        report["provas_juntas"].append(f"{key[0]} {source} -> {target}")
+    comps.pop(source, None)
 # Artigo de cada clube na Wikipédia, para Tools/crests/harvest.py (símbolos só em Debug; fora do git).
 # A pasta não existe na tarefa automática do GitHub.
 os.makedirs(os.path.join(root, 'Tools/crests'), exist_ok=True)

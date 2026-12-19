@@ -11924,6 +11924,23 @@
    "runnerUp": "Vancouver Whitecaps",
    "runnerUpLink": null,
    "venue": "Chase Stadium"
+  },
+  {
+   "season": "2026",
+   "winners": [
+    "Vancouver Whitecaps"
+   ],
+   "winnerLinks": [
+    null
+   ],
+   "source": "de.wikipedia: MLS Cup",
+   "score": [
+    1,
+    0
+   ],
+   "runnerUp": "New England Revolution",
+   "runnerUpLink": null,
+   "venue": "BC Place Stadium"
   }
  ],
  "il-liga": [
