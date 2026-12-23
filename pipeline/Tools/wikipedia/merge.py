@@ -26,8 +26,10 @@ CLUB_COUNTRY = {"Dynamo Kyiv": "UA", "Dinamo Tbilisi": "GE", "Slovan Bratislava"
 EXTRA_COUNTRIES = {"GE": "UEFA"}
 # Clubes que jogam o campeonato de outro país: os canadianos da MLS continuam a ser do Canadá.
 GUEST_CLUBS = {"Toronto FC": "CA", "Vancouver Whitecaps FC": "CA", "CF Montréal": "CA", "Montreal Impact": "CA"}
-EXCLUDED = {"SA"}   # o Pedro pediu para tirar a Arábia Saudita (3 out. 2026)
+EXCLUDED = set()   # países a deixar de fora; a Arábia Saudita saiu a 3 out. 2026 e voltou a 23 dez. 2026 (pedidos do Pedro)
 SKIP_ROWS = {"Total", "Totals"}
+# Ids fixos para clubes novos cujo nome já é o id de um clube de outro país (o Al-Ahli do Qatar é "al-ahli" desde antes).
+CLUB_IDS = {("Al-Ahli", "SA"): "al-ahli-sa"}
 # Campeonatos jogados em duas metades de ano cuja página só dá o ano final: mostram-se como "2003–04".
 END_YEAR_LEAGUES = {"pt-liga"}
 
@@ -89,6 +91,9 @@ SAME_CLUB = {
 FOREIGN_WINNERS = {"Rapid Wien", "First Vienna"}
 # Cores, padrão e iniciais de clubes que só vêm da Wikipédia (nome curto -> iniciais, cor 1, cor 2, padrão).
 EXTRA_KNOWN = {
+ # Arábia Saudita (23 dez. 2026): "nome|país", porque há clubes com o mesmo nome noutros países (Al-Ahli do Qatar)
+ "Al-Hilal|SA": ("HIL", "#0050A0", "#FFFFFF", "plain"), "Al-Nassr|SA": ("NAS", "#FFD100", "#0A2D6E", "plain"), "Al-Ittihad|SA": ("ITT", "#FFD100", "#111111", "stripes"),
+ "Al-Ahli|SA": ("AHL", "#00843D", "#FFFFFF", "plain"),
  "Rangers": ("RAN", "#1B458F", "#FFFFFF", "plain"), "Aberdeen": ("ABE", "#E2001A", "#FFFFFF", "plain"), "Anderlecht": ("AND", "#51318F", "#FFFFFF", "plain"),
  "KV Mechelen": ("KVM", "#FFD100", "#E2001A", "stripes"), "Galatasaray": ("GAL", "#A90432", "#FDB912", "halves"), "CSKA Moscow": ("CSK", "#E2001A", "#0A3F86", "halves"),
  "Zenit Saint Petersburg": ("ZEN", "#0098D4", "#FFFFFF", "plain"), "Shakhtar Donetsk": ("SHA", "#F58113", "#111111", "stripes"), "Dynamo Kyiv": ("DYK", "#FFFFFF", "#0A5EB0", "plain"),
@@ -217,10 +222,11 @@ def merge(clubs, comps, honours, countries):
                 short = ALIASES.get(name, name)
                 k = known_by_name.get(target)
                 if k: short, abbr, c1, c2, kit = k
+                elif f"{short}|{code}" in EXTRA_KNOWN: abbr, c1, c2, kit = EXTRA_KNOWN[f"{short}|{code}"]
                 elif short in EXTRA_KNOWN: abbr, c1, c2, kit = EXTRA_KNOWN[short]
                 elif row.get("link") in COLORS: abbr = re.sub(r"[^A-Za-zÀ-ÿ0-9]", "", short)[:3].upper(); c1, c2, kit = COLORS[row["link"]]
                 else: abbr, c1, c2, kit = re.sub(r"[^A-Za-zÀ-ÿ0-9]", "", short)[:3].upper(), *NEUTRAL, "plain"
-                cid = slug(short)
+                cid = CLUB_IDS.get((short, code)) or slug(short)
                 if cid in clubs: cid = f"{cid}-{code.lower()}"
                 club = {"id": cid, "name": short if name in RENAMED else name, "shortName": short, "country": code, "colors": [c1, c2], "kit": kit, "abbreviation": abbr}
                 clubs[cid] = club; index.setdefault(target, []).append(club); report["novos"].append(f"{short} ({code})")
