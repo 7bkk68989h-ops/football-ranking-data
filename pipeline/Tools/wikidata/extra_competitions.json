@@ -974,5 +974,23 @@
   "country": "FI",
   "confederation": "UEFA",
   "kind": "leagueCup"
+ },
+ "sa-liga": {
+  "name": "Saudi Pro League",
+  "country": "SA",
+  "confederation": "AFC",
+  "kind": "league"
+ },
+ "sa-taca": {
+  "name": "King's Cup",
+  "country": "SA",
+  "confederation": "AFC",
+  "kind": "cup"
+ },
+ "sa-supertaca": {
+  "name": "Saudi Super Cup",
+  "country": "SA",
+  "confederation": "AFC",
+  "kind": "superCup"
  }
 }

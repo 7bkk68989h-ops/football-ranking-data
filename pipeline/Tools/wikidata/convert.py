@@ -241,7 +241,7 @@ os.makedirs(os.path.join(root, 'Tools/crests'), exist_ok=True)
 json.dump({c["id"]: c["_wiki"] for c in clubs.values() if c.get("_wiki")},
           open(os.path.join(root, 'Tools/crests/club_articles.json'), 'w'), ensure_ascii=False, indent=1, sort_keys=True)
 for c in clubs.values(): c.pop("_wiki", None)
-# Países retirados a pedido do Pedro (Arábia Saudita): clubes e troféus saem, venham de onde vierem.
+# Países retirados a pedido do Pedro (EXCLUDED, em merge.py; agora nenhum): clubes e troféus saem, venham de onde vierem.
 from merge import EXCLUDED
 for k in [k for k in honours if clubs[k[0]]["country"] in EXCLUDED]: del honours[k]
 

@@ -10,13 +10,13 @@ with contextlib.redirect_stdout(io.StringIO()):
     from harvest import PAGES
 PAGES = dict(PAGES, **{"bg-taca": "List of Bulgarian Cup finals", "be-taca": "List of Belgian Cup finals", "us-taca": "List of U.S. Open Cup finals"})
 
-COMPS = "sct-liga pl-liga ru-liga bg-taca cm-liga cm-taca qa-taca za-taca gh-taca th-taca hr-liga cn-taca si-taca by-liga us-liga il-liga kr-liga be-taca us-taca bg-liga hr-taca hr-supertaca".split()
+COMPS = "sct-liga pl-liga ru-liga bg-taca cm-liga cm-taca qa-taca za-taca gh-taca th-taca hr-liga cn-taca si-taca by-liga us-liga il-liga kr-liga be-taca us-taca bg-liga hr-taca hr-supertaca sa-liga".split()
 SEASON = re.compile(r"^(vte\s+)?(season|year|year/season|edition)\b", re.I)
 WINNER = re.compile(r"^(?!.*runner)(.*\b)?(winners?|champions?|champion\(s\))\b", re.I)
 SCORE = re.compile(r"^(score|result)", re.I)
 RUNNER = re.compile(r"runners?[- –]?up|finalist", re.I)
 VENUE = re.compile(r"venue|stadium", re.I)
-SKIP = re.compile(r"not finished|not held|no championship|no competition|not played|suspended|cancel|abandon|not awarded|postponed|won the double|n/a|^—$|^–$", re.I)
+SKIP = re.compile(r"not finished|not completed|not held|no championship|no competition|not played|suspended|cancel|abandon|not awarded|postponed|won the double|n/a|^—$|^–$", re.I)
 
 # Tabelas da página que não são a primeira divisão nem o campeonato nacional (regionais, 2.ª divisão, prémios).
 SKIP_TABLE = {"ru-liga": r"SFSR|USSR championship|First Group", "pl-liga": r"Kraków Championship"}

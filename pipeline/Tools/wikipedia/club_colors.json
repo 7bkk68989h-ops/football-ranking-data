@@ -289,6 +289,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Al Faisaly FC": [
+"#600020",
+"#FFFFFF",
+"plain"
+],
 "Al Hilal SFC": [
 "#0000DF",
 "#0040FF",
@@ -297,6 +302,11 @@
 "Al Jazira Club": [
 "#FFFFFF",
 "#111111",
+"plain"
+],
+"Al Nassr FC": [
+"#FFD100",
+"#000044",
 "plain"
 ],
 "Al Rayyan SC": [
@@ -329,6 +339,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Al-Ahli Saudi FC": [
+"#FFFFFF",
+"#008456",
+"plain"
+],
 "Al-Arabi SC (Qatar)": [
 "#EF0000",
 "#FFFFFF",
@@ -337,6 +352,11 @@
 "Al-Duhail SC": [
 "#CE0000",
 "#000060",
+"plain"
+],
+"Al-Ettifaq Club": [
+"#006B3C",
+"#FFFFFF",
 "plain"
 ],
 "Al-Gharafa SC": [
@@ -367,6 +387,11 @@
 "Al-Shaab CSC": [
 "#E2001A",
 "#0A5EB0",
+"plain"
+],
+"Al-Shabab FC (Riyadh)": [
+"#FFFFFF",
+"#111111",
 "plain"
 ],
 "Al-Wakrah SC": [
