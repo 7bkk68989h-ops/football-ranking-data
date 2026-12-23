@@ -37,6 +37,12 @@ def apply(clubs, comps, honours):
             entry = years.get(str(year))
             if not entry: continue
             ms = entry["matches"]
+            # Supertaças com final a quatro no mesmo artigo (Chile, Equador, Egito, Geórgia, Tunísia): a final é o último jogo.
+            # Só conta se for o último em data e o clube o tiver jogado (23 dez. 2026; antes ficavam sem jogo).
+            pairs = [{m["team1"]["name"], m["team2"]["name"]} for m in ms]
+            if comp["kind"] == "superCup" and len(ms) > 1 and any(p != pairs[-1] for p in pairs) and ms[-1]["date"] \
+                    and all((m["date"] or "") <= ms[-1]["date"] for m in ms) and (is_club(ms[-1]["team1"], club) or is_club(ms[-1]["team2"], club)):
+                ms = [m for m, p in zip(ms, pairs) if p == pairs[-1] and m["date"] == ms[-1]["date"]][-1:]
             sides = [0 if is_club(m["team1"], club) else 1 if is_club(m["team2"], club) else None for m in ms]
             if None in sides:
                 if label: report["sem_o_clube"].append(f"{club['shortName']} {comp_id} {year} ({entry['title']})")

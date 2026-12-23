@@ -133,6 +133,22 @@ def templates(text, names=("football box", "footballbox", "football box collapsi
             else: i += 1
     return [{"box": text[a:b], "after": text[b:(spans[k + 1][0] if k + 1 < len(spans) else len(text))][:16000]} for k, (a, b) in enumerate(spans)]
 
+def page_boxes(text):
+    """As fichas de um artigo. Nas edições com final a quatro (Supercoppa Italiana desde 2023–24, Supercopa de España) o artigo da edição
+    tem as meias-finais e a final vem de outro artigo transcluído ({{:2025 Supercoppa Italiana final (December)}}): fica só a final
+    (23 dez. 2026: a Supercoppa da Lazio, do Napoli e do Milan estavam sem jogo, porque só se liam as meias-finais)."""
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    finals = [t.strip() for t in re.findall(r"\{\{\s*:([^{}|]*\bfinal\b[^{}|]*)\}\}", text, re.I)]
+    if finals:
+        d = api({"action": "query", "prop": "revisions", "rvprop": "content", "rvslots": "main", "redirects": 1, "titles": "|".join(finals[:20])})
+        got = {p["title"]: (p.get("revisions") or [{}])[0].get("slots", {}).get("main", {}).get("content", "") for p in d["query"].get("pages", [])}
+        for step in ("normalized", "redirects"):
+            for m in d["query"].get(step, []):
+                if m["to"] in got: got[m["from"]] = got[m["to"]]
+        inner = [b for t in finals for b in templates(re.sub(r"<!--.*?-->", "", got.get(t, ""), flags=re.S))]
+        if inner: return inner
+    return templates(text)
+
 def fetch_boxes(found):
     boxes = json.load(open(BOXES)) if os.path.exists(BOXES) else {}
     todo = sorted({t for c in found.values() for t in c.values()} - set(boxes))
@@ -144,7 +160,7 @@ def fetch_boxes(found):
             for m in d["query"].get(step, []): back[m["to"]] = back.get(m["from"], m["from"])
         for page in d["query"].get("pages", []):
             text = (page.get("revisions") or [{}])[0].get("slots", {}).get("main", {}).get("content", "")
-            boxes[back.get(page["title"], page["title"])] = templates(re.sub(r"<!--.*?-->", "", text, flags=re.S))
+            boxes[back.get(page["title"], page["title"])] = page_boxes(text)
         for t in batch: boxes.setdefault(t, [])
         json.dump(boxes, open(BOXES, "w"), ensure_ascii=False)
         print(f"{min(i + 20, len(todo))}/{len(todo)}", flush=True); time.sleep(1.5)
@@ -312,6 +328,9 @@ def recent():
             for year in (y - 1, y):
                 for t in (f"{year} {phrase}", f"{year - 1}–{year % 100:02d} {phrase}", f"{phrase} {year}"):
                     want.setdefault(t, (comp, str(year_of(t, phrase)), None))
+            # a época que começa este ano: "2026–27 Supercoppa Italiana", jogada em dez. 2026 (23 dez. 2026: a da Lazio não entrava)
+            t = f"{y}–{(y + 1) % 100:02d} {phrase}"
+            want.setdefault(t, (comp, str(year_of(t, phrase)), None))
     for comp, arts in SEASON_ARTICLES.items():
         for year, (title, tail) in arts.items():
             if int(year) >= y - 1: want[title] = (comp, year, tail)
@@ -324,7 +343,7 @@ def recent():
             for m in d["query"].get(step, []): back[m["to"]] = back.get(m["from"], m["from"])
         for page in d["query"].get("pages", []):
             text = (page.get("revisions") or [{}])[0].get("slots", {}).get("main", {}).get("content", "")
-            if text: boxes[back.get(page["title"], page["title"])] = templates(re.sub(r"<!--.*?-->", "", text, flags=re.S))
+            if text: boxes[back.get(page["title"], page["title"])] = page_boxes(text)
         time.sleep(1.5)
     novas, mudaram = [], []
     for title, items in sorted(boxes.items()):
