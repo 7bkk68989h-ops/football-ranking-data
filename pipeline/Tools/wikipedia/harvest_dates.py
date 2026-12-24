@@ -35,7 +35,7 @@ ARTICLES = {
     "uy-liga": "Uruguayan Primera División", "eg-liga": "Egyptian Premier League", "uefa-cl": "UEFA Champions League",
     "uefa-el": "UEFA Europa League", "uefa-ecl": "UEFA Conference League", "uefa-super": "UEFA Super Cup",
     "conmebol-lib": "Copa Libertadores", "conmebol-sud": "Copa Sudamericana", "caf-cl": "CAF Champions League",
-    "afc-cl": "AFC Champions League Elite", "fifa-cwc": "FIFA Club World Cup", "fifa-ic": "FIFA Intercontinental Cup",
+    "afc-cl": "AFC Champions League Elite", "concacaf-cl": "CONCACAF Champions Cup", "fifa-cwc": "FIFA Club World Cup", "fifa-ic": "FIFA Intercontinental Cup",
     "hr-supertaca": "Croatian Football Super Cup", "hr-taca": "Croatian Football Cup", "us-liga": "Major League Soccer",
     "mx-liga": "Liga MX", "au-liga": "A-League Men", "ie-liga": "League of Ireland Premier Division", "gr-liga": "Super League Greece",
 }

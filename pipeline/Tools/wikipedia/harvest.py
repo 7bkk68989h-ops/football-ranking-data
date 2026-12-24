@@ -20,6 +20,7 @@ PAGES = {
  "uefa-cl": "List of European Cup and UEFA Champions League finals", "uefa-el": "UEFA Cup and Europa League records and statistics",
  "uefa-cwc": "UEFA Cup Winners' Cup", "uefa-ecl": "UEFA Conference League", "uefa-super": "UEFA Super Cup",
  "conmebol-lib": "Copa Libertadores", "conmebol-sud": "Copa Sudamericana", "caf-cl": "CAF Champions League", "afc-cl": "AFC Champions League Elite",
+ "concacaf-cl": "CONCACAF Champions Cup",   # pedido do Pedro, 23 dez. 2026 (desde 1962; Champions' Cup, Champions League, Champions Cup)
  "fifa-cwc": "FIFA Club World Cup",
 }
 from harvest_lib import find, PICK, split_rows

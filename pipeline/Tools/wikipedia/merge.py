@@ -20,6 +20,12 @@ COUNTRIES = {
  "Guinea": ("GN", "CAF"), "Nigeria": ("NG", "CAF"), "Republic of the Congo": ("CG", "CAF"),
  "South Korea": ("KR", "AFC"), "Japan": ("JP", "AFC"), "Iran": ("IR", "AFC"), "China": ("CN", "AFC"), "United Arab Emirates": ("AE", "AFC"),
  "Qatar": ("QA", "AFC"), "Thailand": ("TH", "AFC"), "Australia": ("AU", "AFC"), "Saudi Arabia": ("SA", "AFC"),
+ # Taça dos Campeões da CONCACAF (23 dez. 2026): vencedores de países que ainda não têm campeonato na app contam só no ranking do continente
+ "United States": ("US", "CONCACAF"), "Canada": ("CA", "CONCACAF"), "Costa Rica": ("CR", "CONCACAF"), "Honduras": ("HN", "CONCACAF"),
+ "Guatemala": ("GT", "CONCACAF"), "El Salvador": ("SV", "CONCACAF"), "Haiti": ("HT", "CONCACAF"), "Suriname": ("SR", "CONCACAF"),
+ "Trinidad and Tobago": ("TT", "CONCACAF"),
+ # Costa Rica, Indonésia, Iraque e Uzbequistão: campeonato, taça e supertaça (23 dez. 2026)
+ "Indonesia": ("ID", "AFC"), "Iraq": ("IQ", "AFC"), "Uzbekistan": ("UZ", "AFC"),
 }
 # Casos em que a bandeira é de um país que já não existe e o clube é de outro país atual.
 CLUB_COUNTRY = {"Dynamo Kyiv": "UA", "Dinamo Tbilisi": "GE", "Slovan Bratislava": "SK", "Red Star Belgrade": "RS", "1. FC Magdeburg": "DE"}
@@ -35,6 +41,10 @@ END_YEAR_LEAGUES = {"pt-liga"}
 
 # nome na Wikipédia -> nome curto que o clube já tem na app
 ALIASES = {
+ # Costa Rica (23 dez. 2026): a Supercopa vem da Wikipédia em espanhol, com os nomes completos
+ "C. S. Herediano": "Herediano", "L. D. Alajuelense": "Alajuelense", "C. S. Cartaginés": "Cartaginés", "Deportivo Saprissa": "Saprissa",
+ # Uzbequistão (23 dez. 2026): a tabela da taça dá o nome com a cidade (mesmo artigo da Wikipédia)
+ "Nasaf Qarshi": "Nasaf", "Navbahor Namangan": "Navbahor", "Neftchi Farg'ona": "Neftchi",
  # supertaças (18 nov. 2026): nomes antigos do mesmo clube
  "Seongnam Ilhwa Chunma": "Seongnam FC", "Ulsan Hyundai Horang-i": "Ulsan HD", "Lekhwiya": "Al Duhail", "Artmedia Petržalka": "Petržalka",
  "Bayern Munich": "Bayern", "Inter Milan": "Inter", "Internazionale": "Inter", "Vitória de Guimarães": "Vitória SC", "Athletic Bilbao": "Athletic",
@@ -61,7 +71,8 @@ ALIASES = {
 }
 # Clubes a que a Wikipédia mudou o nome na tabela por clube: ficam com o nome (e o id) que já tinham na app.
 # Liga MX e Copa MX, 2 nov. 2026: os mesmos artigos e anos; no Wikidata os nomes novos são aliases do mesmo item.
-RENAMED = {"Monarcas Morelia": "Morelia", "Real Club España": "Real España", "Tecos UAG": "Tecos",
+RENAMED = {"Pumas": "Pumas UNAM", "UdeG": "Leones Negros UdeG",   # Taça dos Campeões da CONCACAF (nome curto na tabela)
+           "Monarcas Morelia": "Morelia", "Real Club España": "Real España", "Tecos UAG": "Tecos",
  # o mesmo clube com outro nome no campeonato e na taça (mesmo artigo e mesmo item do Wikidata); o Pedro pediu para os juntar (2 nov. 2026)
  "Larissa": "AEL", "ASA": "AS Aviação", "Metalul Reșița": "CSM Reșița", "Progresul Oradea": "Club Atletic Oradea",
  "Artmedia Bratislava": "Petržalka", "Seinäjoen Jalkapallokerho": "SJK", "TamU": "Tampere United",
@@ -91,6 +102,14 @@ SAME_CLUB = {
 FOREIGN_WINNERS = {"Rapid Wien", "First Vienna"}
 # Cores, padrão e iniciais de clubes que só vêm da Wikipédia (nome curto -> iniciais, cor 1, cor 2, padrão).
 EXTRA_KNOWN = {
+ # Costa Rica, Indonésia, Iraque e Uzbequistão (23 dez. 2026)
+ "Saprissa": ("SAP", "#5B1F69", "#FFFFFF", "plain"), "Alajuelense": ("LDA", "#E2001A", "#111111", "stripes"), "Herediano": ("HER", "#FFD100", "#E2001A", "stripes"),
+ "Cartaginés": ("CSC", "#0A2D6E", "#FFFFFF", "plain"),
+ "Persib": ("PSB", "#0D2D8B", "#FFFFFF", "plain"), "Persija": ("PSJ", "#F58113", "#E2001A", "plain"), "Persipura": ("PSP", "#E2001A", "#111111", "plain"),
+ "Persebaya": ("PSY", "#00843D", "#FFFFFF", "plain"), "Persik": ("PSK", "#5F2C83", "#FFFFFF", "plain"), "Persibo Bojonegoro": ("PSO", "#F58113", "#111111", "plain"),
+ "Al-Zawraa": ("ZAW", "#FFFFFF", "#00843D", "plain"), "Al-Shorta": ("SHO", "#00843D", "#FFFFFF", "plain"), "Al-Quwa Al-Jawiya": ("QWJ", "#0A5EB0", "#FFFFFF", "plain"),
+ "Al-Talaba": ("TAL", "#FFD100", "#111111", "plain"),
+ "Pakhtakor": ("PAK", "#00843D", "#FFFFFF", "plain"), "Bunyodkor": ("BUN", "#0A2240", "#FFD100", "plain"),
  # Arábia Saudita (23 dez. 2026): "nome|país", porque há clubes com o mesmo nome noutros países (Al-Ahli do Qatar)
  "Al-Hilal|SA": ("HIL", "#0050A0", "#FFFFFF", "plain"), "Al-Nassr|SA": ("NAS", "#FFD100", "#0A2D6E", "plain"), "Al-Ittihad|SA": ("ITT", "#FFD100", "#111111", "stripes"),
  "Al-Ahli|SA": ("AHL", "#00843D", "#FFFFFF", "plain"),

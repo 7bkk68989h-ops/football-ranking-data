@@ -17,6 +17,7 @@ COMPS = {
  "conmebol-lib": ["Copa Libertadores finals", "Copa Libertadores final"], "conmebol-sud": ["Copa Sudamericana finals", "Copa Sudamericana final"],
  "caf-cl": ["African Cup of Champions Clubs final", "CAF Champions League final"],
  "afc-cl": ["Asian Club Championship final", "AFC Champions League final", "AFC Champions League Elite final"],
+ "concacaf-cl": ["CONCACAF Champions League final", "CONCACAF Champions Cup final"],   # artigos só desde 2009 (o ano é o do fim da edição)
  "fifa-ic": ["Intercontinental Cup"], "fifa-intercontinental": ["FIFA Intercontinental Cup final"], "fifa-cwc": ["FIFA Club World Cup final", "FIFA Club World Championship final"],
  "pt-taca": ["Taça de Portugal final"], "pt-supertaca": ["Supertaça Cândido de Oliveira", "Supertaça de Portugal"], "pt-tacaliga": ["Taça da Liga final"],
  "es-copa": ["Copa del Rey final", "Copa del Generalísimo final", "Copa del Presidente de la República final"],
@@ -63,6 +64,8 @@ COMPS = {
  "pl-supertaca": ["Polish Super Cup"],
  "py-supertaca": ["Supercopa Paraguay"],
  "qa-supertaca": ["Qatari Super Cup"],
+ "sa-supertaca": ["Saudi Super Cup final", "Saudi Super Cup"],   # desde 2022 a quatro: o artigo da final primeiro
+ "sa-taca": ["King Cup final", "King's Cup final"],
  "ro-supertaca": ["Supercupa României"],
  "ru-supertaca": ["Russian Super Cup"],
  "se-supertaca": ["Svenska Supercupen"],
@@ -107,7 +110,11 @@ def discover():
         for phrase in phrases:
             offset = 0
             while True:
-                d = api({"action": "query", "list": "search", "srsearch": f'intitle:"{phrase}"', "srnamespace": 0, "srlimit": 500, "sroffset": offset, "srprop": ""})
+                for attempt in range(6):   # a pesquisa da Wikipédia responde às vezes "too busy" (23 dez. 2026)
+                    d = api({"action": "query", "list": "search", "srsearch": f'intitle:"{phrase}"', "srnamespace": 0, "srlimit": 500, "sroffset": offset, "srprop": ""})
+                    if "query" in d: break
+                    time.sleep(10 * (attempt + 1))
+                else: raise SystemExit(f"pesquisa recusada: {phrase}: {d.get('error')}")
                 for hit in d["query"]["search"]:
                     y = year_of(hit["title"], phrase)
                     if y: found[comp].setdefault(str(y), hit["title"])

@@ -1575,7 +1575,7 @@
  "gb-liga": {
   "lang": "en",
   "page": "List of English football championship–winning managers",
-  "revid": 1385871083,
+  "revid": 1392680407,
   "rows": [
    {
     "season": "1888–89",
@@ -19244,7 +19244,7 @@
  "us-liga": {
   "lang": "es",
   "page": "Anexo:Entrenadores campeones de la Major League Soccer",
-  "revid": 171006402,
+  "revid": 176819460,
   "rows": [
    {
     "season": "1996",
@@ -19514,6 +19514,15 @@
     "manager_link": "Javier Mascherano",
     "en": "Inter Miami CF",
     "manager_es": "Javier Mascherano"
+   },
+   {
+    "season": "2026",
+    "club": "Vancouver Whitecaps",
+    "manager": "Jesper Sørensen",
+    "link": "Vancouver Whitecaps",
+    "manager_link": "Jesper Sørensen",
+    "en": "Vancouver Whitecaps FC",
+    "manager_es": "Jesper Sørensen"
    }
   ]
  },

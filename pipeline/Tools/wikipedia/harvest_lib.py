@@ -59,6 +59,9 @@ def season_label(m):
 
 COUNT_YEARS_PICKS = {"statistics by team"}
 
+# Torneios curtos escritos depois do ano ("2007 Invierno", Liga FPD da Costa Rica, 23 dez. 2026): ficam no rótulo da época.
+SUFFIX_TOURNAMENTS = {"Liga FPD": "Invierno|Verano|Apertura|Clausura|Asofútbol"}
+
 def find(title, pick=None):
     best = None
     for t in tables(title):
@@ -89,7 +92,9 @@ def find(title, pick=None):
                     if joined >= 3: rows = []; break
                     name = r[ci]["text"].split("(")[0].strip()                  # fica a primeira; SPLIT separa as outras
                 years = r[yi]["text"] if yi is not None and len(r) > yi else ""
-                ys = [season_label(m) for m in re.finditer(TOURNAMENT + r"(\d{4}(?:\s*[–-]\s*\d{2,4})?)", years)]
+                suffix = SUFFIX_TOURNAMENTS.get(title)
+                ys = [season_label(m) + (" " + m.group(3) if suffix and m.group(3) else "")
+                      for m in re.finditer(TOURNAMENT + r"(\d{4}(?:\s*[–-]\s*\d{2,4})?)" + (rf"(?:\s+({suffix}))?" if suffix else ""), years)]
                 rows.append({"club": name, "titles": int(m.group()), "years": ys, "country": (r[ci]["flags"] or [None])[0], "link": r[ci].get("link")})
             for x in rows:
                 x["years"] = [y for y in x["years"] if y.replace("-", "–") not in REVOKED.get(x["club"], ())]

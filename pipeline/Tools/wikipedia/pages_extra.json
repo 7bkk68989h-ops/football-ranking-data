@@ -151,5 +151,14 @@
  "no-liga": "List of Norwegian football champions",
  "sa-liga": "Saudi Pro League",
  "sa-taca": "King's Cup (Saudi Arabia)",
- "sa-supertaca": "Saudi Super Cup"
+ "sa-supertaca": "Saudi Super Cup",
+ "cr-liga": "Liga FPD",
+ "id-liga": "Super League (Indonesia)",
+ "id-taca": "Piala Indonesia",
+ "iq-liga": "Iraq Stars League",
+ "iq-taca": "Iraq FA Cup",
+ "iq-supertaca": "Iraqi Super Cup",
+ "uz-liga": "Uzbekistan Super League",
+ "uz-taca": "Uzbekistan Cup",
+ "uz-supertaca": "Uzbekistan Super Cup"
 }

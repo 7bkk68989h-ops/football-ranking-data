@@ -992,5 +992,71 @@
   "country": "SA",
   "confederation": "AFC",
   "kind": "superCup"
+ },
+ "cr-liga": {
+  "name": "Liga FPD",
+  "country": "CR",
+  "confederation": "CONCACAF",
+  "kind": "league"
+ },
+ "cr-taca": {
+  "name": "Copa de Costa Rica",
+  "country": "CR",
+  "confederation": "CONCACAF",
+  "kind": "cup"
+ },
+ "cr-supertaca": {
+  "name": "Supercopa de Costa Rica",
+  "country": "CR",
+  "confederation": "CONCACAF",
+  "kind": "superCup"
+ },
+ "id-liga": {
+  "name": "Indonesian Super League",
+  "country": "ID",
+  "confederation": "AFC",
+  "kind": "league"
+ },
+ "id-taca": {
+  "name": "Piala Indonesia",
+  "country": "ID",
+  "confederation": "AFC",
+  "kind": "cup"
+ },
+ "iq-liga": {
+  "name": "Iraq Stars League",
+  "country": "IQ",
+  "confederation": "AFC",
+  "kind": "league"
+ },
+ "iq-taca": {
+  "name": "Iraq FA Cup",
+  "country": "IQ",
+  "confederation": "AFC",
+  "kind": "cup"
+ },
+ "iq-supertaca": {
+  "name": "Iraqi Super Cup",
+  "country": "IQ",
+  "confederation": "AFC",
+  "kind": "superCup"
+ },
+ "uz-liga": {
+  "name": "Uzbekistan Super League",
+  "country": "UZ",
+  "confederation": "AFC",
+  "kind": "league"
+ },
+ "uz-taca": {
+  "name": "Uzbekistan Cup",
+  "country": "UZ",
+  "confederation": "AFC",
+  "kind": "cup"
+ },
+ "uz-supertaca": {
+  "name": "Uzbekistan Super Cup",
+  "country": "UZ",
+  "confederation": "AFC",
+  "kind": "superCup"
  }
 }

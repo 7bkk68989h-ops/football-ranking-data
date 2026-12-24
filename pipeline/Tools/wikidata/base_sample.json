@@ -285,6 +285,13 @@
    "confederation": "AFC"
   },
   {
+   "id": "concacaf-cl",
+   "name": "CONCACAF Champions Cup",
+   "level": "continental",
+   "kind": "continentalMain",
+   "confederation": "CONCACAF"
+  },
+  {
    "id": "fifa-ic",
    "name": "Intercontinental Cup",
    "level": "world",

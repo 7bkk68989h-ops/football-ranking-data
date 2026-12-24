@@ -9,16 +9,27 @@ from harvest_canada_old import _rows
 
 # FIFA Intercontinental Cup (pedido do Pedro, 19 dez. 2026: faltava o título do PSG): a prova anual da FIFA desde 2024, que não é a
 # antiga Taça Intercontinental de 1960–2004 (fifa-ic). A tabela "Finals" tem duas linhas de cabeçalho: Winners = Country + Club.
-PAGES = {"uy-copaliga": "Copa de la Liga AUF", "fifa-intercontinental": "FIFA Intercontinental Cup"}
+# Costa Rica (23 dez. 2026): a Copa de Costa Rica (desde 2013) só tem a lista de finais; a Supercopa vem da Wikipédia em espanhol
+# ("es:"), que tem todas as edições (a inglesa só tem 2012 e 2021), com o campeão escrito "(Ap.) C. S. Herediano".
+PAGES = {"uy-copaliga": "Copa de la Liga AUF", "fifa-intercontinental": "FIFA Intercontinental Cup",
+         "cr-taca": "Costa Rican Cup", "cr-supertaca": "es:Supercopa de Costa Rica"}
 
-def champions(title):
+# Só as edições desde este ano: antes de 2012 a página espanhola junta o "Campeón de Campeones" de 1976 e o "Torneo de Campeones"
+# de 1979, e a inglesa dá outro (1967 e 1976); o Wikidata só tem a Supercopa (2012, 2021, 2022). Ficam de fora até as fontes concordarem.
+FROM_YEAR = {"cr-supertaca": 2012}
+
+def split_lang(title):
+    return (title[3:], "es") if title.startswith("es:") else (title, "en")
+
+def champions(title, from_year=0):
     out = []; country = {}
-    for t in tables(title):
+    title, lang = split_lang(title)
+    for t in tables(title, lang):
         g = grid(t)
         if not g: continue
         head = [c["text"].strip() for c in g[0]]
-        yi = next((i for i, h in enumerate(head) if re.fullmatch(r"Year|Season|Edition", h, re.I)), None)
-        wi = next((i for i, h in enumerate(head) if re.fullmatch(r"Champions?|Winners?", h, re.I)), None)
+        yi = next((i for i, h in enumerate(head) if re.fullmatch(r"Year|Season|Edition|Temporada", h, re.I)), None)
+        wi = next((i for i, h in enumerate(head) if re.fullmatch(r"Champions?|Winners?|Campeón", h, re.I)), None)
         if yi is None or wi is None: continue
         ci = None
         if len(g) > 1 and head.count(head[wi]) == 2:   # "Winners" por cima de "Country" e "Club"
@@ -28,7 +39,10 @@ def champions(title):
             if len(r) <= max(yi, wi): continue
             y = re.search(r"\d{4}(?:–\d{2})?", r[yi]["text"])
             name = re.sub(r"\s*\(\d+\)\s*$", "", r[wi]["text"]).strip()   # "Progreso (1)" -> "Progreso"
-            if y and name and not re.search(r"TBD|TBA|to be ", name, re.I): out.append((y.group(), name, r[wi].get("link")))
+            name = re.sub(r"^\([^()]*\)\s*", "", name)                      # "(Ap.) C. S. Herediano" -> "C. S. Herediano"
+            if y and int(y.group()[:4]) < from_year: continue
+            # a ligação só serve se for um artigo da Wikipédia inglesa (cores e símbolo do clube)
+            if y and name and not re.search(r"TBD|TBA|to be ", name, re.I): out.append((y.group(), name, r[wi].get("link") if lang == "en" else None))
             if y and name and ci is not None: country[name] = r[ci]["text"].strip()
         if out: break
     rows = _rows(out)
@@ -39,9 +53,9 @@ def harvest():
     """comp -> {"page", "revid", "rows"}; falha se uma página já não tem a lista de edições."""
     out = {}
     for comp, title in PAGES.items():
-        rows = champions(title)
+        rows = champions(title, FROM_YEAR.get(comp, 0))
         if not rows: raise SystemExit(f"{comp}: a página «{title}» já não tem a lista de campeões onde se esperava")
-        page = fetch(title)
+        page = fetch(*split_lang(title))
         out[comp] = {"page": page["title"], "revid": page["revid"], "rows": rows}
     return out
 

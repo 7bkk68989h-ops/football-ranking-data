@@ -310,6 +310,13 @@
    "source": "Wikipedia"
   }
  },
+ "ca-taca": {
+  "2026": {
+   "article": "2026 Canadian Championship",
+   "date": "2026-10-21",
+   "source": "Wikipedia"
+  }
+ },
  "ch-liga": {
   "2024": {
    "article": "2023–24 Swiss Super League",
@@ -358,13 +365,6 @@
   "2026": {
    "article": "2026 Liga de Primera",
    "date": "2026-11-08",
-   "source": "Wikipedia"
-  }
- },
- "cl-supertaca": {
-  "2026": {
-   "article": "2026 Supercopa de Chile",
-   "date": "2026-01-25",
    "source": "Wikipedia"
   }
  },
@@ -448,6 +448,25 @@
   "2025": {
    "article": "2025 Copa Colombia",
    "date": "2025-12-17",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Copa Colombia",
+   "date": "2026-12-19",
+   "source": "Wikipedia"
+  }
+ },
+ "conmebol-lib": {
+  "2026": {
+   "article": "2026 Copa Libertadores",
+   "date": "2026-11-28",
+   "source": "Wikipedia"
+  }
+ },
+ "conmebol-sud": {
+  "2026": {
+   "article": "2026 Copa Sudamericana",
+   "date": "2026-11-21",
    "source": "Wikipedia"
   }
  },
@@ -723,23 +742,6 @@
    "source": "Wikipedia"
   }
  },
- "ge-supertaca": {
-  "2024": {
-   "article": "2024 Georgian Super Cup",
-   "date": "2024-07-03",
-   "source": "Wikipedia"
-  },
-  "2025": {
-   "article": "2025 Georgian Super Cup",
-   "date": "2025-07-02",
-   "source": "Wikipedia"
-  },
-  "2026": {
-   "article": "2026 Georgian Super Cup",
-   "date": "2026-07-01",
-   "source": "Wikipedia"
-  }
- },
  "ge-taca": {
   "2024": {
    "article": "2024 Georgian Cup",
@@ -871,6 +873,23 @@
    "source": "Wikipedia"
   }
  },
+ "id-liga": {
+  "2023–24": {
+   "article": "2023–24 Liga 1 (Indonesia)",
+   "date": "2024-05-31",
+   "source": "Wikipedia"
+  },
+  "2024–25": {
+   "article": "2024–25 Liga 1 (Indonesia)",
+   "date": "2025-05-24",
+   "source": "Wikipedia"
+  },
+  "2025–26": {
+   "article": "2025–26 Super League (Indonesia)",
+   "date": "2026-05-23",
+   "source": "Wikipedia"
+  }
+ },
  "ie-liga": {
   "2024": {
    "article": "2024 League of Ireland Premier Division",
@@ -922,6 +941,35 @@
    "source": "Wikipedia"
   }
  },
+ "iq-liga": {
+  "2023–24": {
+   "article": "2023–24 Iraq Stars League",
+   "date": "2024-07-14",
+   "source": "Wikipedia"
+  },
+  "2024–25": {
+   "article": "2024–25 Iraq Stars League",
+   "date": "2025-07-04",
+   "source": "Wikipedia"
+  },
+  "2025–26": {
+   "article": "2025–26 Iraq Stars League",
+   "date": "2026-06-02",
+   "source": "Wikipedia"
+  }
+ },
+ "iq-taca": {
+  "2024": {
+   "article": "2023–24 Iraq FA Cup",
+   "date": "2024-07-10",
+   "source": "Wikipedia"
+  },
+  "2025": {
+   "article": "2024–25 Iraq FA Cup",
+   "date": "2025-07-18",
+   "source": "Wikipedia"
+  }
+ },
  "ir-liga": {
   "2023–24": {
    "article": "2023–24 Persian Gulf Pro League",
@@ -960,13 +1008,6 @@
   "2025–26": {
    "article": "2025–26 Serie A",
    "date": "2026-05-24",
-   "source": "Wikipedia"
-  }
- },
- "it-supertaca": {
-  "2024–25": {
-   "article": "2024–25 Supercoppa Italiana",
-   "date": "2025-01-06",
    "source": "Wikipedia"
   }
  },
@@ -1292,6 +1333,35 @@
    "source": "Wikipedia"
   }
  },
+ "sa-liga": {
+  "2023–24": {
+   "article": "2023–24 Saudi Pro League",
+   "date": "2024-05-27",
+   "source": "Wikipedia"
+  },
+  "2024–25": {
+   "article": "2024–25 Saudi Pro League",
+   "date": "2025-05-26",
+   "source": "Wikipedia"
+  },
+  "2025–26": {
+   "article": "2025–26 Saudi Pro League",
+   "date": "2026-05-21",
+   "source": "Wikipedia"
+  }
+ },
+ "sa-taca": {
+  "2025": {
+   "article": "2025 King's Cup",
+   "date": "2025-09-07",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 King's Cup",
+   "date": "2026-11-17",
+   "source": "Wikipedia"
+  }
+ },
  "sct-liga": {
   "2023–24": {
    "article": "2023–24 Scottish Premiership",
@@ -1428,13 +1498,6 @@
    "source": "Wikipedia"
   }
  },
- "tn-supertaca": {
-  "2024–25": {
-   "article": "2024–25 Tunisian Super Cup",
-   "date": "2025-08-03",
-   "source": "Wikipedia"
-  }
- },
  "tn-taca": {
   "2023–24": {
    "article": "2023–24 Tunisian Cup",
@@ -1466,13 +1529,6 @@
   "2025–26": {
    "article": "2025–26 Süper Lig",
    "date": "2026-05-17",
-   "source": "Wikipedia"
-  }
- },
- "tr-supertaca": {
-  "2025": {
-   "article": "2025 Turkish Super Cup",
-   "date": "2026-01-10",
    "source": "Wikipedia"
   }
  },
@@ -1582,6 +1638,40 @@
   "2026": {
    "article": "2026 Supercopa Uruguaya",
    "date": "2026-02-01",
+   "source": "Wikipedia"
+  }
+ },
+ "uz-liga": {
+  "2024": {
+   "article": "2024 Uzbekistan Super League",
+   "date": "2024-11-30",
+   "source": "Wikipedia"
+  },
+  "2025": {
+   "article": "2025 Uzbekistan Super League",
+   "date": "2025-11-30",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Uzbekistan Super League",
+   "date": "2026-12-03",
+   "source": "Wikipedia"
+  }
+ },
+ "uz-taca": {
+  "2024": {
+   "article": "2024 Uzbekistan Cup",
+   "date": "2024-10-05",
+   "source": "Wikipedia"
+  },
+  "2025": {
+   "article": "2025 Uzbekistan Cup",
+   "date": "2025-10-29",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Uzbekistan Cup",
+   "date": "2026-12-10",
    "source": "Wikipedia"
   }
  },

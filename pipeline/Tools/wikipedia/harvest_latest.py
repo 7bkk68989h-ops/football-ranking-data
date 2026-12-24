@@ -10,7 +10,7 @@ sys.path.insert(0, here)
 import harvest_dates as hd
 
 # Países cuja época é o ano civil (como SeasonCalendar.calendarYearCountries na app).
-CALENDAR = {"AR", "BO", "BR", "BY", "CA", "CL", "CN", "CO", "EC", "FI", "GE", "IE", "IS", "KR", "NO", "PE", "PY", "SE", "US", "UY", "VE"}
+CALENDAR = {"AR", "BO", "BR", "BY", "CA", "CL", "CN", "CO", "EC", "FI", "GE", "IE", "IS", "KR", "NO", "PE", "PY", "SE", "US", "UY", "UZ", "VE"}
 CALENDAR_CONTINENTAL = {"CONMEBOL", "CONCACAF", "OFC"}
 
 def norm(t):
