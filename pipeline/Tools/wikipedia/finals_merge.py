@@ -366,13 +366,17 @@ def fix_people_links(honours):
     final de 1970), achados por `audit_people.py` (pedido do Pedro, 18 nov. 2026): passam ao artigo certo, ou a
     nenhum ("") quando não se encontra. Sem `wiki` o artigo é o próprio nome."""
     path = os.path.join(here, "people_fixes.json")
-    if not os.path.exists(path): return
-    fixes = json.load(open(path))
+    fixes = json.load(open(path)) if os.path.exists(path) else {}
+    # Artigos que são redireccionamentos passam ao artigo final (`harvest_people_redirects.py`, 1 jan. 2027): o mesmo
+    # jogador ligado a "Danilo Pereira (footballer)" numa final e a "Danilo Pereira" noutra fica uma só pessoa na app.
+    path = os.path.join(here, "people_redirects.json")
+    redirects = json.load(open(path))["redirects"] if os.path.exists(path) else {}
     def fix(person, name_key):
         name = person.get(name_key) or ""
         article = person["wiki"] if "wiki" in person else name
-        if article not in fixes: return
-        new = fixes[article]
+        new = fixes.get(article, article)
+        new = redirects.get(new, new)
+        if new == article: return
         if new == name: person.pop("wiki", None)
         else: person["wiki"] = new
     for h in honours.values():

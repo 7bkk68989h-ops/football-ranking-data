@@ -48,6 +48,18 @@
     "uy-supertaca": 1,
     "uy-copaliga": 1,
     "ar-apertura": 3,
-    "ar-clausura": 3
+    "ar-clausura": 3,
+    "caf-cc": 2,
+    "caf-cwc": 2,
+    "afc-cl2": 2,
+    "afc-cwc": 2,
+    "conmebol-supercopa": 2,
+    "conmebol-mercosur": 2,
+    "conmebol-merconorte": 2,
+    "conmebol-copa": 2,
+    "caf-cup": 1,
+    "caf-super": 1,
+    "afc-super": 1,
+    "conmebol-recopa": 1
   }
 }

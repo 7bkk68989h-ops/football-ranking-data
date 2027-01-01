@@ -54,6 +54,11 @@
 "#FFFFFF",
 "plain"
 ],
+"AC Allianssi": [
+"#F1771D",
+"#FFFFFF",
+"plain"
+],
 "AC Bellinzona": [
 "#960018",
 "#0070DF",
@@ -154,6 +159,11 @@
 "#00843D",
 "plain"
 ],
+"AS Maniema Union": [
+"#00843D",
+"#FFF000",
+"plain"
+],
 "AS Marsa": [
 "#199844",
 "#00800A",
@@ -172,6 +182,16 @@
 "AS Roma": [
 "#980729",
 "#ECE3DA",
+"plain"
+],
+"AS Saint-Étienne": [
+"#19995C",
+"#F3E8DB",
+"plain"
+],
+"AS Simba": [
+"#FFFFFF",
+"#E2001A",
 "plain"
 ],
 "AS Tanda": [
@@ -197,6 +217,11 @@
 "ASFAG": [
 "#FFD100",
 "#0A5EB0",
+"plain"
+],
+"ASI Abengourou": [
+"#111111",
+"#E2001A",
 "plain"
 ],
 "ASO Chlef": [
@@ -230,8 +255,8 @@
 "plain"
 ],
 "Aberdeen F.C.": [
-"#E2001A",
-"#880000",
+"#EF0000",
+"#000029",
 "plain"
 ],
 "Accra Hearts of Oak SC": [
@@ -248,6 +273,11 @@
 "#228B22",
 "#FFD100",
 "plain"
+],
+"Africa Sports National": [
+"#008633",
+"#E2001A",
+"hoops"
 ],
 "Africa Sports d'Abidjan": [
 "#008633",
@@ -275,9 +305,14 @@
 "plain"
 ],
 "Akademisk Boldklub": [
-"#228B22",
+"#006A52",
 "#FFFFFF",
-"stripes"
+"plain"
+],
+"Akhisar Belediyespor": [
+"#111111",
+"#007711",
+"plain"
 ],
 "Akhisarspor": [
 "#111111",
@@ -287,6 +322,11 @@
 "Akwa United": [
 "#FF6600",
 "#FFFFFF",
+"plain"
+],
+"Al Ahed FC": [
+"#FDF200",
+"#111111",
 "plain"
 ],
 "Al Ahli SFC": [
@@ -319,6 +359,11 @@
 "#111111",
 "plain"
 ],
+"Al Masry SC": [
+"#00924F",
+"#FFFFFF",
+"plain"
+],
 "Al Nassr FC": [
 "#FFD100",
 "#000044",
@@ -337,6 +382,11 @@
 "Al Shabab Al Arabi Club Dubai": [
 "#007819",
 "#FFFFFF",
+"plain"
+],
+"Al Shabab FC (Riyadh)": [
+"#FFFFFF",
+"#111111",
 "plain"
 ],
 "Al Wahda FC (UAE)": [
@@ -365,13 +415,18 @@
 "plain"
 ],
 "Al-Duhail SC": [
-"#CE0000",
-"#000060",
+"#E2001A",
+"#DEDEDE",
 "plain"
 ],
 "Al-Ettifaq Club": [
 "#006B3C",
 "#FFFFFF",
+"plain"
+],
+"Al-Faisaly SC (Amman)": [
+"#FFFFFF",
+"#0099FF",
 "plain"
 ],
 "Al-Gharafa SC": [
@@ -384,12 +439,27 @@
 "#0A5EB0",
 "plain"
 ],
+"Al-Hilal FC": [
+"#0000DF",
+"#0040FF",
+"plain"
+],
 "Al-Ittihad Club (Jeddah)": [
 "#FFDD00",
 "#111111",
 "plain"
 ],
+"Al-Ittihad SC Aleppo": [
+"#E2001A",
+"#111111",
+"stripes"
+],
 "Al-Jaish SC (Iraq)": [
+"#E2001A",
+"#111111",
+"plain"
+],
+"Al-Jaish SC (Syria)": [
 "#E2001A",
 "#111111",
 "plain"
@@ -399,14 +469,44 @@
 "#111111",
 "plain"
 ],
+"Al-Khor SC": [
+"#0042FF",
+"#FFFFFF",
+"plain"
+],
+"Al-Merrikh SC": [
+"#E2001A",
+"#FFD100",
+"plain"
+],
 "Al-Minaa SC": [
 "#FFFFFF",
 "#111111",
 "plain"
 ],
+"Al-Muharraq SC": [
+"#DD0000",
+"#FFFFFF",
+"plain"
+],
 "Al-Nasr SC (Dubai)": [
 "#0A5EB0",
 "#000066",
+"plain"
+],
+"Al-Nassr FC": [
+"#FFD100",
+"#000044",
+"plain"
+],
+"Al-Olympi": [
+"#E2001A",
+"#FFFFFF",
+"plain"
+],
+"Al-Qadsiah FC": [
+"#FC1C14",
+"#FFFFFF",
 "plain"
 ],
 "Al-Quwa Al-Jawiya": [
@@ -424,6 +524,16 @@
 "#E2001A",
 "plain"
 ],
+"Al-Sadd SC": [
+"#FFFFFF",
+"#111111",
+"plain"
+],
+"Al-Seeb Club": [
+"#FFFFFF",
+"#FFD100",
+"plain"
+],
 "Al-Shaab CSC": [
 "#E2001A",
 "#0A5EB0",
@@ -432,6 +542,11 @@
 "Al-Shabab FC (Riyadh)": [
 "#FFFFFF",
 "#111111",
+"plain"
+],
+"Al-Shamal SC": [
+"#FFFFFF",
+"#E2001A",
 "plain"
 ],
 "Al-Shorta SC": [
@@ -462,6 +577,11 @@
 "Al-Zawraa SC": [
 "#FFFFFF",
 "#111111",
+"plain"
+],
+"Alianza F.C. (El Salvador)": [
+"#FFFFFF",
+"#36FED9",
 "plain"
 ],
 "Altay S.K.": [
@@ -524,6 +644,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Aris Limassol": [
+"#007711",
+"#5500AA",
+"plain"
+],
 "Aris Limassol FC": [
 "#007711",
 "#5500AA",
@@ -564,6 +689,11 @@
 "#E2001A",
 "plain"
 ],
+"Association Sportive des Forces Armées de Guinée": [
+"#FFD100",
+"#0A5EB0",
+"plain"
+],
 "Associação Académica de Coimbra - O.A.F.": [
 "#111111",
 "#FFFFFF",
@@ -578,11 +708,6 @@
 "#69091C",
 "#BBD5F2",
 "plain"
-],
-"Asturias F.C.": [
-"#FFFFFF",
-"#0A2240",
-"stripes"
 ],
 "Athletic Bilbao": [
 "#FFFFFF",
@@ -615,8 +740,8 @@
 "plain"
 ],
 "Atlas F.C.": [
-"#D4AF37",
-"#111111",
+"#FFFFFF",
+"#010101",
 "plain"
 ],
 "Atlético Bucaramanga": [
@@ -629,10 +754,15 @@
 "#111111",
 "plain"
 ],
-"Atlético Clube de Portugal": [
-"#FECD39",
-"#0A2240",
+"Atlético Español F.C.": [
+"#111111",
+"#FFFFFF",
 "stripes"
+],
+"Atlético Grau": [
+"#FFFFFF",
+"#F20B16",
+"plain"
 ],
 "Atlético Junior": [
 "#FFFFFF",
@@ -642,6 +772,11 @@
 "Atlético Madrid": [
 "#E2001A",
 "#0A5EB0",
+"plain"
+],
+"Atlético Mineiro": [
+"#FFFFFF",
+"#111111",
 "plain"
 ],
 "Atlético Morelia": [
@@ -681,11 +816,31 @@
 ],
 "Auckland FC": [
 "#111111",
-"#0A5EB0",
-"stripes"
+"#FFFFFF",
+"plain"
 ],
 "Audax Italiano": [
 "#1C9E1C",
+"#FFFFFF",
+"plain"
+],
+"Avispa Fukuoka": [
+"#00008C",
+"#939393",
+"plain"
+],
+"B1903": [
+"#FFFFFF",
+"#111111",
+"stripes"
+],
+"B1909": [
+"#E2001A",
+"#FFFFFF",
+"plain"
+],
+"B1913": [
+"#0A5EB0",
 "#FFFFFF",
 "plain"
 ],
@@ -698,6 +853,11 @@
 "#FFD100",
 "#111111",
 "plain"
+],
+"BK Frem": [
+"#E2001A",
+"#0A2240",
+"hoops"
 ],
 "BK Häcken": [
 "#FFDF00",
@@ -779,6 +939,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Beijing Guoan": [
+"#00843D",
+"#FFFFFF",
+"plain"
+],
 "Beijing Guoan F.C.": [
 "#00843D",
 "#FFFFFF",
@@ -844,6 +1009,11 @@
 "#111111",
 "plain"
 ],
+"Blackpool F.C.": [
+"#FF6600",
+"#111111",
+"plain"
+],
 "Bloemfontein Celtic": [
 "#00843D",
 "#FFFFFA",
@@ -869,9 +1039,19 @@
 "#FFFFFF",
 "stripes"
 ],
+"Bohemian F.C.": [
+"#111111",
+"#FB090B",
+"plain"
+],
 "Bohemians 1905": [
 "#009150",
 "#FFFFFF",
+"plain"
+],
+"Boldklubben 1893": [
+"#FFFFFF",
+"#0A2240",
 "plain"
 ],
 "Boldklubben 1903": [
@@ -931,12 +1111,17 @@
 ],
 "Bradford City A.F.C.": [
 "#FFD700",
-"#7B1E3A",
-"stripes"
+"#111111",
+"plain"
 ],
 "Bray Wanderers A.F.C.": [
 "#FFFFFF",
 "#009650",
+"plain"
+],
+"Brighton & Hove Albion F.C.": [
+"#1144DD",
+"#FFFFFF",
 "plain"
 ],
 "Brisbane Roar FC": [
@@ -981,7 +1166,7 @@
 ],
 "Buriram United": [
 "#072A69",
-"#FFD100",
+"#D65A98",
 "plain"
 ],
 "Bursaspor": [
@@ -1008,6 +1193,11 @@
 "#FAED01",
 "#FFFFFF",
 "halves"
+],
+"C.A. Nacional Potosí": [
+"#FFFFFF",
+"#111111",
+"plain"
 ],
 "C.A. Progreso": [
 "#FFFFFF",
@@ -1039,6 +1229,11 @@
 "#0A5EB0",
 "plain"
 ],
+"C.D. FAS": [
+"#08088A",
+"#E2001A",
+"halves"
+],
 "C.D. Guadalajara": [
 "#E2001A",
 "#000040",
@@ -1052,6 +1247,11 @@
 "C.D. Marte": [
 "#FFFFFF",
 "#111111",
+"plain"
+],
+"C.D. Olimpia": [
+"#FFFFFF",
+"#FF0013",
 "plain"
 ],
 "C.D. Olmedo": [
@@ -1074,6 +1274,11 @@
 "#111111",
 "plain"
 ],
+"C.D. Universidad Católica (Ecuador)": [
+"#96C8E2",
+"#00003C",
+"plain"
+],
 "C.D. Universidad de Concepción": [
 "#FFD100",
 "#010633",
@@ -1089,6 +1294,11 @@
 "#000060",
 "plain"
 ],
+"C.D. Águila": [
+"#F09C6C",
+"#F58113",
+"plain"
+],
 "C.F. Estrela da Amadora (1932)": [
 "#FFFFFF",
 "#00843D",
@@ -1096,7 +1306,7 @@
 ],
 "C.F. Monterrey": [
 "#000040",
-"#FFFFFF",
+"#E2001A",
 "plain"
 ],
 "C.F. Os Belenenses": [
@@ -1144,6 +1354,16 @@
 "#111111",
 "plain"
 ],
+"C.S.D. Independiente del Valle": [
+"#0040BF",
+"#111111",
+"plain"
+],
+"C.S.D. Municipal": [
+"#FF0020",
+"#112353",
+"plain"
+],
 "CA Bizertin": [
 "#FFD100",
 "#111111",
@@ -1164,6 +1384,11 @@
 "#FFFFFF",
 "stripes"
 ],
+"CF Asturias": [
+"#FFFFFF",
+"#0A2240",
+"stripes"
+],
 "CF Montréal": [
 "#0A5EB0",
 "#111111",
@@ -1178,6 +1403,11 @@
 "#113ED7",
 "#FFFFFF",
 "stripes"
+],
+"CO Korhogo": [
+"#DC143C",
+"#FDFF00",
+"plain"
 ],
 "CO Roubaix-Tourcoing": [
 "#FFFFFF",
@@ -1211,6 +1441,11 @@
 ],
 "CS Corvinul Hunedoara": [
 "#87CEEB",
+"#FFFFFF",
+"plain"
+],
+"CS Don Bosco": [
+"#0000CD",
 "#FFFFFF",
 "plain"
 ],
@@ -1360,9 +1595,9 @@
 "stripes"
 ],
 "Chonburi F.C.": [
-"#0000EA",
-"#6CABDD",
-"stripes"
+"#004899",
+"#FFFFFF",
+"plain"
 ],
 "Chongqing Liangjiang Athletic F.C.": [
 "#E2001A",
@@ -1399,6 +1634,11 @@
 "#E2001A",
 "plain"
 ],
+"Club Athlétique Bizertin": [
+"#FFD100",
+"#111111",
+"stripes"
+],
 "Club Atlético Banfield": [
 "#FFFFFF",
 "#111111",
@@ -1419,6 +1659,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Club Atlético Patronato": [
+"#111111",
+"#FFFFFF",
+"plain"
+],
 "Club Atlético Platense": [
 "#FFFFFF",
 "#3E2315",
@@ -1435,6 +1680,11 @@
 "plain"
 ],
 "Club Atlético Vélez Sarsfield": [
+"#FFFFFF",
+"#0A5EB0",
+"plain"
+],
+"Club Atlético Vélez Sársfield": [
 "#FFFFFF",
 "#0A5EB0",
 "plain"
@@ -1492,6 +1742,11 @@
 "Club Français": [
 "#A41D21",
 "#233158",
+"plain"
+],
+"Club General Caballero (Juan León Mallorquín)": [
+"#E2001A",
+"#FFFFFF",
 "plain"
 ],
 "Club Guaraní": [
@@ -1704,9 +1959,29 @@
 "#FFFFFF",
 "plain"
 ],
+"Daegu FC": [
+"#49ADD1",
+"#FFFFFF",
+"plain"
+],
+"Daejeon Citizen": [
+"#007854",
+"#950948",
+"plain"
+],
+"Dalian Shide": [
+"#00BFFF",
+"#FFFFFF",
+"plain"
+],
 "Dalian Shide F.C.": [
 "#00BFFF",
 "#FFFFFF",
+"plain"
+],
+"Dalian Yingbo F.C.": [
+"#6FC3F6",
+"#111111",
 "plain"
 ],
 "Danubio F.C.": [
@@ -1727,6 +2002,11 @@
 "Debreceni VSC": [
 "#EE0000",
 "#FFFFFF",
+"plain"
+],
+"Defence Force F.C.": [
+"#FFEE00",
+"#000099",
 "plain"
 ],
 "Defensa y Justicia": [
@@ -1969,6 +2249,11 @@
 "#FFFFFF",
 "plain"
 ],
+"El Qanah FC": [
+"#0A5EB0",
+"#FFFFFF",
+"plain"
+],
 "Emirates Club": [
 "#05472A",
 "#FFFFFF",
@@ -1997,6 +2282,11 @@
 "Erbil SC": [
 "#FFFF10",
 "#FFFFFF",
+"plain"
+],
+"Ermis Aradippou": [
+"#FFFFFF",
+"#111111",
 "plain"
 ],
 "Esbjerg fB": [
@@ -2030,13 +2320,13 @@
 "plain"
 ],
 "Espérance Sportive de Tunis": [
-"#E2001A",
-"#111111",
+"#FFB800",
+"#E30613",
 "plain"
 ],
 "Esteghlal F.C.": [
 "#0A5EB0",
-"#FFFFFF",
+"#093491",
 "plain"
 ],
 "Esteghlal Khuzestan F.C.": [
@@ -2114,6 +2404,11 @@
 "#111111",
 "plain"
 ],
+"FAR Rabat": [
+"#111111",
+"#FFFFFF",
+"plain"
+],
 "FBC Melgar": [
 "#111111",
 "#FFFFFF",
@@ -2131,6 +2426,11 @@
 ],
 "FC Admira Wacker Mödling": [
 "#111111",
+"#FFFFFF",
+"plain"
+],
+"FC Akhmat Grozny": [
+"#00782F",
 "#FFFFFF",
 "plain"
 ],
@@ -2284,6 +2584,11 @@
 "#FFFFFF",
 "plain"
 ],
+"FC Gueugnon": [
+"#F7DB4A",
+"#1B375F",
+"plain"
+],
 "FC Guria Lanchkhuti": [
 "#FFD100",
 "#0A5EB0",
@@ -2385,12 +2690,17 @@
 "plain"
 ],
 "FC Lovech": [
+"#FF4500",
 "#111111",
-"#FFFFFF",
 "plain"
 ],
 "FC Lugano": [
 "#111111",
+"#FFFFFF",
+"plain"
+],
+"FC Luzern": [
+"#000046",
 "#FFFFFF",
 "plain"
 ],
@@ -2484,6 +2794,11 @@
 "#111111",
 "stripes"
 ],
+"FC Petržalka 1898": [
+"#FFFFFF",
+"#111111",
+"stripes"
+],
 "FC Porto": [
 "#0122EB",
 "#FFFFFF",
@@ -2499,12 +2814,27 @@
 "#900018",
 "plain"
 ],
+"FC Rostov": [
+"#FFDD00",
+"#000060",
+"plain"
+],
 "FC Rubin Kazan": [
 "#AA2704",
 "#F1EBDB",
 "plain"
 ],
+"FC Saburtalo Tbilisi": [
+"#FFFFFF",
+"#E2001A",
+"plain"
+],
 "FC Saint Eloi Lupopo": [
+"#FFD100",
+"#0A5EB0",
+"plain"
+],
+"FC Saint-Éloi Lupopo": [
 "#FFD100",
 "#0A5EB0",
 "plain"
@@ -2513,6 +2843,11 @@
 "#FFFFFF",
 "#0A5EB0",
 "plain"
+],
+"FC San Pédro": [
+"#FF5500",
+"#111111",
+"stripes"
 ],
 "FC Schalke 04": [
 "#0000DD",
@@ -2604,6 +2939,11 @@
 "#FFFFFF",
 "plain"
 ],
+"FC Tokyo": [
+"#FFFFFF",
+"#0000B8",
+"plain"
+],
 "FC Torpedo Kutaisi": [
 "#FFFFFF",
 "#111111",
@@ -2618,6 +2958,11 @@
 "#111111",
 "#FFFFFF",
 "plain"
+],
+"FC Tosno": [
+"#FFFFFF",
+"#111111",
+"stripes"
 ],
 "FC Twente": [
 "#E2001A",
@@ -2727,6 +3072,11 @@
 "FC Zlín": [
 "#FFD100",
 "#0A5EB0",
+"plain"
+],
+"FC Zürich": [
+"#FFFFFF",
+"#111111",
 "plain"
 ],
 "FCSB": [
@@ -2849,6 +3199,11 @@
 "#FFFFFF",
 "hoops"
 ],
+"Fath Union Sport": [
+"#E2001A",
+"#0A5EB0",
+"plain"
+],
 "Fehérvár FC": [
 "#000060",
 "#EF0000",
@@ -2879,6 +3234,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Fluminense FC": [
+"#7B1E3A",
+"#FFFFFF",
+"plain"
+],
 "Fluminense Football Club": [
 "#7B1E3A",
 "#FFFFFF",
@@ -2905,6 +3265,11 @@
 "plain"
 ],
 "Fovu Baham": [
+"#5B0CB3",
+"#FFFFFF",
+"plain"
+],
+"Fovu Club": [
 "#5B0CB3",
 "#FFFFFF",
 "plain"
@@ -3009,6 +3374,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Gor Mahia F.C.": [
+"#43B02A",
+"#FFFFFF",
+"plain"
+],
 "Grasshopper Club Zürich": [
 "#FFFFFF",
 "#111111",
@@ -3034,6 +3404,11 @@
 "#0033FF",
 "plain"
 ],
+"Grêmio FBPA": [
+"#111111",
+"#FFFFFF",
+"plain"
+],
 "Grêmio Foot-Ball Porto Alegrense": [
 "#111111",
 "#FFFFFF",
@@ -3051,6 +3426,11 @@
 ],
 "Guarani FC": [
 "#016D39",
+"#FFFFFF",
+"plain"
+],
+"Guizhou Renhe": [
+"#FF7300",
 "#FFFFFF",
 "plain"
 ],
@@ -3174,6 +3554,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Hapoel Lod F.C.": [
+"#E2001A",
+"#FFFFFF",
+"plain"
+],
 "Hapoel Petah Tikva F.C.": [
 "#0A5EB0",
 "#FFFFFF",
@@ -3186,6 +3571,11 @@
 ],
 "Hapoel Tel Aviv F.C.": [
 "#E2001A",
+"#FFFFFF",
+"plain"
+],
+"Haras El Hodoud SC": [
+"#D2021D",
 "#FFFFFF",
 "plain"
 ],
@@ -3254,6 +3644,11 @@
 "#FFFFFF",
 "hoops"
 ],
+"Horoya AC": [
+"#E2001A",
+"#FFFFFF",
+"plain"
+],
 "Horoya Athlétique Club": [
 "#E2001A",
 "#FFFFFF",
@@ -3266,6 +3661,11 @@
 ],
 "Huachipato FC": [
 "#0A5EB0",
+"#111111",
+"plain"
+],
+"Huddersfield Town A.F.C.": [
+"#037FF8",
 "#111111",
 "plain"
 ],
@@ -3294,6 +3694,11 @@
 "#111111",
 "plain"
 ],
+"IF Fram Larvik": [
+"#E2001A",
+"#0A5EB0",
+"stripes"
+],
 "IFK Eskilstuna": [
 "#0A5EB0",
 "#FFFFFF",
@@ -3319,10 +3724,20 @@
 "#111111",
 "plain"
 ],
+"IK Sirius Fotboll": [
+"#0033FF",
+"#111111",
+"plain"
+],
 "IK Sleipner": [
 "#003399",
 "#FFFFFF",
 "stripes"
+],
+"IK Start": [
+"#FFFFFF",
+"#FFDD00",
+"plain"
 ],
 "IL Hødd": [
 "#0042FF",
@@ -3332,6 +3747,11 @@
 "Ifeanyi Ubah F.C.": [
 "#7F0000",
 "#7ACBE5",
+"plain"
+],
+"Ilves (football)": [
+"#FFEE00",
+"#008030",
 "plain"
 ],
 "Ilves-Kissat": [
@@ -3389,6 +3809,21 @@
 "#FFFFFF",
 "stripes"
 ],
+"Issia Wazy": [
+"#E2001A",
+"#111111",
+"plain"
+],
+"Ittihad FC": [
+"#FFDD00",
+"#111111",
+"plain"
+],
+"JC d'Abidjan": [
+"#E2001A",
+"#FFFFFF",
+"plain"
+],
 "JEF United Chiba": [
 "#FFFFFF",
 "#C8FE2E",
@@ -3424,6 +3859,11 @@
 "#0A0C0B",
 "plain"
 ],
+"Jeonnam Dragons": [
+"#FFD401",
+"#111111",
+"plain"
+],
 "Jiangsu F.C.": [
 "#0A5EB0",
 "#FFD100",
@@ -3449,6 +3889,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Julius Berger FC": [
+"#0000DD",
+"#FFFFFF",
+"plain"
+],
 "Júbilo Iwata": [
 "#FFFFFF",
 "#3F9FFF",
@@ -3465,6 +3910,11 @@
 "plain"
 ],
 "K.F.C. Germinal Beerschot": [
+"#400080",
+"#FFFFFF",
+"plain"
+],
+"K.F.C. Germinal Ekeren": [
 "#400080",
 "#FFFFFF",
 "plain"
@@ -3507,6 +3957,11 @@
 "KS Cracovia": [
 "#FFFFFF",
 "#111111",
+"plain"
+],
+"KV Mechelen": [
+"#FFD700",
+"#E2001A",
 "plain"
 ],
 "Kabuscorp S.C.P.": [
@@ -3552,6 +4007,11 @@
 "Kawasaki Frontale": [
 "#FFFFFF",
 "#111111",
+"plain"
+],
+"Kawkab Marrakech": [
+"#E2001A",
+"#6104D2",
 "plain"
 ],
 "Kayserispor": [
@@ -3629,6 +4089,16 @@
 "#00843D",
 "plain"
 ],
+"Kyoto Sanga FC": [
+"#33254C",
+"#FFFFFF",
+"plain"
+],
+"Kyungsung FC": [
+"#CC0000",
+"#FFFFFF",
+"plain"
+],
 "Kénitra AC": [
 "#00843D",
 "#FFFFFF",
@@ -3669,6 +4139,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Larvik Turn & IF": [
+"#FFFFFF",
+"#0A5EB0",
+"plain"
+],
 "Le Havre AC": [
 "#8ED6F9",
 "#0D2142",
@@ -3699,6 +4174,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Lekhwiya SC": [
+"#E2001A",
+"#DEDEDE",
+"plain"
+],
 "Leones Negros UdeG": [
 "#111111",
 "#062250",
@@ -3719,6 +4199,11 @@
 "#ED1C24",
 "plain"
 ],
+"Liga Deportiva Universitaria de Quito": [
+"#FFFFFF",
+"#808080",
+"plain"
+],
 "Lille OSC": [
 "#FE0000",
 "#221F64",
@@ -3734,7 +4219,7 @@
 "#32CD32",
 "plain"
 ],
-"Limerick F.C.": [
+"Limerick F.C. (1937–2020)": [
 "#0000DD",
 "#7AC143",
 "plain"
@@ -3749,7 +4234,17 @@
 "#0A5EB0",
 "plain"
 ],
+"Livingston F.C.": [
+"#FFD20F",
+"#111111",
+"plain"
+],
 "Lobi Stars": [
+"#FFD100",
+"#0A5EB0",
+"plain"
+],
+"Lobi Stars F.C.": [
 "#FFD100",
 "#0A5EB0",
 "plain"
@@ -3782,6 +4277,11 @@
 "Luis Cruz Martínez de Curicó": [
 "#1661D4",
 "#FFFFFF",
+"plain"
+],
+"Lyn Fotball": [
+"#FFFFFF",
+"#E2001A",
 "plain"
 ],
 "Lyngby Boldklub": [
@@ -3869,6 +4369,16 @@
 "#001450",
 "plain"
 ],
+"Machida Zelvia": [
+"#000066",
+"#FFFFFF",
+"plain"
+],
+"Maghreb de Fès": [
+"#F7D54B",
+"#161616",
+"plain"
+],
 "Maghreb of Fez": [
 "#FFDF00",
 "#111111",
@@ -3954,6 +4464,11 @@
 "#CFC5D9",
 "plain"
 ],
+"Millonarios Fútbol Club": [
+"#0415BA",
+"#CFC5D9",
+"plain"
+],
 "Milo FC": [
 "#FFFFFF",
 "#0A5EB0",
@@ -4026,6 +4541,11 @@
 ],
 "Mpumalanga Black Aces": [
 "#003366",
+"#FFFFFF",
+"plain"
+],
+"Muaither SC": [
+"#4824A8",
 "#FFFFFF",
 "plain"
 ],
@@ -4104,6 +4624,11 @@
 "#E21A22",
 "plain"
 ],
+"NKK SC": [
+"#87CEEB",
+"#FFFFFF",
+"plain"
+],
 "Naft Al-Wasat SC": [
 "#FFFFFF",
 "#111111",
@@ -4174,6 +4699,11 @@
 "#FFD100",
 "plain"
 ],
+"Nippon Steel Yawata SC": [
+"#B3424A",
+"#FFFFFF",
+"plain"
+],
 "Nordstrand IF": [
 "#FFFFFF",
 "#0A5EB0",
@@ -4197,6 +4727,11 @@
 "O'Higgins F.C.": [
 "#83CCF9",
 "#FFD100",
+"plain"
+],
+"OC Bukavu Dawa": [
+"#111111",
+"#FFFFFF",
 "plain"
 ],
 "OC Khouribga": [
@@ -4279,6 +4814,11 @@
 "#E2001A",
 "plain"
 ],
+"Olympique Club de Khouribga": [
+"#008800",
+"#FFFFFF",
+"plain"
+],
 "Olympique Lyonnais": [
 "#FFFFFF",
 "#0A5EB0",
@@ -4315,6 +4855,11 @@
 "stripes"
 ],
 "Orlando Pirates": [
+"#111111",
+"#FDF1E6",
+"plain"
+],
+"Orlando Pirates F.C.": [
 "#111111",
 "#FDF1E6",
 "plain"
@@ -4377,6 +4922,11 @@
 "PFC Levski Sofia": [
 "#0000DD",
 "#EFD478",
+"plain"
+],
+"PFC Litex Lovech": [
+"#FF4500",
+"#111111",
 "plain"
 ],
 "PFC Lokomotiv Plovdiv": [
@@ -4454,6 +5004,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Pakhtakor FC": [
+"#000066",
+"#FFFFFF",
+"plain"
+],
 "Pakhtakor Tashkent FK": [
 "#000066",
 "#FFFFFF",
@@ -4472,6 +5027,11 @@
 "Panthère du Ndé": [
 "#FFD100",
 "#008633",
+"plain"
+],
+"Paris Saint-Germain F.C.": [
+"#0000CC",
+"#FFFFFF",
 "plain"
 ],
 "Paris Saint-Germain FC": [
@@ -4594,6 +5154,11 @@
 "#111111",
 "plain"
 ],
+"Power Dynamos F.C.": [
+"#FFD700",
+"#D4AF37",
+"plain"
+],
 "Prahova Ploiești": [
 "#FFEF00",
 "#0A5EB0",
@@ -4621,6 +5186,11 @@
 ],
 "Pécsi MFC": [
 "#E2001A",
+"#111111",
+"plain"
+],
+"Qadsia SC": [
+"#FFC000",
 "#111111",
 "plain"
 ],
@@ -4699,6 +5269,11 @@
 "#FFFFFF",
 "plain"
 ],
+"RC Strasbourg Alsace": [
+"#0000DD",
+"#FFFFFF",
+"plain"
+],
 "RCD Mallorca": [
 "#E2001A",
 "#111111",
@@ -4707,6 +5282,11 @@
 "RCH (football club)": [
 "#0A5EB0",
 "#111111",
+"stripes"
+],
+"RFC Liège": [
+"#E2001A",
+"#0A5EB0",
 "stripes"
 ],
 "RS Berkane": [
@@ -4719,9 +5299,24 @@
 "#111111",
 "plain"
 ],
+"RSC Anderlecht": [
+"#5C2195",
+"#F9F9EF",
+"plain"
+],
 "Racing Bafoussam": [
 "#E2001A",
 "#FFFFFF",
+"plain"
+],
+"Racing CH": [
+"#FFD100",
+"#0A2240",
+"stripes"
+],
+"Racing Club Abidjan": [
+"#0A5EB0",
+"#B03B9F",
 "plain"
 ],
 "Racing Club Bafoussam": [
@@ -4749,6 +5344,11 @@
 "#111111",
 "plain"
 ],
+"Raith Rovers F.C.": [
+"#181146",
+"#FFFFFF",
+"plain"
+],
 "Raj-Vithi FC": [
 "#FFD100",
 "#00B9E9",
@@ -4767,6 +5367,16 @@
 "Rampla Juniors": [
 "#FFFFFF",
 "#008022",
+"plain"
+],
+"Randers FC": [
+"#80BFFF",
+"#000060",
+"plain"
+],
+"Randers Freja": [
+"#97D9EF",
+"#111111",
 "plain"
 ],
 "Rangers F.C.": [
@@ -4824,6 +5434,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Rijo Shukyu Football Club": [
+"#FFFFFF",
+"#111111",
+"plain"
+],
 "River Plate F.C.": [
 "#FFFFFF",
 "#E2001A",
@@ -4854,12 +5469,22 @@
 "#111111",
 "plain"
 ],
+"Ross County F.C.": [
+"#000066",
+"#B8193F",
+"plain"
+],
 "Rot-Weiss Essen": [
 "#F1EBDB",
 "#D80000",
 "plain"
 ],
 "Royal Antwerp F.C.": [
+"#E2001A",
+"#FFFFFF",
+"plain"
+],
+"Royal Antwerp FC": [
 "#E2001A",
 "#FFFFFF",
 "plain"
@@ -4887,6 +5512,11 @@
 "Råå IF": [
 "#9CE0FF",
 "#FFFFFF",
+"plain"
+],
+"Réveil Club de Daloa": [
+"#008633",
+"#FFD100",
 "plain"
 ],
 "S.C. Beira-Mar": [
@@ -4927,6 +5557,11 @@
 "S.L. Benfica (Luanda)": [
 "#E2001A",
 "#FFFFFF",
+"plain"
+],
+"S.V. Transvaal": [
+"#FFFFFF",
+"#111111",
 "plain"
 ],
 "S.V. Zulte Waregem": [
@@ -4988,6 +5623,11 @@
 "#E2001A",
 "#111111",
 "plain"
+],
+"SK Freidig": [
+"#E2001A",
+"#FFD100",
+"stripes"
 ],
 "SK Gjøvik-Lyn": [
 "#E2001A",
@@ -5068,6 +5708,11 @@
 "#FFFFFF",
 "#009A59",
 "plain"
+],
+"Saba Battery F.C.": [
+"#FFFFFF",
+"#111111",
+"stripes"
 ],
 "Saba Qom F.C.": [
 "#FFFFFF",
@@ -5179,6 +5824,11 @@
 "#FFFFFF",
 "stripes"
 ],
+"Sekondi Eleven Wise F.C.": [
+"#111111",
+"#FFFFFF",
+"stripes"
+],
 "Sekondi Hasaacas F.C.": [
 "#00843D",
 "#FFFFFF",
@@ -5190,6 +5840,11 @@
 "plain"
 ],
 "Seongnam FC": [
+"#050D10",
+"#FFFFFF",
+"plain"
+],
+"Seongnam Ilhwa Chunma": [
 "#050D10",
 "#FFFFFF",
 "plain"
@@ -5229,6 +5884,16 @@
 "#00843D",
 "plain"
 ],
+"Shabab Al-Ahli Club": [
+"#FE3502",
+"#00843D",
+"plain"
+],
+"Shabab Al-Ordon Club": [
+"#DC143C",
+"#FFFFFF",
+"plain"
+],
 "Shahin Ahvaz F.C.": [
 "#FFFFFF",
 "#111111",
@@ -5246,6 +5911,11 @@
 ],
 "Shanghai Port F.C.": [
 "#DD0000",
+"#FFFFFF",
+"plain"
+],
+"Shanghai Shenhua": [
+"#0A5EB0",
 "#FFFFFF",
 "plain"
 ],
@@ -5279,10 +5949,20 @@
 "#BBBBBB",
 "plain"
 ],
+"Shimizu S-Pulse": [
+"#FF8800",
+"#111111",
+"plain"
+],
 "Shonan Bellmare": [
 "#6FB92E",
 "#38E64E",
 "plain"
+],
+"Shooting Stars F.C.": [
+"#0A5EB0",
+"#FFFFFF",
+"stripes"
 ],
 "Shooting Stars FC": [
 "#0A5EB0",
@@ -5319,9 +5999,19 @@
 "#FFFFFF",
 "plain"
 ],
+"Société Omnisports de l'Armée": [
+"#FF8800",
+"#FFFFFF",
+"sash"
+],
 "Soroksár SC": [
 "#FFD100",
 "#111111",
+"plain"
+],
+"South Melbourne FC": [
+"#154ABA",
+"#FFFFFF",
 "plain"
 ],
 "Southampton F.C.": [
@@ -5429,6 +6119,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Sriwijaya F.C.": [
+"#FFD700",
+"#E2001A",
+"plain"
+],
 "Sriwijaya FC": [
 "#FFD700",
 "#E2001A",
@@ -5438,6 +6133,11 @@
 "#FFFFFF",
 "#0A5EB0",
 "hoops"
+],
+"St James's Gate F.C.": [
+"#00843D",
+"#EE0000",
+"plain"
 ],
 "St Johnstone F.C.": [
 "#0A5EB0",
@@ -5469,12 +6169,27 @@
 "#FFFFFF",
 "plain"
 ],
+"Stade Lavallois": [
+"#FF6000",
+"#FFFFFF",
+"plain"
+],
+"Stade Malien": [
+"#FFFFFF",
+"#002250",
+"plain"
+],
 "Stade Marocain": [
 "#009900",
 "#111111",
 "plain"
 ],
 "Stade Rennais F.C.": [
+"#E2001A",
+"#111111",
+"plain"
+],
+"Stade Rennais FC": [
 "#E2001A",
 "#111111",
 "plain"
@@ -5554,6 +6269,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Suwon Samsung Bluewings FC": [
+"#0042FF",
+"#FFFFFF",
+"plain"
+],
 "Swansea City A.F.C.": [
 "#FFFFFF",
 "#111111",
@@ -5586,6 +6306,16 @@
 ],
 "Séwé Sport de San-Pédro": [
 "#3E8FDE",
+"#FFFFFF",
+"plain"
+],
+"Séwé Sports de San Pedro": [
+"#3E8FDE",
+"#FFFFFF",
+"plain"
+],
+"Sønderjyske Fodbold": [
+"#A3D9F8",
 "#FFFFFF",
 "plain"
 ],
@@ -5622,6 +6352,11 @@
 "TTS Trenčín": [
 "#E2001A",
 "#FFFFFF",
+"plain"
+],
+"Talleres de Córdoba": [
+"#FFFFFF",
+"#000040",
 "plain"
 ],
 "Tampere United": [
@@ -5674,6 +6409,11 @@
 "#FFD100",
 "plain"
 ],
+"Tokyo Soccer Club": [
+"#E2001A",
+"#FFFFFF",
+"plain"
+],
 "Tokyo Verdy": [
 "#00843D",
 "#FFFFFF",
@@ -5714,6 +6454,11 @@
 "#FFFFFF",
 "plain"
 ],
+"Tout Puissant Mazembe": [
+"#FFFFFF",
+"#111111",
+"plain"
+],
 "Toverit Helsinki": [
 "#0A5EB0",
 "#FFFFFF",
@@ -5723,6 +6468,11 @@
 "#5A1129",
 "#74B7E6",
 "plain"
+],
+"Tractor S.C.": [
+"#E2001A",
+"#111111",
+"stripes"
 ],
 "Tractor SC": [
 "#E2001A",
@@ -5799,8 +6549,28 @@
 "#FFFFFF",
 "plain"
 ],
+"Ulsan Hyundai FC": [
+"#102FDD",
+"#FFFFFF",
+"plain"
+],
+"Umm Salal SC": [
+"#FF8D00",
+"#FFFFFF",
+"plain"
+],
 "Umm-Salal Sports Club": [
 "#FF8D00",
+"#FFFFFF",
+"plain"
+],
+"Union Alexandria": [
+"#294C3C",
+"#FFFFFF",
+"plain"
+],
+"Union Douala": [
+"#008633",
 "#FFFFFF",
 "plain"
 ],
@@ -5815,6 +6585,11 @@
 "plain"
 ],
 "Unisport Bafang": [
+"#E2001A",
+"#FFD100",
+"plain"
+],
+"Unisport de Bafang": [
 "#E2001A",
 "#FFD100",
 "plain"
@@ -5919,6 +6694,11 @@
 "#001F5E",
 "plain"
 ],
+"Vanløse IF": [
+"#FFFFFF",
+"#111111",
+"plain"
+],
 "Vasa IFK": [
 "#0A5EB0",
 "#FFFFFF",
@@ -5944,6 +6724,11 @@
 "#EDE4D9",
 "plain"
 ],
+"Ventforet Kofu": [
+"#0000DC",
+"#FFFFFF",
+"plain"
+],
 "VfB Stuttgart": [
 "#FFFFFF",
 "#E2001A",
@@ -5959,10 +6744,20 @@
 "#FFFFFF",
 "plain"
 ],
+"Viborg FF": [
+"#006450",
+"#FFFFFF",
+"plain"
+],
 "Victoria United FC (Cameroon)": [
 "#FFFFFF",
 "#9AA0A6",
 "stripes"
+],
+"Videoton FC": [
+"#000060",
+"#EF0000",
+"plain"
 ],
 "Videoton FC Fehérvár": [
 "#000060",
@@ -5978,6 +6773,11 @@
 "#FFD100",
 "#CBCBCB",
 "plain"
+],
+"Violette AC": [
+"#1937FE",
+"#FFFFFF",
+"stripes"
 ],
 "Vissel Kobe": [
 "#5F0101",
@@ -6027,6 +6827,11 @@
 "Warta Poznań": [
 "#00843D",
 "#FFFFFF",
+"plain"
+],
+"Waterford F.C.": [
+"#0044FF",
+"#FBB1B6",
 "plain"
 ],
 "Waterford United F.C.": [
@@ -6079,7 +6884,7 @@
 "#FFFFFF",
 "plain"
 ],
-"Willem II (football club)": [
+"Willem II Tilburg": [
 "#FFFFFF",
 "#111111",
 "plain"
@@ -6110,6 +6915,11 @@
 "plain"
 ],
 "Wydad AC": [
+"#E2001A",
+"#FFFFFF",
+"plain"
+],
+"Wydad AC Casablanca": [
 "#E2001A",
 "#FFFFFF",
 "plain"
@@ -6164,12 +6974,22 @@
 "#FFFFFF",
 "plain"
 ],
+"Zob Ahan F.C.": [
+"#FFFFFF",
+"#111111",
+"plain"
+],
 "Zulia F.C.": [
 "#FFFFFF",
 "#0A5EB0",
 "plain"
 ],
 "ÅIFK": [
+"#FFD100",
+"#111111",
+"plain"
+],
+"Åbo IFK": [
 "#FFD100",
 "#111111",
 "plain"

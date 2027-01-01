@@ -2,7 +2,7 @@
  "pt-liga": {
   "lang": "pt",
   "page": "Primeira Liga",
-  "revid": 73465929,
+  "revid": 73921481,
   "rows": [
    {
     "season": "1934–35",
@@ -2596,7 +2596,7 @@
  "it-liga": {
   "lang": "en",
   "page": "List of Serie A winning managers",
-  "revid": 1352380796,
+  "revid": 1393441985,
   "rows": [
    {
     "season": "1929–30",
@@ -4424,7 +4424,7 @@
  "uy-liga": {
   "lang": "en",
   "page": "Liga AUF Uruguaya",
-  "revid": 1390000681,
+  "revid": 1393170251,
   "rows": [
    {
     "season": "1932",
@@ -7182,7 +7182,7 @@
    {
     "season": "2019",
     "club": "Jorge Wilstermann",
-    "manager": "Christian Díaz",
+    "manager": "Cristian Díaz",
     "link": "Club Wilstermann",
     "manager_link": "Cristian Leonel Díaz",
     "en": "C.D. Jorge Wilstermann",
@@ -9031,7 +9031,7 @@
     "club": "Asturias",
     "manager": "Gerald Brown",
     "link": "Club de Fútbol Asturias",
-    "en": "Asturias F.C."
+    "en": "CF Asturias"
    },
    {
     "season": "1923–24",
@@ -9154,7 +9154,7 @@
     "club": "Asturias",
     "manager": "José Ramón Ballina",
     "link": "Club de Fútbol Asturias",
-    "en": "Asturias F.C."
+    "en": "CF Asturias"
    },
    {
     "season": "1939–40",
@@ -9195,7 +9195,7 @@
     "manager": "Ernesto Pauler",
     "link": "Club de Fútbol Asturias",
     "manager_link": "Ernesto Pauler",
-    "en": "Asturias F.C."
+    "en": "CF Asturias"
    },
    {
     "season": "1944–45",
@@ -12479,14 +12479,18 @@
     "club": "Partizan",
     "manager": "Nenad Bjeković",
     "link": "FK Partizan Belgrado",
-    "en": "FK Partizan"
+    "manager_link": "Nenad Bjeković",
+    "en": "FK Partizan",
+    "manager_es": "Nenad Bjeković"
    },
    {
     "season": "1986–87",
     "club": "Partizan",
     "manager": "Nenad Bjeković",
     "link": "FK Partizan Belgrado",
-    "en": "FK Partizan"
+    "manager_link": "Nenad Bjeković",
+    "en": "FK Partizan",
+    "manager_es": "Nenad Bjeković"
    },
    {
     "season": "1987–88",

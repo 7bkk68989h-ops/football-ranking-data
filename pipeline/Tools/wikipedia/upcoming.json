@@ -1,0 +1,438 @@
+[
+ {
+  "id": "jp-taca|2027-01-01|final",
+  "competition": "jp-taca",
+  "stage": "final",
+  "date": "2027-01-01",
+  "venue": "MUFG Stadium"
+ },
+ {
+  "id": "pt-tacaliga|2027-01-05|semifinal|porto-benfica",
+  "competition": "pt-tacaliga",
+  "stage": "semifinal",
+  "date": "2027-01-05",
+  "kickoff": "2027-01-05T20:15:00Z",
+  "venue": "Estádio Dr. Magalhães Pessoa, Leiria",
+  "home": {
+   "name": "FC Porto",
+   "club": "porto"
+  },
+  "away": {
+   "name": "Benfica",
+   "club": "benfica"
+  }
+ },
+ {
+  "id": "pt-tacaliga|2027-01-06|semifinal|sporting-Famalicão",
+  "competition": "pt-tacaliga",
+  "stage": "semifinal",
+  "date": "2027-01-06",
+  "kickoff": "2027-01-06T20:15:00Z",
+  "venue": "Estádio Dr. Magalhães Pessoa, Leiria",
+  "home": {
+   "name": "Sporting CP",
+   "club": "sporting"
+  },
+  "away": {
+   "name": "Famalicão"
+  }
+ },
+ {
+  "id": "pt-tacaliga|2027-01-09|final",
+  "competition": "pt-tacaliga",
+  "stage": "final",
+  "date": "2027-01-09",
+  "kickoff": "2027-01-09T20:00:00Z",
+  "venue": "Estádio Dr. Magalhães Pessoa, Leiria"
+ },
+ {
+  "id": "gb-lc|2027-01-12|semifinal|everton-man-city",
+  "competition": "gb-lc",
+  "stage": "semifinal",
+  "date": "2027-01-12",
+  "kickoff": "2027-01-12T20:00:00Z",
+  "venue": "Hill Dickinson Stadium, Liverpool",
+  "home": {
+   "name": "Everton",
+   "club": "everton"
+  },
+  "away": {
+   "name": "Man City",
+   "club": "man-city"
+  }
+ },
+ {
+  "id": "gb-lc|2027-01-13|semifinal|liverpool-crystal-palace",
+  "competition": "gb-lc",
+  "stage": "semifinal",
+  "date": "2027-01-13",
+  "kickoff": "2027-01-13T20:00:00Z",
+  "venue": "Anfield, Liverpool",
+  "home": {
+   "name": "Liverpool",
+   "club": "liverpool"
+  },
+  "away": {
+   "name": "Crystal Palace",
+   "club": "crystal-palace"
+  }
+ },
+ {
+  "id": "cl-supertaca|2027-01-19|semifinal|coquimbo-unido-universidad-de-chile",
+  "competition": "cl-supertaca",
+  "stage": "semifinal",
+  "date": "2027-01-19",
+  "kickoff": "2027-01-19T21:30:00Z",
+  "venue": "Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo",
+  "home": {
+   "name": "Coquimbo Unido",
+   "club": "coquimbo-unido"
+  },
+  "away": {
+   "name": "Universidad de Chile",
+   "club": "universidad-de-chile"
+  }
+ },
+ {
+  "id": "co-supertaca|2027-01-20|final",
+  "competition": "co-supertaca",
+  "stage": "final",
+  "date": "2027-01-20",
+  "venue": "Estadio Metropolitano Roberto Meléndez, Barranquilla",
+  "home": {
+   "name": "Junior",
+   "club": "junior"
+  },
+  "away": {
+   "name": "Santa Fe",
+   "club": "santa-fe"
+  }
+ },
+ {
+  "id": "cl-supertaca|2027-01-20|semifinal|colo-colo-universidad-catolica",
+  "competition": "cl-supertaca",
+  "stage": "semifinal",
+  "date": "2027-01-20",
+  "kickoff": "2027-01-20T21:30:00Z",
+  "venue": "Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo",
+  "home": {
+   "name": "Colo-Colo",
+   "club": "colo-colo"
+  },
+  "away": {
+   "name": "Universidad Católica",
+   "club": "universidad-catolica"
+  }
+ },
+ {
+  "id": "eg-supertaca|2027-01-21|semifinal|pyramids-al-masry-sc",
+  "competition": "eg-supertaca",
+  "stage": "semifinal",
+  "date": "2027-01-21",
+  "venue": "Suez Canal Stadium, Ismailia, Egypt",
+  "home": {
+   "name": "Pyramids",
+   "club": "pyramids"
+  },
+  "away": {
+   "name": "Al Masry SC",
+   "club": "al-masry-sc"
+  }
+ },
+ {
+  "id": "cl-supertaca|2027-01-24|final",
+  "competition": "cl-supertaca",
+  "stage": "final",
+  "date": "2027-01-24",
+  "venue": "Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo"
+ },
+ {
+  "id": "co-supertaca|2027-01-27|final",
+  "competition": "co-supertaca",
+  "stage": "final",
+  "date": "2027-01-27",
+  "venue": "Estadio El Campín, Bogotá",
+  "home": {
+   "name": "Santa Fe",
+   "club": "santa-fe"
+  },
+  "away": {
+   "name": "Junior",
+   "club": "junior"
+  }
+ },
+ {
+  "id": "eg-supertaca|2027-01-28|final",
+  "competition": "eg-supertaca",
+  "stage": "final",
+  "date": "2027-01-28",
+  "venue": "Doha, Qatar",
+  "home": {
+   "name": "Zamalek",
+   "club": "zamalek"
+  }
+ },
+ {
+  "id": "es-super|2027-02-02|semifinal|barcelona-atletico",
+  "competition": "es-super",
+  "stage": "semifinal",
+  "date": "2027-02-02",
+  "venue": "Şükrü Saracoğlu Stadium, Istanbul",
+  "home": {
+   "name": "Barcelona",
+   "club": "barcelona"
+  },
+  "away": {
+   "name": "Atlético Madrid",
+   "club": "atletico"
+  }
+ },
+ {
+  "id": "es-super|2027-02-03|semifinal|real-sociedad-real-madrid",
+  "competition": "es-super",
+  "stage": "semifinal",
+  "date": "2027-02-03",
+  "venue": "Beşiktaş Stadium, Istanbul",
+  "home": {
+   "name": "Real Sociedad",
+   "club": "real-sociedad"
+  },
+  "away": {
+   "name": "Real Madrid",
+   "club": "real-madrid"
+  }
+ },
+ {
+  "id": "gb-lc|2027-02-03|semifinal|crystal-palace-liverpool",
+  "competition": "gb-lc",
+  "stage": "semifinal",
+  "date": "2027-02-03",
+  "kickoff": "2027-02-03T20:00:00Z",
+  "venue": "Selhurst Park, Selhurst",
+  "home": {
+   "name": "Crystal Palace",
+   "club": "crystal-palace"
+  },
+  "away": {
+   "name": "Liverpool",
+   "club": "liverpool"
+  }
+ },
+ {
+  "id": "gb-lc|2027-02-04|semifinal|man-city-everton",
+  "competition": "gb-lc",
+  "stage": "semifinal",
+  "date": "2027-02-04",
+  "kickoff": "2027-02-04T20:00:00Z",
+  "venue": "Etihad Stadium, Manchester",
+  "home": {
+   "name": "Man City",
+   "club": "man-city"
+  },
+  "away": {
+   "name": "Everton",
+   "club": "everton"
+  }
+ },
+ {
+  "id": "es-super|2027-02-06|final",
+  "competition": "es-super",
+  "stage": "final",
+  "date": "2027-02-06",
+  "venue": "Rams Park, Istanbul"
+ },
+ {
+  "id": "cn-supertaca|2027-02-21|final",
+  "competition": "cn-supertaca",
+  "stage": "final",
+  "date": "2027-02-21",
+  "venue": "Wuxi Olympic Sports Centre, Wuxi",
+  "home": {
+   "name": "Dalian Yingbo",
+   "club": "dalian-yingbo"
+  },
+  "away": {
+   "name": "Shanghai Port",
+   "club": "shanghai-port"
+  }
+ },
+ {
+  "id": "uy-copaliga|2027-03-14|final",
+  "competition": "uy-copaliga",
+  "stage": "final",
+  "date": "2027-03-14"
+ },
+ {
+  "id": "gb-lc|2027-03-21|final",
+  "competition": "gb-lc",
+  "stage": "final",
+  "date": "2027-03-21",
+  "venue": "Wembley Stadium"
+ },
+ {
+  "id": "jp-tacaliga|2027-03-24|semifinal|Urawa Reds-machida-zelvia",
+  "competition": "jp-tacaliga",
+  "stage": "semifinal",
+  "date": "2027-03-24",
+  "venue": "Saitama Stadium 2002, Saitama",
+  "home": {
+   "name": "Urawa Reds"
+  },
+  "away": {
+   "name": "Machida Zelvia",
+   "club": "machida-zelvia"
+  }
+ },
+ {
+  "id": "jp-tacaliga|2027-03-24|semifinal|kashiwa-reysol-kashima-antlers",
+  "competition": "jp-tacaliga",
+  "stage": "semifinal",
+  "date": "2027-03-24",
+  "venue": "Sankyo Frontier Kashiwa Stadium, Kashiwa",
+  "home": {
+   "name": "Kashiwa Reysol",
+   "club": "kashiwa-reysol"
+  },
+  "away": {
+   "name": "Kashima Antlers",
+   "club": "kashima-antlers"
+  }
+ },
+ {
+  "id": "jp-tacaliga|2027-03-28|semifinal|kashima-antlers-kashiwa-reysol",
+  "competition": "jp-tacaliga",
+  "stage": "semifinal",
+  "date": "2027-03-28",
+  "venue": "Mercari Stadium, Ibaraki",
+  "home": {
+   "name": "Kashima Antlers",
+   "club": "kashima-antlers"
+  },
+  "away": {
+   "name": "Kashiwa Reysol",
+   "club": "kashiwa-reysol"
+  }
+ },
+ {
+  "id": "jp-tacaliga|2027-03-28|semifinal|machida-zelvia-Urawa Reds",
+  "competition": "jp-tacaliga",
+  "stage": "semifinal",
+  "date": "2027-03-28",
+  "venue": "Machida GION Stadium, Machida",
+  "home": {
+   "name": "Machida Zelvia",
+   "club": "machida-zelvia"
+  },
+  "away": {
+   "name": "Urawa Reds"
+  }
+ },
+ {
+  "id": "pl-taca|2027-05-02|final",
+  "competition": "pl-taca",
+  "stage": "final",
+  "date": "2027-05-02",
+  "kickoff": "2027-05-02T14:00:00Z",
+  "venue": "Stadion Narodowy, Warsaw"
+ },
+ {
+  "id": "hu-taca|2027-05-08|final",
+  "competition": "hu-taca",
+  "stage": "final",
+  "date": "2027-05-08"
+ },
+ {
+  "id": "cz-taca|2027-05-12|final",
+  "competition": "cz-taca",
+  "stage": "final",
+  "date": "2027-05-12"
+ },
+ {
+  "id": "ro-taca|2027-05-12|final",
+  "competition": "ro-taca",
+  "stage": "final",
+  "date": "2027-05-12"
+ },
+ {
+  "id": "bg-taca|2027-05-19|final",
+  "competition": "bg-taca",
+  "stage": "final",
+  "date": "2027-05-19"
+ },
+ {
+  "id": "ua-taca|2027-05-19|final",
+  "competition": "ua-taca",
+  "stage": "final",
+  "date": "2027-05-19"
+ },
+ {
+  "id": "it-coppa|2027-05-19|final",
+  "competition": "it-coppa",
+  "stage": "final",
+  "date": "2027-05-19",
+  "kickoff": "2027-05-19T19:00:00Z",
+  "venue": "Stadio Olimpico, Rome"
+ },
+ {
+  "id": "gb-fa|2027-05-22|final",
+  "competition": "gb-fa",
+  "stage": "final",
+  "date": "2027-05-22",
+  "venue": "Wembley Stadium"
+ },
+ {
+  "id": "uefa-el|2027-05-26|final",
+  "competition": "uefa-el",
+  "stage": "final",
+  "date": "2027-05-26",
+  "venue": "Frankfurt Arena, Frankfurt"
+ },
+ {
+  "id": "pt-taca|2027-05-30|final",
+  "competition": "pt-taca",
+  "stage": "final",
+  "date": "2027-05-30",
+  "venue": "Estádio Nacional"
+ },
+ {
+  "id": "uefa-ecl|2027-06-02|final",
+  "competition": "uefa-ecl",
+  "stage": "final",
+  "date": "2027-06-02",
+  "venue": "Beşiktaş Stadium, Istanbul"
+ },
+ {
+  "id": "uefa-cl|2027-06-05|final",
+  "competition": "uefa-cl",
+  "stage": "final",
+  "date": "2027-06-05",
+  "venue": "Metropolitano Stadium, Madrid"
+ },
+ {
+  "id": "ch-taca|2027-06-06|final",
+  "competition": "ch-taca",
+  "stage": "final",
+  "date": "2027-06-06"
+ },
+ {
+  "id": "uefa-el|2028-05-17|final",
+  "competition": "uefa-el",
+  "stage": "final",
+  "date": "2028-05-17",
+  "venue": "Arena Națională, Bucharest"
+ },
+ {
+  "id": "uefa-ecl|2028-05-24|final",
+  "competition": "uefa-ecl",
+  "stage": "final",
+  "date": "2028-05-24",
+  "venue": "Juventus Stadium, Turin"
+ },
+ {
+  "id": "uefa-cl|2028-05-27|final",
+  "competition": "uefa-cl",
+  "stage": "final",
+  "date": "2028-05-27",
+  "venue": "Munich Football Arena, Munich"
+ }
+]

@@ -24,7 +24,27 @@ strange, changes = [], []
 if len(nn) < len(no) * 0.98: strange.append(f"O número de clubes caiu de {len(no)} para {len(nn)}.")
 if sum(tn.values()) < sum(to.values()): strange.append(f"O total de títulos caiu de {sum(to.values())} para {sum(tn.values())}.")
 co, cn = ({c["id"] for c in b["dataset"]["competitions"]} for b in (old, new))
+# Teste automático (29 dez. 2026): um título novo tem de fazer subir o total do clube. Falha se alguém voltar a pôr totais à mão
+# em official_counts.json, que ganhavam aos dados e deixavam o Porto, o Benfica e o Sporting parados.
+def frozen_titles(bundle, clubs=("porto", "benfica", "sporting")):
+    problems = []
+    for h in bundle["dataset"]["honours"]:
+        if h["club"] not in clubs: continue
+        won = {k: list(h[k]) + [extra] for k, extra in (("seasons", "2099"), ("finals", {"season": "2099"})) if h.get(k)}
+        if h.get("count"): won["count"] = h["count"] + 1
+        one_more = {**bundle, "dataset": {**bundle["dataset"], "honours": [{**h, **won}]}}
+        key = (h["club"], h["competition"])
+        if titles(one_more)[key] != titles(bundle)[key] + 1: problems.append(f"{h['club']}, {h['competition']}")
+    return problems
+
+frozen = frozen_titles(new)
+if frozen: strange.append(f"Um título novo não faria subir o total (totais escritos à mão?): {frozen}.")
 if co - cn: strange.append(f"Competições que desapareceram: {sorted(co - cn)}.")
+# O ecrã Hoje vive dos próximos jogos (30 dez. 2026). Só se contam os publicados que ainda estão por jogar: se metade deles desaparece
+# de um dia para o outro, foi a recolha que falhou e não o calendário.
+ahead = [m for m in old["dataset"].get("upcoming") or [] if m["date"] > new["updated"][:10]]
+coming = new["dataset"].get("upcoming") or []
+if len(ahead) >= 4 and len(coming) < len(ahead) / 2: strange.append(f"Os próximos jogos caíram de {len(ahead)} para {len(coming)}.")
 if old["scoring"] != new["scoring"]: changes.append("A pontuação mudou.")
 
 for key in sorted(set(to) | set(tn)):

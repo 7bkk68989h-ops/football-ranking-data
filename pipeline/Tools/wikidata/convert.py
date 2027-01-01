@@ -249,13 +249,47 @@ used_clubs = {k[0] for k in honours}
 used = sorted({c["country"] for c in clubs.values() if c["id"] in used_clubs})
 missing = [u for u in used if not confed.get(u)]; assert not missing, missing
 countries = [{"id": u, "name": u, "confederation": confed[u]} for u in used]
-out = {"source": "Wikidata and Wikipedia.", "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+# O que estes dados trazem, em número: subir sempre que os scripts passem a escrever algo com que a app conta (uma lista nova, provas novas).
+# A app não troca os dados que traz por uns publicados com um número mais baixo, mesmo que sejam mais recentes. Os ficheiros sem número valem 1;
+# o 2 é o da versão 2.0 (`upcoming`, `missing` e 29 provas).
+DATA_FORMAT = 2
+out = {"source": "Wikidata and Wikipedia.", "format": DATA_FORMAT, "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
        "countries": countries, "competitions": [c for c in comps.values() if c["id"] != "pt-campeonato" and (c["id"] in base_ids or c["id"] in {k[1] for k in honours})],
        "clubs": [c for c in clubs.values() if c["id"] in used_clubs], "honours": list(honours.values())}
+# Iniciais únicas dentro de cada país (pedido do Pedro, 29 dez. 2026), porque o escudo original só as tem a elas: o clube com mais
+# títulos fica com as suas e os outros recebem outras tiradas do nome ("Belgrano Athletic" -> BEA).
+import itertools, re, unicodedata
+UNFIT = {"KKK", "ASS", "SEX", "CUM", "FAG", "NAZ", "SSS", "FUK", "FUC", "CON", "CUL", "PUT", "MRD", "GAY"}
+def initials(name):
+    words = re.findall(r"[A-Z0-9]+", unicodedata.normalize("NFD", name.replace("ø", "o").replace("Ø", "O").replace("ł", "l")).encode("ascii", "ignore").decode().upper())
+    if not words: return
+    a, rest = words[0], words[1:]
+    letters = "".join(words)
+    for w in rest:
+        if w.isdigit(): yield a[0] + w[-2:]
+    if len(words) >= 3: yield "".join(w[0] for w in words[:3])
+    if rest and not rest[0].isdigit(): yield a[:2] + rest[0][0]; yield a[0] + rest[0][:2]
+    for i, j in itertools.combinations(range(1, len(letters)), 2): yield letters[0] + letters[i] + letters[j]
+    for d in range(2, 100): yield letters[0] + str(d)
+total = {}
+for h in out["honours"]: total[h["club"]] = total.get(h["club"], 0) + max(len(h.get("finals") or []), len(h.get("seasons") or []), h.get("count") or 0)
+taken = {}
+report["iniciais_mudadas"] = []
+for c in sorted(out["clubs"], key=lambda c: (-total[c["id"]], c["id"])):
+    mine = taken.setdefault(c["country"], set()); was = c["abbreviation"]
+    if was in mine:
+        c["abbreviation"] = next(x for x in initials(c["shortName"]) if 2 <= len(x) <= 3 and x not in mine and x not in UNFIT)
+        report["iniciais_mudadas"].append(f"{c['country']} {c['shortName']}: {was} -> {c['abbreviation']}")
+    mine.add(c["abbreviation"])
+# Próximas finais (Tools/wikipedia/harvest_upcoming.py) e provas que ainda faltam (lista à mão), para o ecrã Hoje e para o aviso de cada ranking.
+_up = os.path.join(root, 'Tools/wikipedia/upcoming.json')
+ids = {c["id"] for c in out["competitions"]}
+out["upcoming"] = [m for m in (json.load(open(_up)) if os.path.exists(_up) else []) if m["competition"] in ids and m["date"] >= out["updated"][:10]]
+out["missing"] = json.load(open(os.path.join(here, "missing_competitions.json")))
 json.dump(out, open(os.path.join(root, 'FootballRanking/Resources/football_data.json'), 'w'), ensure_ascii=False, indent=1)
 # Pacote que a app descarrega para se atualizar sem nova versão (dados + pontuação + correções).
 res = os.path.join(root, 'FootballRanking/Resources')
-bundle = {"updated": out["updated"], "dataset": out, "scoring": json.load(open(os.path.join(res, 'scoring.json'))),
+bundle = {"format": DATA_FORMAT, "updated": out["updated"], "dataset": out, "scoring": json.load(open(os.path.join(res, 'scoring.json'))),
           "officialCounts": json.load(open(os.path.join(res, 'official_counts.json')))}
 os.makedirs(os.path.join(root, 'remote'), exist_ok=True)
 json.dump(bundle, open(os.path.join(root, 'remote/data_bundle.json'), 'w'), ensure_ascii=False, separators=(",", ":"))

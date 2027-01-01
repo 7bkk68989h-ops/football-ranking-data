@@ -292,6 +292,98 @@
    "confederation": "CONCACAF"
   },
   {
+   "id": "conmebol-recopa",
+   "name": "Recopa Sudamericana",
+   "level": "continental",
+   "kind": "continentalSuperCup",
+   "confederation": "CONMEBOL"
+  },
+  {
+   "id": "conmebol-supercopa",
+   "name": "Supercopa Libertadores",
+   "level": "continental",
+   "kind": "continentalSecondary",
+   "confederation": "CONMEBOL",
+   "defunct": true
+  },
+  {
+   "id": "conmebol-mercosur",
+   "name": "Copa Mercosur",
+   "level": "continental",
+   "kind": "continentalSecondary",
+   "confederation": "CONMEBOL",
+   "defunct": true
+  },
+  {
+   "id": "conmebol-merconorte",
+   "name": "Copa Merconorte",
+   "level": "continental",
+   "kind": "continentalSecondary",
+   "confederation": "CONMEBOL",
+   "defunct": true
+  },
+  {
+   "id": "conmebol-copa",
+   "name": "Copa CONMEBOL",
+   "level": "continental",
+   "kind": "continentalTertiary",
+   "confederation": "CONMEBOL",
+   "defunct": true
+  },
+  {
+   "id": "caf-cc",
+   "name": "CAF Confederation Cup",
+   "level": "continental",
+   "kind": "continentalSecondary",
+   "confederation": "CAF"
+  },
+  {
+   "id": "caf-cwc",
+   "name": "African Cup Winners' Cup",
+   "level": "continental",
+   "kind": "continentalSecondary",
+   "confederation": "CAF",
+   "defunct": true
+  },
+  {
+   "id": "caf-cup",
+   "name": "CAF Cup",
+   "level": "continental",
+   "kind": "continentalTertiary",
+   "confederation": "CAF",
+   "defunct": true
+  },
+  {
+   "id": "caf-super",
+   "name": "CAF Super Cup",
+   "level": "continental",
+   "kind": "continentalSuperCup",
+   "confederation": "CAF"
+  },
+  {
+   "id": "afc-cl2",
+   "name": "AFC Cup / Champions League Two",
+   "level": "continental",
+   "kind": "continentalSecondary",
+   "confederation": "AFC"
+  },
+  {
+   "id": "afc-cwc",
+   "name": "Asian Cup Winners' Cup",
+   "level": "continental",
+   "kind": "continentalSecondary",
+   "confederation": "AFC",
+   "defunct": true
+  },
+  {
+   "id": "afc-super",
+   "name": "Asian Super Cup",
+   "level": "continental",
+   "kind": "continentalSuperCup",
+   "confederation": "AFC",
+   "defunct": true
+  },
+  {
    "id": "fifa-ic",
    "name": "Intercontinental Cup",
    "level": "world",

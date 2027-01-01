@@ -23,7 +23,7 @@ PAGES = {
  "concacaf-cl": "CONCACAF Champions Cup",   # pedido do Pedro, 23 dez. 2026 (desde 1962; Champions' Cup, Champions League, Champions Cup)
  "fifa-cwc": "FIFA Club World Cup",
 }
-from harvest_lib import find, PICK, split_rows
+from harvest_lib import find, PICK, split_rows, split_lang
 # competições extra (outros países), com a página encontrada por discover.py
 _extra = os.path.join(here, "pages_extra.json")
 if os.path.exists(_extra): PAGES.update(json.load(open(_extra)))
@@ -37,7 +37,7 @@ for comp, title in PAGES.items():
     if not best: problems.append(f"{comp}: sem tabela em «{title}»"); continue
     _, heading, rows = best
     problems += split_rows(comp, rows)
-    page = fetch(title)
+    page = fetch(*split_lang(title))
     bad = [r["club"] for r in rows if not r["years"]]
     out[comp] = {"page": page["title"], "revid": page["revid"], "rows": rows}
     print(f"{comp:14} {len(rows):3} clubes {sum(r['titles'] for r in rows):4} títulos | «{heading[:28]}» | topo: {rows[0]['club']} {rows[0]['titles']} | sem anos: {len(bad)} {bad[:3]}")

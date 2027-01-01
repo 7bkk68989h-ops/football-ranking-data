@@ -334,3 +334,12 @@ if __name__ == "__main__":
     import harvest_latest_coaches
     try: harvest_latest_coaches.main()
     except (Exception, SystemExit) as e: print(f"últimos treinadores: sem resposta, ficam os anteriores ({e})")
+    # As próximas finais, para o ecrã Hoje (29 dez. 2026). Se falhar, ficam as da recolha anterior (o conversor tira as que já passaram).
+    import harvest_upcoming
+    try: harvest_upcoming.main()
+    except (Exception, SystemExit) as e: print(f"próximas finais: sem resposta, ficam as anteriores ({e})")
+    # O mesmo jogador ligado a artigos diferentes (redireccionamentos), para a pesquisa o mostrar uma vez (1 jan. 2027).
+    # Só pergunta os artigos novos; se falhar, ficam os da recolha anterior.
+    import harvest_people_redirects
+    try: harvest_people_redirects.main()
+    except (Exception, SystemExit) as e: print(f"redireccionamentos de jogadores: sem resposta, ficam os anteriores ({e})")

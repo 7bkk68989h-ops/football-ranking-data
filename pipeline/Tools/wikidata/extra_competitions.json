@@ -1058,5 +1058,72 @@
   "country": "UZ",
   "confederation": "AFC",
   "kind": "superCup"
+ },
+ "bo-taca": {
+  "name": "Copa Bolivia",
+  "country": "BO",
+  "confederation": "CONMEBOL",
+  "kind": "cup"
+ },
+ "cg-taca": {
+  "name": "Coupe du Congo",
+  "country": "CG",
+  "confederation": "CAF",
+  "kind": "cup"
+ },
+ "kr-taca": {
+  "name": "Korea Cup",
+  "country": "KR",
+  "confederation": "AFC",
+  "kind": "cup"
+ },
+ "eg-taca": {
+  "name": "Egypt Cup",
+  "country": "EG",
+  "confederation": "CAF",
+  "kind": "cup"
+ },
+ "gn-taca": {
+  "name": "Guinée Coupe Nationale",
+  "country": "GN",
+  "confederation": "CAF",
+  "kind": "cup"
+ },
+ "jp-taca": {
+  "name": "Emperor's Cup",
+  "country": "JP",
+  "confederation": "AFC",
+  "kind": "cup"
+ },
+ "pe-taca": {
+  "name": "Copa Bicentenario",
+  "country": "PE",
+  "confederation": "CONMEBOL",
+  "kind": "cup"
+ },
+ "cd-taca": {
+  "name": "Coupe du Congo (DR Congo)",
+  "country": "CD",
+  "confederation": "CAF",
+  "kind": "cup"
+ },
+ "sct-tacaliga": {
+  "name": "Scottish League Cup",
+  "country": "GB-SCT",
+  "confederation": "UEFA",
+  "kind": "leagueCup"
+ },
+ "fr-tacaliga": {
+  "name": "Coupe de la Ligue",
+  "country": "FR",
+  "confederation": "UEFA",
+  "kind": "leagueCup",
+  "defunct": true
+ },
+ "jp-tacaliga": {
+  "name": "J.League Cup",
+  "country": "JP",
+  "confederation": "AFC",
+  "kind": "leagueCup"
  }
 }

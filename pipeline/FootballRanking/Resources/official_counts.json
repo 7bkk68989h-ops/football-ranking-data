@@ -1,31 +1,7 @@
 {
- "note": "Official trophy counts given by Pedro (3 Oct 2026). They win over the counts in the data, including the Wikidata data.",
+ "note": "No hand-written totals: every total comes from the data (Pedro, 29 Dec 2026). They used to be fixed for Porto, Benfica and Sporting, and a title won later would not have counted. Only the competitions the converter does not list stay here.",
  "competitions": [
   {"id": "pt-campeonato", "name": "Campeonato de Portugal", "level": "domestic", "kind": "cup", "country": "PT", "defunct": true}
  ],
- "counts": [
-  {"club": "porto", "competition": "pt-liga", "count": 31},
-  {"club": "porto", "competition": "pt-taca", "count": 20},
-  {"club": "porto", "competition": "pt-supertaca", "count": 25},
-  {"club": "porto", "competition": "pt-campeonato", "count": 4},
-  {"club": "porto", "competition": "pt-tacaliga", "count": 1},
-  {"club": "porto", "competition": "uefa-cl", "count": 2},
-  {"club": "porto", "competition": "uefa-el", "count": 2},
-  {"club": "porto", "competition": "fifa-ic", "count": 2},
-  {"club": "porto", "competition": "uefa-super", "count": 1},
-
-  {"club": "benfica", "competition": "pt-liga", "count": 38},
-  {"club": "benfica", "competition": "pt-taca", "count": 26},
-  {"club": "benfica", "competition": "pt-supertaca", "count": 10},
-  {"club": "benfica", "competition": "pt-tacaliga", "count": 8},
-  {"club": "benfica", "competition": "pt-campeonato", "count": 3},
-  {"club": "benfica", "competition": "uefa-cl", "count": 2},
-
-  {"club": "sporting", "competition": "pt-liga", "count": 21},
-  {"club": "sporting", "competition": "pt-taca", "count": 18, "seasons": ["1940–41", "1944–45", "1945–46", "1947–48", "1953–54", "1962–63", "1970–71", "1972–73", "1973–74", "1977–78", "1981–82", "1994–95", "2001–02", "2006–07", "2007–08", "2014–15", "2018–19", "2024–25"]},
-  {"club": "sporting", "competition": "pt-supertaca", "count": 9},
-  {"club": "sporting", "competition": "pt-tacaliga", "count": 4},
-  {"club": "sporting", "competition": "pt-campeonato", "count": 4},
-  {"club": "sporting", "competition": "uefa-cwc", "count": 1}
- ]
+ "counts": []
 }

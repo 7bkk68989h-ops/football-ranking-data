@@ -75,6 +75,14 @@ COMPS = {
  "tn-supertaca": ["Tunisian Super Cup"],
  "tr-supertaca": ["Turkish Super Cup"],
  "ua-supertaca": ["Ukrainian Super Cup"],
+ # Provas acrescentadas a 29 dez. 2026
+ "sct-tacaliga": ["Scottish League Cup final"], "fr-tacaliga": ["Coupe de la Ligue final"], "jp-tacaliga": ["J.League Cup final", "J. League Cup final"],
+ "jp-taca": ["Emperor's Cup final"], "ru-taca": ["Russian Cup final"], "dk-taca": ["Danish Cup final"], "il-taca": ["Israel State Cup final"],
+ "kr-taca": ["Korean FA Cup final", "Korea Cup final"], "eg-taca": ["Egypt Cup final"],
+ "conmebol-recopa": ["Recopa Sudamericana"], "conmebol-supercopa": ["Supercopa Libertadores finals", "Supercopa Sudamericana finals"],
+ "conmebol-mercosur": ["Copa Mercosur finals"], "conmebol-merconorte": ["Copa Merconorte finals"], "conmebol-copa": ["Copa CONMEBOL finals"],
+ "caf-cc": ["CAF Confederation Cup final"], "caf-cwc": ["African Cup Winners' Cup final"], "caf-cup": ["CAF Cup final"], "caf-super": ["CAF Super Cup"],
+ "afc-cl2": ["AFC Cup final", "AFC Champions League Two final"], "afc-cwc": ["Asian Cup Winners' Cup final"], "afc-super": ["Asian Super Cup"],
 }
 # Canadian Championship (pedido do Pedro, 13 out. 2026): as finais de 2011 a 2017 e de 2020 não têm artigo próprio;
 # a ficha delas está no artigo da edição, e a final são os últimos jogos (duas mãos; 2020 um só jogo).
@@ -93,7 +101,9 @@ def api(params):
     url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
     for attempt in range(6):
         try: return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
-        except Exception as e: err = e; time.sleep(6 * (attempt + 1))
+        except Exception as e:
+            err = e; wait = str(getattr(e, "headers", None) and e.headers.get("Retry-After") or "")
+            time.sleep(max(6 * (attempt + 1), min(int(wait), 120) + 1 if wait.isdigit() else 0))   # 429: o tempo que a Wikipédia pede
     raise SystemExit(f"sem resposta da Wikipédia: {err}")
 
 def year_of(title, phrase):

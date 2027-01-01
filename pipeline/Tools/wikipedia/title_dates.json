@@ -1,10 +1,5 @@
 {
  "ae-liga": {
-  "2023–24": {
-   "article": "2023–24 UAE Pro League",
-   "date": "2024-06-07",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 UAE Pro League",
    "date": "2025-05-25",
@@ -17,11 +12,6 @@
   }
  },
  "ae-taca": {
-  "2024": {
-   "article": "2023–24 UAE President's Cup",
-   "date": "2024-05-17",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 UAE President's Cup",
    "date": "2025-05-09",
@@ -36,14 +26,6 @@
   }
  },
  "ar-liga": {
-  "2024": {
-   "article": "2024 AFA Liga Profesional de Fútbol",
-   "clubs": {
-    "velez-sarsfield": "2024-12-16"
-   },
-   "source": "Wikipedia",
-   "tournaments": {}
-  },
   "2025": {
    "article": "2025 AFA Liga Profesional de Fútbol",
    "clubs": {
@@ -71,11 +53,6 @@
   }
  },
  "ar-supertaca": {
-  "2024": {
-   "article": "2024 Supercopa Argentina",
-   "date": "2025-09-06",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Supercopa Argentina",
    "date": "2026-11-12",
@@ -83,11 +60,6 @@
   }
  },
  "ar-taca": {
-  "2024": {
-   "article": "2024 Copa Argentina",
-   "date": "2024-12-11",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Copa Argentina",
    "date": "2025-11-05",
@@ -100,11 +72,6 @@
   }
  },
  "at-liga": {
-  "2023–24": {
-   "article": "2023–24 Austrian Football Bundesliga",
-   "date": "2024-05-28",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Austrian Football Bundesliga",
    "date": "2025-05-25",
@@ -117,11 +84,6 @@
   }
  },
  "at-taca": {
-  "2024": {
-   "article": "2023–24 Austrian Cup",
-   "date": "2024-05-01",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Austrian Cup",
    "date": "2025-05-01",
@@ -134,11 +96,6 @@
   }
  },
  "au-liga": {
-  "2024": {
-   "article": "2023–24 A-League Men",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 A-League Men",
    "date": "2025-05-31",
@@ -151,11 +108,6 @@
   }
  },
  "au-taca": {
-  "2024": {
-   "article": "2024 Australia Cup",
-   "date": "2024-09-29",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Australia Cup",
    "date": "2025-10-04",
@@ -168,11 +120,6 @@
   }
  },
  "be-liga": {
-  "2023–24": {
-   "article": "2023–24 Belgian Pro League",
-   "date": "2024-06-02",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Belgian Pro League",
    "date": "2025-05-29",
@@ -185,11 +132,6 @@
   }
  },
  "be-taca": {
-  "2023–24": {
-   "article": "2023–24 Belgian Cup",
-   "date": "2024-05-09",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Belgian Cup",
    "date": "2025-05-04",
@@ -202,11 +144,6 @@
   }
  },
  "bg-liga": {
-  "2023–24": {
-   "article": "2023–24 First Professional Football League (Bulgaria)",
-   "date": "2024-05-31",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 First Professional Football League (Bulgaria)",
    "date": "2025-05-31",
@@ -219,11 +156,6 @@
   }
  },
  "bg-taca": {
-  "2023–24": {
-   "article": "2023–24 Bulgarian Cup",
-   "date": "2024-05-15",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Bulgarian Cup",
    "date": "2025-05-22",
@@ -236,23 +168,25 @@
   }
  },
  "bo-liga": {
-  "2024": {
-   "article": "2024 FBF División Profesional",
-   "date": "2024-12-22",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 FBF División Profesional",
    "date": "2025-12-15",
    "source": "Wikipedia"
   }
  },
- "br-copa": {
-  "2024": {
-   "article": "2024 Copa do Brasil",
-   "date": "2024-11-10",
+ "bo-taca": {
+  "2025": {
+   "article": "2025 Copa Bolivia",
+   "date": "2025-12-22",
    "source": "Wikipedia"
   },
+  "2026": {
+   "article": "2026 Copa Bolivia",
+   "date": "2026-11-25",
+   "source": "Wikipedia"
+  }
+ },
+ "br-copa": {
   "2026": {
    "article": "2026 Copa do Brasil",
    "date": "2026-12-06",
@@ -260,11 +194,6 @@
   }
  },
  "br-liga": {
-  "2024": {
-   "article": "2024 Campeonato Brasileiro Série A",
-   "date": "2024-12-08",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Campeonato Brasileiro Série A",
    "date": "2025-12-03",
@@ -277,11 +206,6 @@
   }
  },
  "by-liga": {
-  "2024": {
-   "article": "2024 Belarusian Premier League",
-   "date": "2024-12-07",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Belarusian Premier League",
    "date": "2025-11-30",
@@ -294,11 +218,6 @@
   }
  },
  "by-taca": {
-  "2024": {
-   "article": "2023–24 Belarusian Cup",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Belarusian Cup",
    "date": "2025-05-24",
@@ -310,19 +229,7 @@
    "source": "Wikipedia"
   }
  },
- "ca-taca": {
-  "2026": {
-   "article": "2026 Canadian Championship",
-   "date": "2026-10-21",
-   "source": "Wikipedia"
-  }
- },
  "ch-liga": {
-  "2024": {
-   "article": "2023–24 Swiss Super League",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Swiss Super League",
    "date": "2025-05-24",
@@ -335,11 +242,6 @@
   }
  },
  "ch-taca": {
-  "2023–24": {
-   "article": "2023–24 Swiss Cup",
-   "date": "2024-06-02",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Swiss Cup",
    "date": "2025-06-01",
@@ -352,11 +254,6 @@
   }
  },
  "cl-liga": {
-  "2024": {
-   "article": "2024 Campeonato Nacional Primera División",
-   "date": "2024-11-10",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Liga de Primera",
    "date": "2025-11-02",
@@ -369,11 +266,6 @@
   }
  },
  "cl-taca": {
-  "2024": {
-   "article": "2024 Copa Chile",
-   "date": "2024-11-20",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Copa Chile",
    "date": "2025-12-10",
@@ -386,11 +278,6 @@
   }
  },
  "cn-liga": {
-  "2024": {
-   "article": "2024 Chinese Super League",
-   "date": "2024-11-02",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Chinese Super League",
    "date": "2025-11-22",
@@ -403,11 +290,6 @@
   }
  },
  "cn-taca": {
-  "2024": {
-   "article": "2024 Chinese FA Cup",
-   "date": "2024-11-23",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Chinese FA Cup",
    "date": "2025-12-06",
@@ -428,23 +310,9 @@
     "junior": "Torneo Finalización",
     "santa-fe": "Torneo Apertura"
    }
-  },
-  "2026": {
-   "article": "2026 Liga DIMAYOR",
-   "clubs": {},
-   "source": "Wikipedia",
-   "tournaments": {
-    "junior": "Torneo Finalización",
-    "santa-fe": "Torneo Finalización"
-   }
   }
  },
  "co-taca": {
-  "2024": {
-   "article": "2024 Copa Colombia",
-   "date": "2024-12-15",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Copa Colombia",
    "date": "2025-12-17",
@@ -456,26 +324,7 @@
    "source": "Wikipedia"
   }
  },
- "conmebol-lib": {
-  "2026": {
-   "article": "2026 Copa Libertadores",
-   "date": "2026-11-28",
-   "source": "Wikipedia"
-  }
- },
- "conmebol-sud": {
-  "2026": {
-   "article": "2026 Copa Sudamericana",
-   "date": "2026-11-21",
-   "source": "Wikipedia"
-  }
- },
  "cy-liga": {
-  "2023–24": {
-   "article": "2023–24 Cypriot First Division",
-   "date": "2024-05-12",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Cypriot First Division",
    "date": "2025-05-18",
@@ -488,11 +337,6 @@
   }
  },
  "cy-taca": {
-  "2023–24": {
-   "article": "2023–24 Cypriot Cup",
-   "date": "2024-05-18",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Cypriot Cup",
    "date": "2025-05-24",
@@ -505,11 +349,6 @@
   }
  },
  "cz-liga": {
-  "2023–24": {
-   "article": "2023–24 Czech First League",
-   "date": "2024-05-31",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Czech First League",
    "date": "2025-05-30",
@@ -522,11 +361,6 @@
   }
  },
  "cz-taca": {
-  "2024": {
-   "article": "2023–24 Czech Cup",
-   "date": "2024-05-22",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Czech Cup",
    "date": "2025-05-14",
@@ -539,11 +373,6 @@
   }
  },
  "de-liga": {
-  "2023–24": {
-   "article": "2023–24 Bundesliga",
-   "date": "2024-05-18",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Bundesliga",
    "date": "2025-05-17",
@@ -556,11 +385,6 @@
   }
  },
  "dk-liga": {
-  "2023–24": {
-   "article": "2023–24 Danish Superliga",
-   "date": "2024-05-26",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Danish Superliga",
    "date": "2025-05-25",
@@ -572,12 +396,14 @@
    "source": "Wikipedia"
   }
  },
- "dz-liga": {
-  "2023–24": {
-   "article": "2023–24 Algerian Ligue Professionnelle 1",
-   "date": "2024-06-14",
+ "dk-taca": {
+  "2025–26": {
+   "article": "2025–26 Danish Cup",
+   "date": "2026-05-14",
    "source": "Wikipedia"
-  },
+  }
+ },
+ "dz-liga": {
   "2024–25": {
    "article": "2024–25 Algerian Ligue Professionnelle 1",
    "date": "2025-06-21",
@@ -590,11 +416,6 @@
   }
  },
  "dz-taca": {
-  "2024": {
-   "article": "2023–24 Algerian Cup",
-   "date": "2024-07-05",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Algerian Cup",
    "date": "2025-07-05",
@@ -607,11 +428,6 @@
   }
  },
  "ec-liga": {
-  "2024": {
-   "article": "2024 LigaPro Serie A",
-   "date": "2024-12-14",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 LigaPro Serie A",
    "date": "2025-12-06",
@@ -623,12 +439,19 @@
    "source": "Wikipedia"
   }
  },
- "eg-liga": {
-  "2023–24": {
-   "article": "2023–24 Egyptian Premier League",
-   "date": "2024-08-18",
+ "ec-taca": {
+  "2025": {
+   "article": "2025 Copa Ecuador",
+   "date": "2025-12-18",
    "source": "Wikipedia"
   },
+  "2026": {
+   "article": "2026 Copa Ecuador",
+   "date": "2026-12-10",
+   "source": "Wikipedia"
+  }
+ },
+ "eg-liga": {
   "2024–25": {
    "article": "2024–25 Egyptian Premier League",
    "date": "2025-05-31",
@@ -641,11 +464,6 @@
   }
  },
  "es-liga": {
-  "2023–24": {
-   "article": "2023–24 La Liga",
-   "date": "2024-05-26",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 La Liga",
    "date": "2025-05-25",
@@ -658,11 +476,6 @@
   }
  },
  "fi-liga": {
-  "2024": {
-   "article": "2024 Veikkausliiga",
-   "date": "2024-10-19",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Veikkausliiga",
    "date": "2025-10-26",
@@ -675,11 +488,6 @@
   }
  },
  "fi-taca": {
-  "2024": {
-   "article": "2024 Finnish Cup",
-   "date": "2024-09-21",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Finnish Cup",
    "date": "2025-09-20",
@@ -692,11 +500,6 @@
   }
  },
  "fr-liga": {
-  "2023–24": {
-   "article": "2023–24 Ligue 1",
-   "date": "2024-05-19",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Ligue 1",
    "date": "2025-05-17",
@@ -709,11 +512,6 @@
   }
  },
  "gb-liga": {
-  "2023–24": {
-   "article": "2023–24 Premier League",
-   "date": "2024-05-19",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Premier League",
    "date": "2025-05-25",
@@ -726,11 +524,6 @@
   }
  },
  "ge-liga": {
-  "2024": {
-   "article": "2024 Erovnuli Liga",
-   "date": "2024-12-08",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Erovnuli Liga",
    "date": "2025-12-06",
@@ -743,11 +536,6 @@
   }
  },
  "ge-taca": {
-  "2024": {
-   "article": "2024 Georgian Cup",
-   "date": "2024-12-05",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Georgian Cup",
    "date": "2025-12-10",
@@ -760,11 +548,6 @@
   }
  },
  "gh-liga": {
-  "2023–24": {
-   "article": "2023–24 Ghana Premier League",
-   "date": "2024-06-16",
-   "source": "Wikipedia"
-  },
   "2024–2025": {
    "article": "2024–25 Ghana Premier League",
    "date": "2025-06-08",
@@ -777,11 +560,6 @@
   }
  },
  "gr-liga": {
-  "2024": {
-   "article": "2023–24 Super League Greece",
-   "date": "2024-05-19",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Super League Greece",
    "date": "2025-05-22",
@@ -794,11 +572,6 @@
   }
  },
  "gr-taca": {
-  "2024": {
-   "article": "2023–24 Greek Football Cup",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Greek Football Cup",
    "date": "2025-05-17",
@@ -811,11 +584,6 @@
   }
  },
  "hr-liga": {
-  "2023–24": {
-   "article": "2023–24 Croatian Football League",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Croatian Football League",
    "date": "2025-05-25",
@@ -840,11 +608,6 @@
   }
  },
  "hu-liga": {
-  "2024": {
-   "article": "2023–24 Nemzeti Bajnokság I",
-   "date": "2024-05-19",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Nemzeti Bajnokság I",
    "date": "2025-05-24",
@@ -857,11 +620,6 @@
   }
  },
  "hu-taca": {
-  "2023–24": {
-   "article": "2023–24 Magyar Kupa",
-   "date": "2024-05-15",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Magyar Kupa",
    "date": "2025-05-14",
@@ -874,11 +632,6 @@
   }
  },
  "id-liga": {
-  "2023–24": {
-   "article": "2023–24 Liga 1 (Indonesia)",
-   "date": "2024-05-31",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Liga 1 (Indonesia)",
    "date": "2025-05-24",
@@ -891,11 +644,6 @@
   }
  },
  "ie-liga": {
-  "2024": {
-   "article": "2024 League of Ireland Premier Division",
-   "date": "2024-11-01",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 League of Ireland Premier Division",
    "date": "2025-11-01",
@@ -908,11 +656,6 @@
   }
  },
  "ie-taca": {
-  "2024": {
-   "article": "2024 FAI Cup",
-   "date": "2024-11-10",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 FAI Cup",
    "date": "2025-11-09",
@@ -925,11 +668,6 @@
   }
  },
  "il-liga": {
-  "2023–24": {
-   "article": "2023–24 Israeli Premier League",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Israeli Premier League",
    "date": "2025-05-24",
@@ -942,11 +680,6 @@
   }
  },
  "iq-liga": {
-  "2023–24": {
-   "article": "2023–24 Iraq Stars League",
-   "date": "2024-07-14",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Iraq Stars League",
    "date": "2025-07-04",
@@ -959,11 +692,6 @@
   }
  },
  "iq-taca": {
-  "2024": {
-   "article": "2023–24 Iraq FA Cup",
-   "date": "2024-07-10",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Iraq FA Cup",
    "date": "2025-07-18",
@@ -971,11 +699,6 @@
   }
  },
  "ir-liga": {
-  "2023–24": {
-   "article": "2023–24 Persian Gulf Pro League",
-   "date": "2024-06-01",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Persian Gulf Pro League",
    "date": "2025-05-15",
@@ -983,11 +706,6 @@
   }
  },
  "ir-taca": {
-  "2024": {
-   "article": "2023–24 Hazfi Cup",
-   "date": "2024-06-20",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Hazfi Cup",
    "date": "2025-05-29",
@@ -995,11 +713,6 @@
   }
  },
  "it-liga": {
-  "2023–24": {
-   "article": "2023–24 Serie A",
-   "date": "2024-06-02",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Serie A",
    "date": "2025-05-25",
@@ -1012,23 +725,32 @@
   }
  },
  "jp-liga": {
-  "2024": {
-   "article": "2024 J1 League",
-   "date": "2024-12-08",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 J1 League",
    "date": "2025-12-06",
    "source": "Wikipedia"
   }
  },
- "kr-liga": {
-  "2024": {
-   "article": "2024 K League 1",
-   "date": "2024-11-24",
+ "jp-taca": {
+  "2025": {
+   "article": "2025 Emperor's Cup",
+   "date": "2025-11-22",
    "source": "Wikipedia"
   },
+  "2026–27": {
+   "article": "2026–27 Emperor's Cup",
+   "date": "2027-01-01",
+   "source": "Wikipedia"
+  }
+ },
+ "jp-tacaliga": {
+  "2025": {
+   "article": "2025 J.League Cup",
+   "date": "2025-11-01",
+   "source": "Wikipedia"
+  }
+ },
+ "kr-liga": {
   "2025": {
    "article": "2025 K League 1",
    "date": "2025-11-30",
@@ -1040,12 +762,14 @@
    "source": "Wikipedia"
   }
  },
- "ma-liga": {
-  "2023–24": {
-   "article": "2023–24 Botola Pro",
-   "date": "2024-06-14",
+ "kr-taca": {
+  "2025": {
+   "article": "2025 Korea Cup",
+   "date": "2025-12-06",
    "source": "Wikipedia"
-  },
+  }
+ },
+ "ma-liga": {
   "2024–25": {
    "article": "2024–25 Botola Pro",
    "date": "2025-05-31",
@@ -1057,24 +781,7 @@
    "source": "Wikipedia"
   }
  },
- "ma-taca": {
-  "2024": {
-   "article": "2023–24 Moroccan Throne Cup",
-   "date": "2025-06-29",
-   "source": "Wikipedia"
-  }
- },
  "mx-liga": {
-  "2024 Apertura": {
-   "article": "Apertura 2024 Liga MX final phase",
-   "date": "2024-12-15",
-   "source": "Wikipedia"
-  },
-  "2024 Clausura": {
-   "article": "Clausura 2024 Liga MX final phase",
-   "date": "2024-05-26",
-   "source": "Wikipedia"
-  },
   "2025 Apertura": {
    "article": "Apertura 2025 Liga MX final phase",
    "date": "2025-12-14",
@@ -1097,11 +804,6 @@
   }
  },
  "ng-liga": {
-  "2023–24": {
-   "article": "2023–24 Nigeria Premier Football League",
-   "date": "2024-06-23",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Nigeria Premier Football League",
    "date": "2025-05-25",
@@ -1114,11 +816,6 @@
   }
  },
  "nl-liga": {
-  "2023–24": {
-   "article": "2023–24 Eredivisie",
-   "date": "2024-05-19",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Eredivisie",
    "date": "2025-06-01",
@@ -1131,11 +828,6 @@
   }
  },
  "no-liga": {
-  "2024": {
-   "article": "2024 Eliteserien",
-   "date": "2024-12-01",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Eliteserien",
    "date": "2025-11-30",
@@ -1148,11 +840,6 @@
   }
  },
  "no-taca": {
-  "2024": {
-   "article": "2024 Norwegian Football Cup",
-   "date": "2024-12-07",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Norwegian Football Cup",
    "date": "2025-12-06",
@@ -1165,11 +852,6 @@
   }
  },
  "pl-liga": {
-  "2023–24": {
-   "article": "2023–24 Ekstraklasa",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Ekstraklasa",
    "date": "2025-05-24",
@@ -1182,11 +864,6 @@
   }
  },
  "pl-taca": {
-  "2024": {
-   "article": "2023–24 Polish Cup",
-   "date": "2024-05-02",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Polish Cup",
    "date": "2025-05-02",
@@ -1199,11 +876,6 @@
   }
  },
  "pt-liga": {
-  "2023–24": {
-   "article": "2023–24 Primeira Liga",
-   "date": "2024-05-19",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Primeira Liga",
    "date": "2025-05-17",
@@ -1236,6 +908,18 @@
    }
   }
  },
+ "py-taca": {
+  "2025": {
+   "article": "2025 Copa Paraguay",
+   "date": "2025-11-16",
+   "source": "Wikipedia"
+  },
+  "2026": {
+   "article": "2026 Copa Paraguay",
+   "date": "2026-12-06",
+   "source": "Wikipedia"
+  }
+ },
  "qa-liga": {
   "2024–25": {
    "article": "2024–25 Qatar Stars League",
@@ -1249,11 +933,6 @@
   }
  },
  "ro-liga": {
-  "2023–24": {
-   "article": "2023–24 Liga I",
-   "date": "2024-05-27",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Liga I",
    "date": "2025-05-24",
@@ -1266,11 +945,6 @@
   }
  },
  "ro-taca": {
-  "2023–24": {
-   "article": "2023–24 Cupa României",
-   "date": "2024-05-15",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Cupa României",
    "date": "2025-05-14",
@@ -1283,11 +957,6 @@
   }
  },
  "rs-liga": {
-  "2023–24": {
-   "article": "2023–24 Serbian SuperLiga",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Serbian SuperLiga",
    "date": "2025-05-25",
@@ -1300,11 +969,6 @@
   }
  },
  "rs-taca": {
-  "2024": {
-   "article": "2023–24 Serbian Cup",
-   "date": "2024-05-21",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Serbian Cup",
    "date": "2025-05-21",
@@ -1317,11 +981,6 @@
   }
  },
  "ru-liga": {
-  "2023–24": {
-   "article": "2023–24 Russian Premier League",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Russian Premier League",
    "date": "2025-05-24",
@@ -1334,11 +993,6 @@
   }
  },
  "sa-liga": {
-  "2023–24": {
-   "article": "2023–24 Saudi Pro League",
-   "date": "2024-05-27",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Saudi Pro League",
    "date": "2025-05-26",
@@ -1363,11 +1017,6 @@
   }
  },
  "sct-liga": {
-  "2023–24": {
-   "article": "2023–24 Scottish Premiership",
-   "date": "2024-05-19",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Scottish Premiership",
    "date": "2025-05-18",
@@ -1380,11 +1029,6 @@
   }
  },
  "se-liga": {
-  "2024": {
-   "article": "2024 Allsvenskan",
-   "date": "2024-11-10",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Allsvenskan",
    "date": "2025-11-09",
@@ -1397,11 +1041,6 @@
   }
  },
  "se-taca": {
-  "2023–24": {
-   "article": "2023–24 Svenska Cupen",
-   "date": "2024-05-01",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Svenska Cupen",
    "date": "2025-05-29",
@@ -1414,11 +1053,6 @@
   }
  },
  "si-liga": {
-  "2023–24": {
-   "article": "2023–24 Slovenian PrvaLiga",
-   "date": "2024-05-19",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Slovenian PrvaLiga",
    "date": "2025-05-25",
@@ -1431,11 +1065,6 @@
   }
  },
  "sk-liga": {
-  "2023–24": {
-   "article": "2023–24 Slovak First Football League",
-   "date": "2024-05-18",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Slovak First Football League",
    "date": "2025-05-17",
@@ -1448,11 +1077,6 @@
   }
  },
  "sk-taca": {
-  "2024": {
-   "article": "2023–24 Slovak Cup",
-   "date": "2024-05-01",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Slovak Cup",
    "date": "2025-05-01",
@@ -1465,11 +1089,6 @@
   }
  },
  "th-liga": {
-  "2023–24": {
-   "article": "2023–24 Thai League 1",
-   "date": "2024-05-26",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Thai League 1",
    "date": "2025-04-30",
@@ -1482,11 +1101,6 @@
   }
  },
  "th-taca": {
-  "2023–24": {
-   "article": "2023–24 Thai FA Cup",
-   "date": "2024-06-15",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Thai FA Cup",
    "date": "2025-05-24",
@@ -1499,11 +1113,6 @@
   }
  },
  "tn-taca": {
-  "2023–24": {
-   "article": "2023–24 Tunisian Cup",
-   "date": "2024-06-30",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Tunisian Cup",
    "date": "2025-06-01",
@@ -1516,11 +1125,6 @@
   }
  },
  "tr-liga": {
-  "2023–24": {
-   "article": "2023–24 Süper Lig",
-   "date": "2024-05-26",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Süper Lig",
    "date": "2025-06-01",
@@ -1533,11 +1137,6 @@
   }
  },
  "tr-taca": {
-  "2024": {
-   "article": "2023–24 Turkish Cup",
-   "date": "2024-05-23",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Turkish Cup",
    "date": "2025-05-14",
@@ -1550,11 +1149,6 @@
   }
  },
  "ua-liga": {
-  "2023–24": {
-   "article": "2023–24 Ukrainian Premier League",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Ukrainian Premier League",
    "date": "2025-05-25",
@@ -1567,11 +1161,6 @@
   }
  },
  "ua-taca": {
-  "2024": {
-   "article": "2023–24 Ukrainian Cup",
-   "date": "2024-05-15",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2024–25 Ukrainian Cup",
    "date": "2025-05-14",
@@ -1584,11 +1173,6 @@
   }
  },
  "us-liga": {
-  "2024": {
-   "article": "MLS Cup 2024",
-   "date": "2024-12-07",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "MLS Cup 2025",
    "date": "2025-12-06",
@@ -1608,11 +1192,6 @@
   }
  },
  "uy-liga": {
-  "2024": {
-   "article": "2024 Campeonato Uruguayo Primera División",
-   "date": "2024-12-01",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Liga AUF Uruguaya",
    "date": "2025-11-30",
@@ -1625,11 +1204,6 @@
   }
  },
  "uy-supertaca": {
-  "2024": {
-   "article": "2024 Supercopa Uruguaya",
-   "date": "2024-01-31",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Supercopa Uruguaya",
    "date": "2025-01-26",
@@ -1642,11 +1216,6 @@
   }
  },
  "uz-liga": {
-  "2024": {
-   "article": "2024 Uzbekistan Super League",
-   "date": "2024-11-30",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Uzbekistan Super League",
    "date": "2025-11-30",
@@ -1659,11 +1228,6 @@
   }
  },
  "uz-taca": {
-  "2024": {
-   "article": "2024 Uzbekistan Cup",
-   "date": "2024-10-05",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Uzbekistan Cup",
    "date": "2025-10-29",
@@ -1683,11 +1247,6 @@
   }
  },
  "ve-taca": {
-  "2024": {
-   "article": "2024 Copa Venezuela",
-   "date": "2024-07-20",
-   "source": "Wikipedia"
-  },
   "2025": {
    "article": "2025 Copa Venezuela",
    "date": "2025-10-08",
@@ -1700,11 +1259,6 @@
   }
  },
  "za-liga": {
-  "2023–24": {
-   "article": "2023–24 South African Premiership",
-   "date": "2024-05-25",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 South African Premiership",
    "date": "2025-05-29",
@@ -1717,11 +1271,6 @@
   }
  },
  "za-taca": {
-  "2023–24": {
-   "article": "2023–24 Nedbank Cup",
-   "date": "2024-06-01",
-   "source": "Wikipedia"
-  },
   "2024–25": {
    "article": "2024–25 Nedbank Cup",
    "date": "2025-05-10",

@@ -26,6 +26,10 @@ COUNTRIES = {
  "Trinidad and Tobago": ("TT", "CONCACAF"),
  # Costa Rica, Indonésia, Iraque e Uzbequistão: campeonato, taça e supertaça (23 dez. 2026)
  "Indonesia": ("ID", "AFC"), "Iraq": ("IQ", "AFC"), "Uzbekistan": ("UZ", "AFC"),
+ # Provas da CAF e da AFC além da principal (29 dez. 2026): países sem campeonato na app, contam só no ranking do continente
+ "Kenya": ("KE", "CAF"), "Zambia": ("ZM", "CAF"), "Mali": ("ML", "CAF"), "Sudan": ("SD", "CAF"),
+ "Kuwait": ("KW", "AFC"), "Jordan": ("JO", "AFC"), "Bahrain": ("BH", "AFC"), "Lebanon": ("LB", "AFC"), "Syria": ("SY", "AFC"),
+ "Malaysia": ("MY", "AFC"), "Oman": ("OM", "AFC"),
 }
 # Casos em que a bandeira é de um país que já não existe e o clube é de outro país atual.
 CLUB_COUNTRY = {"Dynamo Kyiv": "UA", "Dinamo Tbilisi": "GE", "Slovan Bratislava": "SK", "Red Star Belgrade": "RS", "1. FC Magdeburg": "DE"}
@@ -63,7 +67,7 @@ ALIASES = {
  # o mesmo clube com nomes diferentes de tabela para tabela (revisão de 8 out. 2026)
  "ES Tunis": "Espérance de Tunis", "ES Sahel": "Étoile du Sahel", "Sporting Club": "Sporting Club de Tunis",
  "US Douala": "Union Douala", "Tonnerre Kalara Club": "Tonnerre Yaoundé", "Grasshopper Club Zürich": "Grasshopper",
- "RAC Casablanca": "Racing Casablanca", "OC Khouribga": "Olympique Khouribga", "KAC Marrakesh": "KAC Marrakech",
+ "RAC Casablanca": "Racing Casablanca", "OC Khouribga": "Olympique Khouribga", "KAC Marrakesh": "KAC Marrakech", "Kawkab Marrakech": "KAC Marrakech",
  "Busan Daewoo Royals": "Busan IPark", "Kispest-Honvéd": "Budapest Honvéd", "Ebusua Dwarfs": "Mysterious Dwarfs",
  "BSK Beograd": "OFK Beograd", "Royal Thai Air Force": "Air Force United", "Wits University": "Bidvest Wits",
  "SK Admira Wien": "Admira Wien", "FC Wacker Innsbruck": "Wacker Innsbruck",
@@ -71,7 +75,13 @@ ALIASES = {
 }
 # Clubes a que a Wikipédia mudou o nome na tabela por clube: ficam com o nome (e o id) que já tinham na app.
 # Liga MX e Copa MX, 2 nov. 2026: os mesmos artigos e anos; no Wikidata os nomes novos são aliases do mesmo item.
-RENAMED = {"Pumas": "Pumas UNAM", "UdeG": "Leones Negros UdeG",   # Taça dos Campeões da CONCACAF (nome curto na tabela)
+RENAMED = {
+ # Taças de África e da Dinamarca (29 dez. 2026): a tabela da taça e a da prova da CAF escrevem o clube de outra maneira
+ "FAR Rabat": "AS FAR", "MAS Fez": "MAS Fès", "Maghreb Fes": "MAS Fès", "Maghreb Fez": "MAS Fès", "Fath Union Sport": "FUS Rabat",
+ "Wydad AC Casablanca": "Wydad AC", "El Mokawloon SC": "Al Mokawloon", "Africa Sports National": "Africa Sports", "SOA": "SO de l'Armée",
+ "Séwé Sports": "Séwé Sport", "Diables Noirs de Brazzaville": "CSM Diables Noirs", "AC Léopards de Dolisie": "AC Léopards",
+ "Munisport Pointe-Noire": "Munisport", "CA Bizerte": "CA Bizertin", "B1903": "B 1903", "B1909": "B 1909",
+ "Pumas": "Pumas UNAM", "UdeG": "Leones Negros UdeG",   # Taça dos Campeões da CONCACAF (nome curto na tabela)
            "Monarcas Morelia": "Morelia", "Real Club España": "Real España", "Tecos UAG": "Tecos",
  # o mesmo clube com outro nome no campeonato e na taça (mesmo artigo e mesmo item do Wikidata); o Pedro pediu para os juntar (2 nov. 2026)
  "Larissa": "AEL", "ASA": "AS Aviação", "Metalul Reșița": "CSM Reșița", "Progresul Oradea": "Club Atletic Oradea",

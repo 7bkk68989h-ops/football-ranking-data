@@ -1,0 +1,110 @@
+[
+ {
+  "name": "Supercopa Peruana",
+  "country": "PE"
+ },
+ {
+  "name": "Nigeria Super Cup",
+  "country": "NG"
+ },
+ {
+  "name": "Super Coupe Roger Milla",
+  "country": "CM"
+ },
+ {
+  "name": "Coupe Houphouët-Boigny",
+  "country": "CI"
+ },
+ {
+  "name": "Egyptian League Cup",
+  "country": "EG"
+ },
+ {
+  "name": "Algerian League Cup",
+  "country": "DZ"
+ },
+ {
+  "name": "UAE League Cup",
+  "country": "AE"
+ },
+ {
+  "name": "Thai League Cup",
+  "country": "TH"
+ },
+ {
+  "name": "MTN 8",
+  "country": "ZA"
+ },
+ {
+  "name": "Carling Knockout",
+  "country": "ZA"
+ },
+ {
+  "name": "Qatar Stars Cup",
+  "country": "QA"
+ },
+ {
+  "name": "Crown Prince Cup",
+  "country": "SA"
+ },
+ {
+  "name": "League of Ireland Cup",
+  "country": "IE"
+ },
+ {
+  "name": "Toto Cup",
+  "country": "IL"
+ },
+ {
+  "name": "Belgian League Cup",
+  "country": "BE"
+ },
+ {
+  "name": "DFL-Ligapokal",
+  "country": "DE"
+ },
+ {
+  "name": "Copa de la Liga",
+  "country": "ES"
+ },
+ {
+  "name": "Cupa Ligii",
+  "country": "RO"
+ },
+ {
+  "name": "Polish League Cup",
+  "country": "PL"
+ },
+ {
+  "name": "Ligakupa",
+  "country": "HU"
+ },
+ {
+  "name": "Korean League Cup",
+  "country": "KR"
+ },
+ {
+  "name": "Trofeo de Campeones",
+  "country": "AR"
+ },
+ {
+  "name": "Leagues Cup",
+  "confederation": "CONCACAF"
+ },
+ {
+  "name": "CONCACAF League",
+  "confederation": "CONCACAF"
+ },
+ {
+  "name": "CONCACAF Central American Cup",
+  "confederation": "CONCACAF"
+ },
+ {
+  "name": "CONCACAF Caribbean Cup",
+  "confederation": "CONCACAF"
+ },
+ {
+  "name": "UEFA Intertoto Cup",
+  "confederation": "UEFA"
+ }
+]
